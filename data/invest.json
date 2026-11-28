@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T12:43:32.692881+00:00",
+  "updatedAt": "2026-11-28T20:45:14.642872+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,28 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
+      "title": "美国媒体人：中国电动汽车何以领跑全球？",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 28 Nov 2026 22:01:09 +0800",
+      "description": "从智能化配置、续航能力到自动化生产，中国新能源汽车产业近年来的快速发展引发国际关注。近日，彭博商业周刊编辑布拉德·斯通在参观了中国电动汽车工厂后表示，中国相关产业的竞争优势不仅来自技术创新，更离不开长期发展规划所释放的政策红利，以及由此形成的产业协同效应。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/11-28/10739394.shtml",
+      "title": "第五届赣南脐橙国际博览会签订脐橙销售合同11.48万吨",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-28/10739394.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 28 Nov 2026 20:44:29 +0800",
+      "description": "中新网江西寻乌11月28日电 (记者 刘力鑫)28日，第五届赣南脐橙国际博览会(以下简称“博览会”)在江西赣州寻乌县开幕，28家果品销售企业现场签订脐橙销售合同11.48万吨，其中国外销售合约3000吨。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/11-28/10739389.shtml",
       "title": "三个维度透视前10个月规上工业利润走势",
@@ -618,28 +640,6 @@
       "description": "A股开盘：超3300只个股飘红，三大指数集体高开；半导体、贵金属、保险等上涨；农业、办公用品、零售等下跌",
       "channelId": "usstock",
       "channelName": "全球股市",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/11-27/10738525.shtml",
-      "title": "11月27日央行开展7940亿元隔夜逆回购操作",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-27/10738525.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 27 Nov 2026 09:31:20 +0800",
-      "description": "中新网11月27日电 2026年11月27日中国人民银行以固定利率、数量招标方式开展了7940亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/11-27/10738519.shtml",
-      "title": "11月27日人民币对美元中间价报6.7075 上调21个基点",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-27/10738519.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 27 Nov 2026 09:23:22 +0800",
-      "description": "中新网11月27日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年11月27日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7075元，上调21个基点。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
       "region": "domestic"
     }
   ]
