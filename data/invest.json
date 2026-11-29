@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:45:14.642872+00:00",
+  "updatedAt": "2026-11-29T01:54:18.830520+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,17 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/11-29/10739487.shtml",
+      "title": "A股利好来了：重要调整明起实施，近4000亿增量资金即将进场",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739487.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 29 Nov 2026 09:24:47 +0800",
+      "description": "11月22日，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自2026年11月30日起实施。",
+      "channelId": "usstock",
+      "channelName": "全球股市",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml",
       "title": "美国媒体人：中国电动汽车何以领跑全球？",
@@ -629,17 +640,6 @@
       "description": "中新网11月27日电 据国家统计局网站消息，1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%(按可比口径计算)。",
       "channelId": "industry",
       "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/11-27/10738530.shtml",
-      "title": "A股开盘：超3300只个股飘红，三大指数集体高开",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-27/10738530.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 27 Nov 2026 09:31:44 +0800",
-      "description": "A股开盘：超3300只个股飘红，三大指数集体高开；半导体、贵金属、保险等上涨；农业、办公用品、零售等下跌",
-      "channelId": "usstock",
-      "channelName": "全球股市",
       "region": "domestic"
     }
   ]
