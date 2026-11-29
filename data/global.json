@@ -1,15 +1,203 @@
 {
-  "updatedAt": "2026-11-29T01:54:25.223004+00:00",
+  "updatedAt": "2026-11-29T09:53:15.863843+00:00",
   "count": 50,
   "sources": [
     "ABC News",
     "Bloomberg",
     "Bloomberg · Google News",
     "CNBC",
+    "NPR",
     "Nasdaq",
     "Reuters · Google News"
   ],
   "items": [
+    {
+      "id": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
+      "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 29 Nov 2026 09:49:53 GMT",
+      "description": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-11-29/warring-tata-factions-in-extended-limbo-after-high-court-punt",
+      "title": "Warring Tata Factions in Extended Limbo After High Court Punt",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/warring-tata-factions-in-extended-limbo-after-high-court-punt",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 29 Nov 2026 08:30:43 GMT",
+      "description": "More than two months after a board mutiny erupted at Tata Sons Pvt., group patriarch Noel Tata and his opponents will meet again on Monday with both sides getting a boost from a Bombay High Court order that deferred any ",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/oklo-wants-make-nuclear-fuel-other-companies-could-be-its-first-real-revenue",
+      "title": "Oklo Wants to Make Nuclear Fuel for Other Companies. Could That Be Its First Real Revenue?",
+      "link": "https://www.nasdaq.com/articles/oklo-wants-make-nuclear-fuel-other-companies-could-be-its-first-real-revenue",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 29 Nov 2026 07:25:02 +0000",
+      "description": "Key PointsLimited domestic nuclear fuel supplies present a growth opportunity.",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/magnites-2027-outlook-connected-tv-platform-solidifies-leadership-streaming-ads",
+      "title": "Magnite's 2027 Outlook: Connected TV Platform Solidifies Leadership in Streaming Ads",
+      "link": "https://www.nasdaq.com/articles/magnites-2027-outlook-connected-tv-platform-solidifies-leadership-streaming-ads",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 29 Nov 2026 07:23:37 +0000",
+      "description": "Key PointsMagnite leads the independent sell-side platform market with a strong Connected TV growth trajectory.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/prediction-will-be-eli-lillys-next-growth-area",
+      "title": "Prediction: This Will Be Eli Lilly’s Next Growth Area",
+      "link": "https://www.nasdaq.com/articles/prediction-will-be-eli-lillys-next-growth-area",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 29 Nov 2026 07:03:02 +0000",
+      "description": "Key PointsEli Lilly's oncology business is its second-largest by sales.",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+      "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 29 Nov 2026 06:41:13 GMT",
+      "description": "South Korea’s stock rescue fund could roughly double to 20 trillion won ($15 billion) as the financial industry weighs increasing its commitments and prepares for talks with financial regulators, local media reported.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/prediction-what-nvidia-will-be-worth-2030",
+      "title": "Prediction: This Is What Nvidia Will Be Worth in 2030",
+      "link": "https://www.nasdaq.com/articles/prediction-what-nvidia-will-be-worth-2030",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 29 Nov 2026 06:20:02 +0000",
+      "description": "Key PointsThe AI infrastructure build-out is projected to remain strong in the coming years.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/shopify-stock-buy-after-black-friday-online-sales-jumped-11",
+      "title": "Is Shopify Stock a Buy After Black Friday Online Sales Jumped 11%?",
+      "link": "https://www.nasdaq.com/articles/shopify-stock-buy-after-black-friday-online-sales-jumped-11",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 29 Nov 2026 06:13:02 +0000",
+      "description": "Key PointsAdobe tracked $13.1 billion in U.S. online spending on Black Friday, up 11% from a year ago.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/meritage-3-key-takeaways-long-term-investors",
+      "title": "Meritage: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.nasdaq.com/articles/meritage-3-key-takeaways-long-term-investors",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 29 Nov 2026 06:00:36 +0000",
+      "description": "Key PointsMeritage generated 3,083 sales orders in the third quarter of 2026.",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 29 Nov 2026 06:00:02 GMT",
+      "description": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+      "channelId": "gmacro",
+      "channelName": "全球宏观",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 29 Nov 2026 06:00:02 GMT",
+      "description": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/enerpac-3-key-takeaways-long-term-investors",
+      "title": "Enerpac: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.nasdaq.com/articles/enerpac-3-key-takeaways-long-term-investors",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 29 Nov 2026 05:59:59 +0000",
+      "description": "Key PointsEnerpac acquired SFE Group for $472 million to expand market reach.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/phinia-3-key-takeaways-long-term-investors",
+      "title": "PHINIA: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.nasdaq.com/articles/phinia-3-key-takeaways-long-term-investors",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 29 Nov 2026 05:59:53 +0000",
+      "description": "Key PointsPHINIA raised its full-year sales guidance midpoint to $3.65 billion.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-11-29/scheckter-urges-government-backing-for-south-africa-f1-video",
+      "title": "Scheckter Urges Government Backing for South African F1 Race",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-29/scheckter-urges-government-backing-for-south-africa-f1-video",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 29 Nov 2026 05:03:00 GMT",
+      "description": "Jody Scheckter says it is \"madness\" that South Africa is missing out on Formula 1’s return to Africa after Rwanda was chosen to host. The 1979 F1 world champion says Johannesburg and Kyalami could accommodate a Grand Pri",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
+      "title": "Australia’s Home Auction Clearance Rate Drops to Six-Year Low",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 29 Nov 2026 04:48:39 GMT",
+      "description": "Australia’s home auction clearance rate fell to its lowest level in more than six years as the slump in the nation’s once-booming housing market continues.",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+      "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 29 Nov 2026 04:10:17 GMT",
+      "description": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond digital assets.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+      "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+      "source": "NPR",
+      "pubDate": "Sat, 28 Nov 2026 21:03:19 -0500",
+      "description": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
     {
       "id": "https://www.bloomberg.com/news/audio/2026-11-29/netanyahu-offers-unity-deal-wpt-iran-used-starlink-against-us",
       "title": "Netanyahu Offers Unity Deal: WPT: Iran Used Starlink Against US",
@@ -19,17 +207,6 @@
       "description": "Source: Bloomberg, 5:35",
       "channelId": "gtech",
       "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/huge-market-rebound-shows-why-it-pays-stay-invested",
-      "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
-      "link": "https://www.nasdaq.com/articles/huge-market-rebound-shows-why-it-pays-stay-invested",
-      "source": "Nasdaq",
-      "pubDate": "Sun, 29 Nov 2026 01:22:02 +0000",
-      "description": "Key PointsIt is common for the market to post big rallies during bear and early bull markets.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
       "region": "global"
     },
     {
@@ -55,28 +232,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.nasdaq.com/articles/bear-market-coming-eventually-warren-buffett-says-smartest-move-investors-can-make-right",
-      "title": "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.",
-      "link": "https://www.nasdaq.com/articles/bear-market-coming-eventually-warren-buffett-says-smartest-move-investors-can-make-right",
-      "source": "Nasdaq",
-      "pubDate": "Sun, 29 Nov 2026 00:20:02 +0000",
-      "description": "Key PointsMajor market indexes dipped into correction territory recently, fueled by volatility in the tech sector.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/nvidia-headed-its-worst-month-april-2022-history-says-what-stock-usually-did-next",
-      "title": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
-      "link": "https://www.nasdaq.com/articles/nvidia-headed-its-worst-month-april-2022-history-says-what-stock-usually-did-next",
-      "source": "Nasdaq",
-      "pubDate": "Sun, 29 Nov 2026 00:07:02 +0000",
-      "description": "Key PointsNvidia shares fell around 26% in November through the Nov. 27 close.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
       "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
       "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
@@ -88,127 +243,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.nasdaq.com/articles/stock-market-just-flashed-warning-only-6th-time-156-years-and-history-clear-about-what",
-      "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
-      "link": "https://www.nasdaq.com/articles/stock-market-just-flashed-warning-only-6th-time-156-years-and-history-clear-about-what",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 28 Nov 2026 23:53:57 +0000",
-      "description": "Key PointsThe CAPE ratio is trading at more than double its historical average.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/target-stock-has-gained-92-over-past-year-heres-why-it-could-keep-climbing",
-      "title": "Target Stock Has Gained 92% Over the Past Year. Here's Why It Could Keep Climbing.",
-      "link": "https://www.nasdaq.com/articles/target-stock-has-gained-92-over-past-year-heres-why-it-could-keep-climbing",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 28 Nov 2026 23:50:02 +0000",
-      "description": "Key PointsTarget just reported positive comps growth for the third straight quarter.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
-      "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 28 Nov 2026 23:40:22 GMT",
-      "description": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
-      "channelId": "gcompany",
-      "channelName": "公司商业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/prediction-where-silver-will-be-trading-2030-and-math-behind-it",
-      "title": "Prediction: Where Silver Will Be Trading in 2030, and the Math Behind It",
-      "link": "https://www.nasdaq.com/articles/prediction-where-silver-will-be-trading-2030-and-math-behind-it",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 28 Nov 2026 23:25:02 +0000",
-      "description": "Key PointsElectric vehicle production could drive significant growth in silver demand.",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/chipotle-growing-revenue-4-times-faster-lululemon-which-stock-better-buy-2027",
-      "title": "Chipotle Is Growing Revenue 4 Times Faster Than Lululemon. But Which Stock Is the Better Buy for 2027?",
-      "link": "https://www.nasdaq.com/articles/chipotle-growing-revenue-4-times-faster-lululemon-which-stock-better-buy-2027",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 28 Nov 2026 23:21:18 +0000",
-      "description": "Key PointsChipotle continues to expand its digital footprint and international presence through strategic partnerships.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/how-much-cash-does-usa-rare-earth-have-left-and-how-long-will-it-last",
-      "title": "How Much Cash Does USA Rare Earth Have Left, and How Long Will It Last?",
-      "link": "https://www.nasdaq.com/articles/how-much-cash-does-usa-rare-earth-have-left-and-how-long-will-it-last",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 28 Nov 2026 22:50:02 +0000",
-      "description": "Key PointsSince the start of 2026, rare-earth company USA Rare Earth's cash position has dwindled from $1.75 billion to $1.1 billion.",
-      "channelId": "gcompany",
-      "channelName": "公司商业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/novo-nordisk-just-raised-its-outlook-third-time-year-comeback-real",
-      "title": "Novo Nordisk Just Raised Its Outlook for the Third Time This Year. Is the Comeback Real?",
-      "link": "https://www.nasdaq.com/articles/novo-nordisk-just-raised-its-outlook-third-time-year-comeback-real",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 28 Nov 2026 22:25:02 +0000",
-      "description": "Key PointsNovo Nordisk ended 2025 on a sour note, telling investors that 2026 would be a transition year as it adjusted its business approach.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/why-tecnoglass-stock-surged-244-week",
-      "title": "Why Tecnoglass Stock Surged 24.4% This Week",
-      "link": "https://www.nasdaq.com/articles/why-tecnoglass-stock-surged-244-week",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 28 Nov 2026 22:09:53 +0000",
-      "description": "Key PointsTecnoglass shares rallied after S&P Dow Jones Indices slated the architectural glass manufacturer to join the S&P SmallCap 600.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/why-buy-growth-stocks-during-nasdaq-correction-when-dividend-king-quietly-paying-investors",
-      "title": "Why Buy Growth Stocks During the Nasdaq Correction When This Dividend King Is Quietly Paying Investors More Every Year?",
-      "link": "https://www.nasdaq.com/articles/why-buy-growth-stocks-during-nasdaq-correction-when-dividend-king-quietly-paying-investors",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 28 Nov 2026 22:07:02 +0000",
-      "description": "Key PointsPepsiCo's efforts to make its products healthier seem to have boosted sales.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/why-solid-state-batteries-have-taken-so-long-and-what-it-means-quantumscape-investors",
-      "title": "Why Solid-State Batteries Have Taken So Long, and What It Means for QuantumScape Investors",
-      "link": "https://www.nasdaq.com/articles/why-solid-state-batteries-have-taken-so-long-and-what-it-means-quantumscape-investors",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 28 Nov 2026 21:50:02 +0000",
-      "description": "Key PointsManufacturing solid-state batteries economically remains a significant challenge.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/palantir-stock-buy-after-poland-signed-deal-use-its-ai-software-across-its-military",
-      "title": "Is Palantir Stock a Buy After Poland Signed a Deal to Use Its AI Software Across Its Military?",
-      "link": "https://www.nasdaq.com/articles/palantir-stock-buy-after-poland-signed-deal-use-its-ai-software-across-its-military",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 28 Nov 2026 21:41:02 +0000",
-      "description": "Key PointsPoland's defense ministry signed a deal on Nov. 27 to use Palantir's AI decision-support software across every branch of its military.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
       "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
       "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
@@ -217,17 +251,6 @@
       "description": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
       "channelId": "gbank",
       "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
-      "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Sat, 28 Nov 2026 20:53:58 GMT",
-      "description": "Argentina's bid to stop UK oil activity near Falklands rejected by international court Reuters",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
       "region": "global"
     },
     {
@@ -331,11 +354,11 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV2FYLWtZa2hvV2FTdkNBNXBValE1UFl5MW5lanMwMkpHSkZrX1psTDBiVjM2QTdTUjJPNWgzbEY2YTlxUUprM2pFUDFFYXFZVnpYVzNBZEVaTUVWUDJpUURrbW90WHZXS3B4WlNLVzgxWVN6OEpBN1JQSDlUMkZtM1JnVDVycXhlZjdlTDI5bkh6NlNMN3pUOTd4RjV0LTJEc0R6Z1NheG41NTlsMVEyWDNB?oc=5",
-      "title": "Argentina Fails in Bid to Halt UK Oil Activity Near Falklands - Bloomberg.com",
+      "title": "Argentina Fails in Bid to Halt UK Oil Activity Near Falklands",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV2FYLWtZa2hvV2FTdkNBNXBValE1UFl5MW5lanMwMkpHSkZrX1psTDBiVjM2QTdTUjJPNWgzbEY2YTlxUUprM2pFUDFFYXFZVnpYVzNBZEVaTUVWUDJpUURrbW90WHZXS3B4WlNLVzgxWVN6OEpBN1JQSDlUMkZtM1JnVDVycXhlZjdlTDI5bkh6NlNMN3pUOTd4RjV0LTJEc0R6Z1NheG41NTlsMVEyWDNB?oc=5",
       "source": "Bloomberg · Google News",
       "pubDate": "Sat, 28 Nov 2026 13:50:07 GMT",
-      "description": "Argentina Fails in Bid to Halt UK Oil Activity Near Falklands Bloomberg.com",
+      "description": "Argentina Fails in Bid to Halt UK Oil Activity Near Falklands Bloomberg",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
       "region": "global"
@@ -360,6 +383,17 @@
       "description": "Holiday sales are expected to rise this season, but inflation means shoppers may be spending more without bringing home more goods, while value and convenience remain key drivers. On Bloomberg This Weekend, Bloomberg Int",
       "channelId": "gbank",
       "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
+      "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Sat, 28 Nov 2026 12:23:00 GMT",
+      "description": "Argentina's bid to stop UK oil activity near Falklands rejected by international court Reuters",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
       "region": "global"
     },
     {
@@ -407,56 +441,34 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/articles/2026-11-28/zimbabwe-cuts-rate-to-25-keeps-world-s-highest-real-yield",
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOWdhMGFqa1c0dWQwZEZXcEkxWTE3NVB2UndxQkJwdEdnaHRWcUxUQWR6VGtJRERpR2ZMUlpQOE1QaHFkanhqbmpFUFpNSm9UN0kwXy02M2QxazFtdTFfSXk0dVBwejB4RjJKY0psWHRBT3RWNzNNcS1MQ2tOVU9xUFFELTZUX3RtemMxUmh2UXBnY0VSYklrRjdKT2VBb3pGRmpqQjdJZk1hYV9S?oc=5",
       "title": "Zimbabwe Cuts Rate to 25%, Keeps World’s Highest Real Yield",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/zimbabwe-cuts-rate-to-25-keeps-world-s-highest-real-yield",
-      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOWdhMGFqa1c0dWQwZEZXcEkxWTE3NVB2UndxQkJwdEdnaHRWcUxUQWR6VGtJRERpR2ZMUlpQOE1QaHFkanhqbmpFUFpNSm9UN0kwXy02M2QxazFtdTFfSXk0dVBwejB4RjJKY0psWHRBT3RWNzNNcS1MQ2tOVU9xUFFELTZUX3RtemMxUmh2UXBnY0VSYklrRjdKT2VBb3pGRmpqQjdJZk1hYV9S?oc=5",
+      "source": "Bloomberg · Google News",
       "pubDate": "Sat, 28 Nov 2026 10:41:34 GMT",
-      "description": "Zimbabwe’s central bank cut interest rates for the third time in a row, citing low inflation expectations and exchange rate stability.",
+      "description": "Zimbabwe Cuts Rate to 25%, Keeps World’s Highest Real Yield Bloomberg",
       "channelId": "gbank",
       "channelName": "央行利率",
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-      "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 28 Nov 2026 10:15:53 GMT",
-      "description": "Norway’s $2.2 trillion sovereign wealth fund said it is voting against Elon Musk’s 2025 pay package at Tesla Inc.’s annual meeting next week.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0dzdnRZY05KR3lReFBKeUJkRE4wR2lpdXZrYXlQTHNVSFBIUFZCeXJ4U2VncnBwXzF5dndpY2E1dk1aT3NTeF9xLUlzbFRoQ202MnRPYUlMdEdMVWtCZTFuTXVPRWdiME5KREhjTkxfOVVVUnYyWi1aWEZGRVRsRURTVzZyamNqTlJjTlNRRURvdWp2OWhDTXN3MkpGZEl3WW9qeEF0VUlnUXJhYjItNl9GX2hrNjZLTWFj?oc=5",
-      "title": "Charting the Global Economy: US Consumers Temper Spending - Bloomberg.com",
+      "title": "Charting the Global Economy: US Consumers Temper Spending",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0dzdnRZY05KR3lReFBKeUJkRE4wR2lpdXZrYXlQTHNVSFBIUFZCeXJ4U2VncnBwXzF5dndpY2E1dk1aT3NTeF9xLUlzbFRoQ202MnRPYUlMdEdMVWtCZTFuTXVPRWdiME5KREhjTkxfOVVVUnYyWi1aWEZGRVRsRURTVzZyamNqTlJjTlNRRURvdWp2OWhDTXN3MkpGZEl3WW9qeEF0VUlnUXJhYjItNl9GX2hrNjZLTWFj?oc=5",
       "source": "Bloomberg · Google News",
       "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT",
-      "description": "Charting the Global Economy: US Consumers Temper Spending Bloomberg.com",
+      "description": "Charting the Global Economy: US Consumers Temper Spending Bloomberg",
       "channelId": "gmacro",
       "channelName": "全球宏观",
       "region": "global"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFF0a1JMSzd6S0h6Ull2bUUxSmlfTW5NTnp3UnFrRmN2V3ItUnk5NTFuWWtHNlJwMVNMN3NmQkFLVUlqN2pTUmNrY1B6X0p3NkZIcGx3SVhHWV9vV1pnVUsxdEFfeGJJTUotMm4tTDVXUnVKNjNvdVduVF9rUjc1Mjl2TThOaGlPUlZtMXZSOXZsZFU3dHNySF83ZXo0NGpneGlwZWZPbW5sMkRla1FoQlluNW8?oc=5",
-      "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks - Bloomberg.com",
+      "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFF0a1JMSzd6S0h6Ull2bUUxSmlfTW5NTnp3UnFrRmN2V3ItUnk5NTFuWWtHNlJwMVNMN3NmQkFLVUlqN2pTUmNrY1B6X0p3NkZIcGx3SVhHWV9vV1pnVUsxdEFfeGJJTUotMm4tTDVXUnVKNjNvdVduVF9rUjc1Mjl2TThOaGlPUlZtMXZSOXZsZFU3dHNySF83ZXo0NGpneGlwZWZPbW5sMkRla1FoQlluNW8?oc=5",
       "source": "Bloomberg · Google News",
       "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT",
-      "description": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks Bloomberg.com",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-      "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT",
-      "description": "In a few short weeks, global fuel markets have lurched out of crisis, for now at least.",
+      "description": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks Bloomberg",
       "channelId": "gbank",
       "channelName": "央行利率",
       "region": "global"
@@ -473,34 +485,12 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/articles/2026-11-28/china-demand-slump-hits-kering-mercedes-lvmh-across-multiple-sectors",
-      "title": "China Demand Slump Hits Kering, Mercedes, LVMH Across Multiple Sectors",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/china-demand-slump-hits-kering-mercedes-lvmh-across-multiple-sectors",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "description": "The drag from China on European companies is spreading beyond carmakers and luxury houses, as weak demand and fiercer competition from local rivals hit a broader range of industries.",
-      "channelId": "gcompany",
-      "channelName": "公司商业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-      "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 28 Nov 2026 06:39:08 GMT",
-      "description": "India’s banking regulator is stepping up scrutiny of the nation’s $247 billion gold-loan sector as a sharp drop in bullion prices erodes the collateral that lenders demand from borrowers, according to people familiar wit",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjhmSUs2VlExTUlfWUZQWW9iaW1RZGxBbWgzOTE0NjhYc0k2ZUZjdm1US2d0Z1BZNmR6cDVpUnZqQU5kTVFPbk1LdzQ2SEhxZE5PMWhJUGZxS1Q1TVVZMS1ybndvOExyTlZNdVJ0aHhnOGFSb1NmX1luaG93dy1SVXdEUl9CZmRHQnVPR3FRZlRCSjM1dFptNER4dTVtb1ZTLWtQd0VlY2ZoX2xWaFFGUmIzTQ?oc=5",
-      "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain - Bloomberg.com",
+      "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjhmSUs2VlExTUlfWUZQWW9iaW1RZGxBbWgzOTE0NjhYc0k2ZUZjdm1US2d0Z1BZNmR6cDVpUnZqQU5kTVFPbk1LdzQ2SEhxZE5PMWhJUGZxS1Q1TVVZMS1ybndvOExyTlZNdVJ0aHhnOGFSb1NmX1luaG93dy1SVXdEUl9CZmRHQnVPR3FRZlRCSjM1dFptNER4dTVtb1ZTLWtQd0VlY2ZoX2xWaFFGUmIzTQ?oc=5",
       "source": "Bloomberg · Google News",
       "pubDate": "Sat, 28 Nov 2026 06:39:00 GMT",
-      "description": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain Bloomberg.com",
+      "description": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain Bloomberg",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
       "region": "global"
@@ -528,34 +518,45 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-11-28/nvidia-tech-used-in-china-american-jets-clip-wings-more",
-      "title": "Nvidia Tech Used in China, American Jets Clip Wings, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-11-28/nvidia-tech-used-in-china-american-jets-clip-wings-more",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 28 Nov 2026 04:36:12 GMT",
-      "description": "Source: Bloomberg, 5:34",
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDhJZlpYMHc3aC1nVDdDbDNKWUFrc1dJdnRGc1I0S2JWYjE4dm9xSGw1M3NoTzJNX1h6SE1ydkNhQWNLUlVYaUhCc2M3V0xJSGQ5RGxld0V1REN6OF8tRGhCbF9MZWVCWXU0d1ZBQkUyOHJFTzVvQWFTMEhvYkFaa1I3RjZoQ2VhWUdiUzM2U0FWMS1nZl9EVTZkaVZfZXVQaVRmamcyN3A4c3dIM3pNSXJqVQ?oc=5",
+      "title": "Trans Mountain to Ship Fully Loaded Tankers by Summer, CEO Says",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDhJZlpYMHc3aC1nVDdDbDNKWUFrc1dJdnRGc1I0S2JWYjE4dm9xSGw1M3NoTzJNX1h6SE1ydkNhQWNLUlVYaUhCc2M3V0xJSGQ5RGxld0V1REN6OF8tRGhCbF9MZWVCWXU0d1ZBQkUyOHJFTzVvQWFTMEhvYkFaa1I3RjZoQ2VhWUdiUzM2U0FWMS1nZl9EVTZkaVZfZXVQaVRmamcyN3A4c3dIM3pNSXJqVQ?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Fri, 27 Nov 2026 23:51:19 GMT",
+      "description": "Trans Mountain to Ship Fully Loaded Tankers by Summer, CEO Says Bloomberg",
       "channelId": "gtech",
       "channelName": "科技产业",
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-11-28/american-airlines-jets-clip-wings-nvidia-chip-used-in-china",
-      "title": "American Airlines Jets Clip Wings, Nvidia Chip Used in China",
-      "link": "https://www.bloomberg.com/news/audio/2026-11-28/american-airlines-jets-clip-wings-nvidia-chip-used-in-china",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 28 Nov 2026 03:47:59 GMT",
-      "description": "Source: Bloomberg, 5:26",
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYUNzYzhrVm90SnJtZThZb2NrbkRNTDFReGVGZnNxNTY5Z3VYY0xvV3IzR1E4T3ZPUDFYWG8taE1na2pzUnRCLTRHTjI2ejRmeHlYWEZkUjVLV3ZtSlBPNzZNRHUxeHlHbjZ2LWZ1czNBOUNVc3YwTDIzUE1mZ3k2OTNpVW54Q1A0cWRPQWx3Y2lLUlFBTTRsZlpUd00zVE5iY2NKUGVVX0syTWUwX3FfWXhn?oc=5",
+      "title": "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYUNzYzhrVm90SnJtZThZb2NrbkRNTDFReGVGZnNxNTY5Z3VYY0xvV3IzR1E4T3ZPUDFYWG8taE1na2pzUnRCLTRHTjI2ejRmeHlYWEZkUjVLV3ZtSlBPNzZNRHUxeHlHbjZ2LWZ1czNBOUNVc3YwTDIzUE1mZ3k2OTNpVW54Q1A0cWRPQWx3Y2lLUlFBTTRsZlpUd00zVE5iY2NKUGVVX0syTWUwX3FfWXhn?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Fri, 27 Nov 2026 22:49:15 GMT",
+      "description": "Vujcic and Kocher Hint at More ECB Rate Hiking, Kurier Reports Bloomberg",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOXNCT24ycjVGZVlCV1Q4bnFlalVUNXhHc0xLVzlFdkJtNGhZM2NXSmpyWnZXU2Q2ZWRPcXRza2tZM1ZPMGVMWjM2V2U5NHBBYWdSSFZLb29odWtqZW1SVXZNZDAxUVdLUVl6X2FiYTMzZzFqTHhaLW51X0s0TnJPVk45Rmd0Um5UdnVfdXRkWGR1UGNtY3h6a2JsNFhfZTd5N25VVWRGdE5iVUpkXzhQWkZPRkc5UDFjSzhvRmxNc1M?oc=5",
+      "title": "Explainer: Why EU leaders are struggling to Le Pen-proof the bloc’s €1.6 trillion budget",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOXNCT24ycjVGZVlCV1Q4bnFlalVUNXhHc0xLVzlFdkJtNGhZM2NXSmpyWnZXU2Q2ZWRPcXRza2tZM1ZPMGVMWjM2V2U5NHBBYWdSSFZLb29odWtqZW1SVXZNZDAxUVdLUVl6X2FiYTMzZzFqTHhaLW51X0s0TnJPVk45Rmd0Um5UdnVfdXRkWGR1UGNtY3h6a2JsNFhfZTd5N25VVWRGdE5iVUpkXzhQWkZPRkc5UDFjSzhvRmxNc1M?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 27 Nov 2026 22:43:41 GMT",
+      "description": "Explainer: Why EU leaders are struggling to Le Pen-proof the bloc’s €1.6 trillion budget Reuters",
       "channelId": "gtech",
       "channelName": "科技产业",
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-11-28/american-airlines-jets-clip-wings-nvidia-chip-used-in-china-more-mwztwk2v",
-      "title": "American Airlines Jets Clip Wings,Nvidia Chip Used in China,More",
-      "link": "https://www.bloomberg.com/news/audio/2026-11-28/american-airlines-jets-clip-wings-nvidia-chip-used-in-china-more-mwztwk2v",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 28 Nov 2026 03:06:28 GMT",
-      "description": "Source: Bloomberg, 5:13",
+      "id": "https://abcnews.com/Business/wireStory/norwegian-budget-airline-norse-atlantic-files-bankruptcy-after-138484676",
+      "title": "Norwegian budget airline Norse Atlantic files for bankruptcy after halting flights",
+      "link": "https://abcnews.com/Business/wireStory/norwegian-budget-airline-norse-atlantic-files-bankruptcy-after-138484676",
+      "source": "ABC News",
+      "pubDate": "Fri, 27 Nov 2026 17:02:27 -0500",
+      "description": "A Norwegian budget airline has filed for bankruptcy after halting flights and ticket sales",
       "channelId": "gtech",
       "channelName": "科技产业",
       "region": "global"
