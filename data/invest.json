@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:53:10.286330+00:00",
+  "updatedAt": "2026-11-29T18:32:27.681430+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,50 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml",
+      "title": "中俄经贸往来升温 专家建议延伸产业链合作",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 29 Nov 2026 21:52:13 +0800",
+      "description": "中新网广州11月29日电 (记者 程景伟)俄罗斯会展企业ITE集团首席执行官德米特里近日在广州表示，在他看来，真正值得中国企业关注的已不是俄罗斯“有没有市场”，而是在汽车、智能手机、工程机械、工业设备等主力品类中，中国供给已从俄罗斯的进口“备选”变为“默认选项”。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml",
+      "title": "“人工智能+” 战略：一道加法题，云南怎么做？",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 29 Nov 2026 21:36:51 +0800",
+      "description": "中新网昆明11月29日电 (记者 缪超 陈静)正在昆明召开的中国共产党云南省第十二次代表大会，把深入实施“人工智能+”战略写进未来五年“必须”做的规划中。观察这道题，云南拟从两端同时落笔：一端把绿电和矿产变成算力底座；另一端，让算力和智能体走进车间、飞向天空。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/11-29/10739686.shtml",
+      "title": "北京亦庄OPC超级派举办 打造AI创造力嘉年华",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739686.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 29 Nov 2026 19:52:21 +0800",
+      "description": "中新网北京11月29日电 为期两天的北京亦庄OPC超级派暨iCAN2026全国总决赛本周末在北京经济技术开发区(简称北京经开区，也称北京亦庄)亦创国际会展中心举办。这场全国性OPC盛会以“AI派生万物”为主题，以“开放、伙伴、共创”为核心理念，集生态论坛、全国总决赛、AI黑客松、OPC开放麦、创造力街区与颁奖盛典于一体，是首个全国性OPC赛事，也是北京经开区建设“全域人工智能之城”、打造“AI友好城市”的一次生动实践。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/11-29/10739666.shtml",
+      "title": "广西南宁集中推介25幅地块 面向房企释放投资机遇",
+      "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739666.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 29 Nov 2026 19:37:20 +0800",
+      "description": "中新网南宁11月29日电 (俞靖)11月27日至28日，“聚力邕城沃土 共筑城市未来”——南宁市房地产招商引资暨土地出让推介会在广西南宁市举行，吸引来自广东、贵州、安徽等省份的近50家企业和机构参加，集中推介25幅地块，涉及26宗地、总面积约1762亩。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/11-29/10739643.shtml",
       "title": "（经济观察）一条运河的流量，如何变成广西的产业增量？",
@@ -596,50 +640,6 @@
       "description": "中新社北京11月27日电 (记者 刘亮)中国国家市场监管总局27日对雅迪、台铃、爱玛、新日、小刀、绿源、金箭、九号、小牛、绿佳、绿驹、立马、极跃、赛鸽、极核等15家电动自行车企业进行集中约谈。",
       "channelId": "macro",
       "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/11-27/10738893.shtml",
-      "title": "10月中国发行新增地方政府债券3484亿元",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-27/10738893.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 27 Nov 2026 18:00:24 +0800",
-      "description": "中新社北京11月27日电 (记者 赵建华)中国财政部27日公布的地方政府债券发行和债务余额数据显示，今年10月，全国发行新增地方政府债券3484亿元(人民币，下同)，其中一般债券204亿元、专项债券3280亿元。全国发行再融资债券3154亿元，发行地方政府债券合计6638亿元。",
-      "channelId": "bond",
-      "channelName": "债券市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/11-27/10738874.shtml",
-      "title": "市场监管总局约谈15家电动自行车企业",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-27/10738874.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 27 Nov 2026 17:39:23 +0800",
-      "description": "中新网北京11月27日电 11月27日，市场监管总局对雅迪、台铃、爱玛、新日、小刀、绿源、金箭、九号、小牛、绿佳、绿驹、立马、极跃、赛鸽、极核等15家电动自行车企业进行集中约谈。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/11-27/10738867.shtml",
-      "title": "北京市未来产业先导区揭牌 “释能半岛”打造大科学装置成果转化示范样板",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-27/10738867.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 27 Nov 2026 17:35:55 +0800",
-      "description": "中新网北京11月27日电 北京怀柔综合性国家科学中心科技成果转化暨重点项目推进大会27日在北京雁栖湖生态发展示范区举行。大会通过政策发布、平台揭牌、项目签约、成果展示等环节，立体呈现怀柔科学城“科产融合、链通转化”的新生态与新机遇。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/11-27/10738884.shtml",
-      "title": "中国证监会同意瓦楞原纸期货和期权注册",
-      "link": "https://www.chinanews.com.cn/cj/2026/11-27/10738884.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 27 Nov 2026 17:29:02 +0800",
-      "description": "中新网11月27日电 据证监会网站消息，近日，中国证监会同意上海期货交易所瓦楞原纸期货和期权注册。中国证监会将督促上海期货交易所做好各项准备工作，确保瓦楞原纸期货和期权的平稳推出和稳健运行。",
-      "channelId": "commodity",
-      "channelName": "大宗商品",
       "region": "domestic"
     }
   ]
