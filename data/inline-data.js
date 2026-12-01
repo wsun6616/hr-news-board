@@ -1,7 +1,18 @@
 window.INLINE_HR_DATA = {
-  "updatedAt": "2026-12-01T01:11:58.175181+00:00",
+  "updatedAt": "2026-12-01T18:43:39.917327+00:00",
   "count": 100,
   "items": [
+    {
+      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261201_6138663.shtml",
+      "title": "长阳：认证服务送上门 暖心守护养老钱",
+      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261201_6138663.shtml",
+      "source": "湖北省人社厅·工作动态",
+      "pubDate": "2026-12-01 00:00",
+      "description": "“我这个月养老金怎么还没到账，是不是出了问题？”一通咨询电话里，老人语气焦急。工作人员耐心安抚的同时，迅速通过系统核查，发现老人因未按时完成养老保险待遇领取资格认证，养老金按规定暂停发放。深入沟通了解到，老人子女不在身边，自身行动不便，也不会操作智能手机，无法自主完成线上...",
+      "channelId": "practical",
+      "channelName": "社保医保实务",
+      "region": "domestic"
+    },
     {
       "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202611/t20261130_6137738.shtml",
       "title": "宜都：退休审批从“被动受理”转向“主动服务”",
@@ -1087,17 +1098,6 @@ window.INLINE_HR_DATA = {
       "source": "湖北省人社厅·工作动态",
       "pubDate": "2026-09-04 00:00",
       "description": "8月29日，荆门市人社局会同市退役军人事务局，组织亿纬动力、长城汽车、航特装备、鄂中生态等重点企业走进驻荆某部、武警某部，开展退役军人留荆就业服务活动，让即将退役的军人不出军营即可对接优质岗位，实现就业“直通车”。 活动现场，市人社局、市退役军人事务局业务骨干宣讲就业创业...",
-      "channelId": "market",
-      "channelName": "招聘市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260904_6007461.shtml",
-      "title": "郧西：开展“1131”上门服务 助力高校毕业生就业",
-      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260904_6007461.shtml",
-      "source": "湖北省人社厅·工作动态",
-      "pubDate": "2026-09-04 00:00",
-      "description": "“真没想到，就业部门的工作人员能亲自上门提供就业指导，不仅帮我理清了求职思路，还推送了实实在在的岗位信息，心里的石头总算落了地。”9月2日，家住郧西县城关镇东营社区的殷剑钦激动地说。2026年毕业于长江大学的他，当天迎来了一批特殊的“访客”——郧西县公共就业和人才服务局的上门服...",
       "channelId": "market",
       "channelName": "招聘市场",
       "region": "domestic"
