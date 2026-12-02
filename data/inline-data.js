@@ -1,7 +1,18 @@
 window.INLINE_HR_DATA = {
-  "updatedAt": "2026-12-01T18:43:39.917327+00:00",
+  "updatedAt": "2026-12-02T15:29:35.607418+00:00",
   "count": 100,
   "items": [
+    {
+      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261202_6139351.shtml",
+      "title": "随州曾都：“暖心直通车”送岗进企 助重点企业用工提速",
+      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261202_6139351.shtml",
+      "source": "湖北省人社厅·工作动态",
+      "pubDate": "2026-12-02 00:00",
+      "description": "清晨，一辆大巴从曾都区“家门口”就业服务站发车，车上坐着32名求职者，目的地是泰晶科技有限公司厂区。这是“送岗进企”暖心直通车专项服务的一次实际运行：从家门口上车，到厂门内上岗，一趟直达。 靠前服务，摸清需求打基础。泰晶科技是上交所主板上市企业、国家首批专精特新“小巨人...",
+      "channelId": "market",
+      "channelName": "招聘市场",
+      "region": "domestic"
+    },
     {
       "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261201_6138663.shtml",
       "title": "长阳：认证服务送上门 暖心守护养老钱",
@@ -1087,17 +1098,6 @@ window.INLINE_HR_DATA = {
       "source": "湖北省人社厅·工作动态",
       "pubDate": "2026-09-09 00:00",
       "description": "近日，由荆州市人社局、荆州区人社局联合主办的“才聚荆楚·凤鸣荆州”青年求职能力实训营正式开营。自9月5日开营以来，全体学员已完成自我认知、职业定位与简历制作等核心模块学习，后续还将围绕面试实战、路演展示和职场适应进行深度演练，培训节奏紧凑、成效初显。 本次实训营为期7天，...",
-      "channelId": "market",
-      "channelName": "招聘市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260904_6007464.shtml",
-      "title": "荆门：军地企联动送岗进军营 助力退役军人就业“直通车”",
-      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260904_6007464.shtml",
-      "source": "湖北省人社厅·工作动态",
-      "pubDate": "2026-09-04 00:00",
-      "description": "8月29日，荆门市人社局会同市退役军人事务局，组织亿纬动力、长城汽车、航特装备、鄂中生态等重点企业走进驻荆某部、武警某部，开展退役军人留荆就业服务活动，让即将退役的军人不出军营即可对接优质岗位，实现就业“直通车”。 活动现场，市人社局、市退役军人事务局业务骨干宣讲就业创业...",
       "channelId": "market",
       "channelName": "招聘市场",
       "region": "domestic"
