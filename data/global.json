@@ -1,100 +1,220 @@
 {
-  "updatedAt": "2026-12-05T01:35:07.947708+00:00",
+  "updatedAt": "2026-12-05T10:16:05.665098+00:00",
   "count": 50,
   "sources": [
     "Bloomberg",
     "Bloomberg · Google News",
     "CNBC",
-    "Nasdaq",
-    "Reuters · Google News"
+    "Nasdaq"
   ],
   "items": [
     {
-      "id": "https://www.nasdaq.com/articles/1-reason-ionq-could-be-best-quantum-computing-stock-buy-2027",
-      "title": "1 Reason IonQ Could Be the Best Quantum Computing Stock to Buy Before 2027",
-      "link": "https://www.nasdaq.com/articles/1-reason-ionq-could-be-best-quantum-computing-stock-buy-2027",
+      "id": "https://www.nasdaq.com/articles/nvidia-stock-buy-below-140",
+      "title": "Is Nvidia Stock a Buy Below $140?",
+      "link": "https://www.nasdaq.com/articles/nvidia-stock-buy-below-140",
       "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 01:26:05 +0000",
-      "description": "Key PointsIonQ holds the top two-qubit gate fidelity on one widely followed quantum tracker.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/warren-buffett-bet-65-his-savings-1-stock-age-20-heres-what-it-became",
-      "title": "Warren Buffett Bet 65% of His Savings on 1 Stock at Age 20. Here's What It Became.",
-      "link": "https://www.nasdaq.com/articles/warren-buffett-bet-65-his-savings-1-stock-age-20-heres-what-it-became",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 01:25:02 +0000",
-      "description": "Key PointsBuffett's GEICO shares were worth more than 65% of his net worth at the end of 1951.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/japan-style-downturn-possible-us",
-      "title": "Is a Japan-Style Downturn Possible in the U.S.?",
-      "link": "https://www.nasdaq.com/articles/japan-style-downturn-possible-us",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 01:20:02 +0000",
-      "description": "In this episode of Motley Fool Hidden Gems Investing, Motley Fool personal finance expert Robertt Brokamp discusses:",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/micron-vs-taiwan-semiconductor-capex-supercycle-big-enough-both-heres-better-buy",
-      "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
-      "link": "https://www.nasdaq.com/articles/micron-vs-taiwan-semiconductor-capex-supercycle-big-enough-both-heres-better-buy",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 01:20:02 +0000",
-      "description": "Key PointsMicron and Taiwan Semiconductor sell into the same AI data center build-out.",
+      "pubDate": "Sat, 05 Dec 2026 09:46:02 +0000",
+      "description": "Key PointsNvidia has plunged more than 40% from its October high amid the controversy surrounding CEO Jensen Huang, including his recent congressional testimony.",
       "channelId": "gtech",
       "channelName": "科技产业",
       "region": "global"
     },
     {
-      "id": "https://www.nasdaq.com/articles/if-youre-young-investor-looking-invest-ai-here-are-2-stocks-hold-next-5-years",
-      "title": "If You're a Young Investor Looking to Invest in AI, Here Are 2 Stocks to Hold for the Next 5 Years",
-      "link": "https://www.nasdaq.com/articles/if-youre-young-investor-looking-invest-ai-here-are-2-stocks-hold-next-5-years",
+      "id": "https://www.nasdaq.com/articles/4-dividend-stocks-higher-yields-coca-cola",
+      "title": "4 Dividend Stocks With Higher Yields Than Coca-Cola",
+      "link": "https://www.nasdaq.com/articles/4-dividend-stocks-higher-yields-coca-cola",
       "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 01:14:02 +0000",
-      "description": "Key PointsAlphabet's key exposure to the AI trend is through distribution.",
+      "pubDate": "Sat, 05 Dec 2026 09:35:02 +0000",
+      "description": "Key PointsProcter & Gamble has an even better dividend streak than Coca-Cola.",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/unlikely-catalyst-threatens-upend-president-donald-trumps-economy-and-ai-driven-bull",
+      "title": "An Unlikely Catalyst Threatens to Upend President Donald Trump's Economy and the AI-Driven Bull Market",
+      "link": "https://www.nasdaq.com/articles/unlikely-catalyst-threatens-upend-president-donald-trumps-economy-and-ai-driven-bull",
+      "source": "Nasdaq",
+      "pubDate": "Sat, 05 Dec 2026 09:26:02 +0000",
+      "description": "Key PointsAlthough stocks have been exceptionally volatile under President Trump, the Dow Jones Industrial Average, S&P 500, and Nasdaq Composite have thrived under his two nonconsecutive terms.",
       "channelId": "gtech",
       "channelName": "科技产业",
       "region": "global"
     },
     {
-      "id": "https://www.nasdaq.com/articles/moneyhero-mny-q3-2026-earnings-call-transcript",
-      "title": "MoneyHero (MNY) Q3 2026 Earnings Call Transcript",
-      "link": "https://www.nasdaq.com/articles/moneyhero-mny-q3-2026-earnings-call-transcript",
+      "id": "https://www.nasdaq.com/articles/barrick-mining-confirms-attack-pakistans-reko-diq-project",
+      "title": "Barrick Mining Confirms Attack At Pakistan's Reko Diq Project",
+      "link": "https://www.nasdaq.com/articles/barrick-mining-confirms-attack-pakistans-reko-diq-project",
       "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 01:12:53 +0000",
-      "description": "@media (max-width: 768px) { .image-container { width: 100% !important; float: none !important; margin: 0 0 1rem 0 !important; } } Image source: The Mo",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/musk-says-taxi-life-hard-thats-exactly-why-cybercab-might-work",
-      "title": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
-      "link": "https://www.nasdaq.com/articles/musk-says-taxi-life-hard-thats-exactly-why-cybercab-might-work",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 01:11:34 +0000",
-      "description": "Key PointsMusk said taxi work is rough on cars, so Cybercab seats must be easy to clean.",
+      "pubDate": "Sat, 05 Dec 2026 09:23:53 +0000",
+      "description": "(RTTNews) - Barrick Mining Corp. (B, ABR0.DE, ABX.TO) confirmed that an attack has occurred at its Reko Diq project in Pakistan and said it is working with local authorities to respond to the situation.",
       "channelId": "gtech",
       "channelName": "科技产业",
       "region": "global"
     },
     {
-      "id": "https://www.nasdaq.com/articles/asml-cant-build-enough-machines-stock-still-worth-holding",
-      "title": "ASML Can't Build Enough Machines. Is the Stock Still Worth Holding?",
-      "link": "https://www.nasdaq.com/articles/asml-cant-build-enough-machines-stock-still-worth-holding",
+      "id": "https://www.nasdaq.com/articles/warren-buffett-delivered-final-warning-wall-street-2026-heres-what-investors-should-do",
+      "title": "Warren Buffett Delivered a Final Warning to Wall Street in 2026. Here’s What Investors Should Do Next.",
+      "link": "https://www.nasdaq.com/articles/warren-buffett-delivered-final-warning-wall-street-2026-heres-what-investors-should-do",
       "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 01:02:31 +0000",
-      "description": "Key PointsASML is the only company that makes EUV machines essential to AI chip production.",
+      "pubDate": "Sat, 05 Dec 2026 09:22:02 +0000",
+      "description": "Key PointsWarren Buffett, chairman emeritus at Berkshire Hathaway, passed away this week following a long investing career.",
       "channelId": "gstocks",
       "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/2-payments-stocks-buy-and-hold-through-2036",
+      "title": "2 Payments Stocks to Buy and Hold Through 2036",
+      "link": "https://www.nasdaq.com/articles/2-payments-stocks-buy-and-hold-through-2036",
+      "source": "Nasdaq",
+      "pubDate": "Sat, 05 Dec 2026 09:20:02 +0000",
+      "description": "Key PointsMastercard has averaged a 28% annualized return since it went public in 2006.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/if-you-can-only-buy-1-magnificent-seven-stock-2027-make-it-1",
+      "title": "If You Can Only Buy 1 \"Magnificent Seven\" Stock Before 2027, Make It This 1",
+      "link": "https://www.nasdaq.com/articles/if-you-can-only-buy-1-magnificent-seven-stock-2027-make-it-1",
+      "source": "Nasdaq",
+      "pubDate": "Sat, 05 Dec 2026 09:15:02 +0000",
+      "description": "Key PointsThis particular player offers investors a balance between stability and growth.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/3-dividend-stocks-50-year-streaks-can-keep-raising-payouts-even-if-sell-worsens",
+      "title": "3 Dividend Stocks With 50-Year Streaks That Can Keep Raising Payouts, Even if the Sell-Off Worsens",
+      "link": "https://www.nasdaq.com/articles/3-dividend-stocks-50-year-streaks-can-keep-raising-payouts-even-if-sell-worsens",
+      "source": "Nasdaq",
+      "pubDate": "Sat, 05 Dec 2026 09:05:02 +0000",
+      "description": "Key PointsCoca-Cola, Johnson & Johnson, and Procter & Gamble have each raised their dividends for at least 64 straight years.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+      "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "description": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the c",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+      "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 05 Dec 2026 08:22:43 GMT",
+      "description": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf’s biggest producers seek to retain market share by keepi",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/it-too-late-spacex-stock-make-you-millionaire",
+      "title": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
+      "link": "https://www.nasdaq.com/articles/it-too-late-spacex-stock-make-you-millionaire",
+      "source": "Nasdaq",
+      "pubDate": "Sat, 05 Dec 2026 07:50:02 +0000",
+      "description": "Key PointsAs reported in its Q3 2026 earnings release, SpaceX is experiencing tremendous growth with its AI and satellite internet businesses.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/worried-about-ai-bubble-how-long-it-took-dot-com-stocks-recover",
+      "title": "Worried About an AI Bubble? This Is How Long It Took for Dot-Com Stocks to Recover.",
+      "link": "https://www.nasdaq.com/articles/worried-about-ai-bubble-how-long-it-took-dot-com-stocks-recover",
+      "source": "Nasdaq",
+      "pubDate": "Sat, 05 Dec 2026 07:25:02 +0000",
+      "description": "Key PointsInvestors are increasingly worried about an AI bubble.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/nvidia-stock-down-more-40-it-time-load",
+      "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
+      "link": "https://www.nasdaq.com/articles/nvidia-stock-down-more-40-it-time-load",
+      "source": "Nasdaq",
+      "pubDate": "Sat, 05 Dec 2026 06:55:02 +0000",
+      "description": "Key PointsNvidia's long-term growth opportunity remains substantial.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/theres-only-1-good-reason-pause-investing-and-even-then-be-careful",
+      "title": "There's Only 1 Good Reason to Pause Investing -- and Even Then, Be Careful",
+      "link": "https://www.nasdaq.com/articles/theres-only-1-good-reason-pause-investing-and-even-then-be-careful",
+      "source": "Nasdaq",
+      "pubDate": "Sat, 05 Dec 2026 06:31:02 +0000",
+      "description": "Key PointsA recent 11.6% decline in the S&P 500 is a reminder to investors of how volatile and risky the stock market can be.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/adobe-and-microsoft-both-have-answer-anthropic-only-1-looks-well-protected-me",
+      "title": "Adobe and Microsoft Both Have to Answer Anthropic. Only 1 Looks Well Protected to Me.",
+      "link": "https://www.nasdaq.com/articles/adobe-and-microsoft-both-have-answer-anthropic-only-1-looks-well-protected-me",
+      "source": "Nasdaq",
+      "pubDate": "Sat, 05 Dec 2026 06:13:02 +0000",
+      "description": "Key PointsAnthropic made its Claude Design app for designers and marketers, the customers behind most of Adobe's subscription revenue.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+      "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "source": "CNBC",
+      "pubDate": "Sat, 05 Dec 2026 06:00:01 GMT",
+      "description": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
+      "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 05 Dec 2026 06:00:00 GMT",
+      "description": "A Nigerian oil company, founded by two brothers once at the center of one of India’s biggest corporate scandals, is rapidly expanding its reach across Africa’s top crude producer.",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-05/huang-s-answers-vague-report-china-used-ai-to-hack-agencies",
+      "title": "Huang’s Answers Vague, Report: China Used AI to Hack Agencies",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-05/huang-s-answers-vague-report-china-used-ai-to-hack-agencies",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 05 Dec 2026 04:33:04 GMT",
+      "description": "Source: Bloomberg, 6:39",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+      "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 05 Dec 2026 03:15:20 GMT",
+      "description": "Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive.",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
       "region": "global"
     },
     {
@@ -104,72 +224,6 @@
       "source": "Bloomberg",
       "pubDate": "Sat, 05 Dec 2026 01:00:02 GMT",
       "description": "A growing roster of global names is only part of the economic opportunity.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/could-25000-invested-anthropic-help-you-retire-early",
-      "title": "Could $25,000 Invested in Anthropic Help You Retire Early?",
-      "link": "https://www.nasdaq.com/articles/could-25000-invested-anthropic-help-you-retire-early",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 00:52:02 +0000",
-      "description": "Key PointsAnthropic’s annual revenue run rate jumped from about $9 billion at the end of 2025 to roughly $81 billion as of Oct. 31.",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/servicetitan-3-key-takeaways-long-term-investors",
-      "title": "ServiceTitan: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.nasdaq.com/articles/servicetitan-3-key-takeaways-long-term-investors",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 00:44:19 +0000",
-      "description": "Key PointsServiceTitan raised its year-end Max enrollment target to nearly 800 locations.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/warren-buffett-said-he-didnt-understand-tech-heres-how-apple-became-berkshire-hathaways",
-      "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
-      "link": "https://www.nasdaq.com/articles/warren-buffett-said-he-didnt-understand-tech-heres-how-apple-became-berkshire-hathaways",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 00:42:01 +0000",
-      "description": "Key PointsIn 1999, Buffett wrote that Berkshire skipped tech because he couldn't spot which companies had lasting advantages.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/warren-buffett-paid-25-million-his-favorite-investment-all-time-it-wasnt-stock",
-      "title": "Warren Buffett Paid $25 Million for His Favorite Investment of All Time. It Wasn't a Stock.",
-      "link": "https://www.nasdaq.com/articles/warren-buffett-paid-25-million-his-favorite-investment-all-time-it-wasnt-stock",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 00:28:51 +0000",
-      "description": "Key PointsSee's Candies sold only about 2% more candy each year, yet its pretax profit rose more than sixteenfold.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/ionq-best-quantum-computing-stock-hold-10-years",
-      "title": "Is IonQ the Best Quantum Computing Stock to Hold for 10 Years?",
-      "link": "https://www.nasdaq.com/articles/ionq-best-quantum-computing-stock-hold-10-years",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 00:20:30 +0000",
-      "description": "Key PointsIonQ's third-quarter revenue grew 127% year over year to $90 million, excluding its acquisition of Skywater.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/2-key-takeaways-nvidia-ceo-jensen-huangs-latest-all-hands-meeting",
-      "title": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting",
-      "link": "https://www.nasdaq.com/articles/2-key-takeaways-nvidia-ceo-jensen-huangs-latest-all-hands-meeting",
-      "source": "Nasdaq",
-      "pubDate": "Sat, 05 Dec 2026 00:20:02 +0000",
-      "description": "Key PointsNvidia's business model is increasingly questioned by experts.",
       "channelId": "gtech",
       "channelName": "科技产业",
       "region": "global"
@@ -241,17 +295,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
-      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Fri, 04 Dec 2026 23:33:41 GMT",
-      "description": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/audio/2026-12-04/report-china-used-ai-to-hack-us-agencies-nvidia-delays-10-q-mx9lwt8d",
       "title": "Report: China Used AI to Hack US Agencies, Nvidia Delays 10-Q",
       "link": "https://www.bloomberg.com/news/audio/2026-12-04/report-china-used-ai-to-hack-us-agencies-nvidia-delays-10-q-mx9lwt8d",
@@ -260,28 +303,6 @@
       "description": "Source: Bloomberg, 5:38",
       "channelId": "gtech",
       "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
-      "title": "US suffers surprise job losses in November, but labor market not unraveling",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Fri, 04 Dec 2026 23:14:26 GMT",
-      "description": "US suffers surprise job losses in November, but labor market not unraveling Reuters",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-      "title": "Fed rate hike seen next week, with two on tap in 2027",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Fri, 04 Dec 2026 22:55:51 GMT",
-      "description": "Fed rate hike seen next week, with two on tap in 2027 Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -384,17 +405,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
-      "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Fri, 04 Dec 2026 21:58:39 GMT",
-      "description": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap Bloomberg.com",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-money-12-4-2026-video",
       "title": "Buffett's Legacy, Consumer Myths, Overnight Trading",
       "link": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-money-12-4-2026-video",
@@ -447,17 +457,6 @@
       "description": "Bitcoin’s plunge this week may have pushed a $200 million loan taken out by President Donald Trump’s social media company past a threshold that would allow its lender to liquidate the cryptocurrency pledged as collateral",
       "channelId": "gbank",
       "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-      "title": "Stocks slip on Nvidia filing delay",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Fri, 04 Dec 2026 21:44:38 GMT",
-      "description": "Stocks slip on Nvidia filing delay Reuters",
-      "channelId": "gtech",
-      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -516,28 +515,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
-      "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Fri, 04 Dec 2026 21:33:24 GMT",
-      "description": "Wall Street records sharp drop as Nvidia sparks fresh AI worries Reuters",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-04/you-want-to-be-a-stock-buyer-now-tengler-says-video",
-      "title": "You Want to Be a Buyer in This Market, Tengler Says",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-04/you-want-to-be-a-stock-buyer-now-tengler-says-video",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 04 Dec 2026 21:29:59 GMT",
-      "description": "Nancy Tengler, CEO and CIO of Laffer Tengler Investments, says you want to be a stock buyer for now if you're looking out three to six months. She says the firm is getting ready to put cash to work after they \"clear out ",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/audio/2026-12-04/stock-movers-ulta-beauty-nvidia-strategy-podcast",
       "title": "Stock Movers: Ulta Beauty, Nvidia, Strategy (Podcast)",
       "link": "https://www.bloomberg.com/news/audio/2026-12-04/stock-movers-ulta-beauty-nvidia-strategy-podcast",
@@ -557,6 +534,28 @@
       "description": "Gold Holds Gain as AI-Driven Crypto Rout Revives Haven demand Bloomberg.com",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "source": "CNBC",
+      "pubDate": "Fri, 04 Dec 2026 21:28:07 GMT",
+      "description": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "source": "CNBC",
+      "pubDate": "Fri, 04 Dec 2026 21:24:04 GMT",
+      "description": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
       "region": "global"
     }
   ]
