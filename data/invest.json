@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:15:58.761985+00:00",
+  "updatedAt": "2026-12-05T19:07:23.523955+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,94 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-05/10743526.shtml",
+      "title": "中外科学家云南腾冲论道通用人工智能",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743526.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 5 Dec 2026 22:21:54 +0800",
+      "description": "中新社云南腾冲12月5日电 (记者 韩帅南)2026年腾冲科学家论坛5日在云南腾冲开幕。论坛举办期间，人工智能(AI)发展成为中外科学家关注的议题。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-05/10743476.shtml",
+      "title": "从道地药材到全球市场：中医药供应链国际合作大会聚焦跨境协同",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743476.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 5 Dec 2026 20:30:50 +0800",
+      "description": "中新网太原12月5日电 (记者 杨静 范丽芳)中医药供应链国际合作大会5日在山西太原召开。作为2026中药供应链博览会的重要主场活动，本次大会以“链路共通·健康共筑·价值共创”为主题，搭建起政府、高校、行业协会、企业与海外驻华机构互联互通的中医药供应链合作交流平台。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-05/10743446.shtml",
+      "title": "一湾蚝田连一条运河 广西钦州大蚝的绿色转身",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743446.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 5 Dec 2026 20:09:29 +0800",
+      "description": "中新网钦州12月5日电 (记者 冯抒敏)冬日，广西钦州市茅尾海海面上，连片新型环保蚝排顺着平陆运河的水脉向远海延伸，蚝农迎来大蚝肥美的丰收时节。12月5日，在运河出海口的钦州沙井岛蚝情广场，蚝农一早将采收的鲜蚝运来，与八方游客分享丰收喜悦。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-05/10743454.shtml",
+      "title": "锦州市产业链专题交流会在京举行",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743454.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 5 Dec 2026 19:59:26 +0800",
+      "description": "中新网北京12月5日电 (陶思阅)日前，由央企投资协会、锦州市人民政府主办的锦州市石化及精细化工、冶金及新材料和先进装备制造产业链专题交流会在北京举行。中国石油、中国五矿等20余家中央企业和地方国有企业参会。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-05/10743421.shtml",
+      "title": "第三届福建红色金融研讨会在三明学院举办 聚焦金融赋能产业高质量发展",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743421.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 5 Dec 2026 19:47:22 +0800",
+      "description": "中新网三明12月5日电 (雷朝良)第三届福建红色金融研讨会暨金融赋能产业高质量发展大会5日在三明学院举办。会议由福建省社会科学界联合会主办，来自全省社科界、金融界、产业界和高校院所的150余名代表，围绕“传承弘扬红色金融精神实现‘十五五’良好开局”主题，聚焦“历史传承、时代融合、实践赋能”三大核心展开讨论。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-05/10743417.shtml",
+      "title": "畅通供需对接强化AI赋能 陕西渭南专用设备制造向新而行",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743417.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 5 Dec 2026 19:42:57 +0800",
+      "description": "中新网陕西渭南12月5日电 (记者 杨英琦 张一辰)由渭南市工业和信息化局主办、市工业经济发展促进中心承办的“铸链成群·向新向上”2026年渭南重点工业企业产品宣传推介活动专用设备制造专场4日在蒲城举办。活动聚焦专用设备制造重点产业方向，旨在为企业搭建供需对接交流平台，深挖装备制造产业配套潜力，畅通产业链上下游协作渠道。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-05/10743411.shtml",
+      "title": "长沙发布“长沙智造 全球链接”出海成果",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743411.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 5 Dec 2026 19:40:51 +0800",
+      "description": "中新网长沙12月5日电 (张雪盈)第十四届全球视频媒体论坛5日在湖南长沙举行，会上发布“长沙智造 全球链接”出海成果。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-05/10743409.shtml",
+      "title": "2026年电子信息行业发展大会在江苏盐城举行",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743409.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 5 Dec 2026 19:35:41 +0800",
+      "description": "中新网盐城12月5日电(记者 谷华)12月5日，以“聚力柔性电子驱动产业跃升”为主题的2026年电子信息行业发展大会在江苏盐城举行，大会聚焦电子信息制造业全产业链创新，推动电子信息产业智能化、绿色化、融合化发展。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-05/10743373.shtml",
       "title": "湖北襄阳布局钠电产业 壮大新能源新材料产业集群",
@@ -552,94 +640,6 @@
       "description": "中新网大连12月4日电 (记者 杨毅)大连海关4日发布消息称，近日，在大连海关所属金普海关关员监管下，25匹活马经检疫合格后顺利通关放行。随后，这批活马被运往辽宁丹东大东港口岸，经海运出口至韩国。这是大连关区首次开展活马出口业务。",
       "channelId": "trade",
       "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10742799.shtml",
-      "title": "中国工商银行牵头主承销法国外贸银行2026年第二期熊猫债",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742799.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 16:14:04 +0800",
-      "description": "12月1日，中国工商银行作为独家牵头主承销商、牵头簿记管理人和账户管理行，支持法国外贸银行在中国银行间债券市场发行10亿元人民币熊猫债。该笔债券发行期限3年，票面利率1.74%，吸引境内外投资人踊跃认购，最终发行倍数1.83倍。",
-      "channelId": "bond",
-      "channelName": "债券市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10742797.shtml",
-      "title": "中国工商银行高质量服务中意经贸合作",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742797.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 16:13:22 +0800",
-      "description": "当地时间12月1日，意大利中国商会成立20周年暨《在意中资企业发展报告》发布会在米兰举行。中国驻米兰总领事张承刚、中国驻意大利大使馆公使衔参赞罗津、中国工商银行董事长廖林，伦巴第大区副主席阿尔帕罗尼、意大利议会“中国之友”协会主席佩鲁弗等出席活动。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10742760.shtml",
-      "title": "海南深海科技惠企政策加码 科技创新券试点全国通兑",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742760.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 16:08:16 +0800",
-      "description": "中新网三亚12月4日电 (张月和)海南省科学技术厅基础研究与重大专项处处长郑妮3日表示，为支持深海科技产业发展，科技企业在海南可申领科技创新券，每家企业每年累计可申领不超过200万元，覆盖技术研发、技术转移、科技咨询、检验检测、资源共享五类服务。在深海领域，海南还试点科技创新券的全国通兑，企业可跨区域采购科技服务并享受补贴。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10742759.shtml",
-      "title": "台账里“解题”：税惠帮科创企业轻装前行",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742759.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 16:07:02 +0800",
-      "description": "中新网沈阳12月4日电 (杨茜茜)近日，记者走进中煤科工集团沈阳研究院有限公司。会议室的桌上，一本本研发费用台账摊开大半，密密麻麻的数字铺满页面。“我们有个项目，3名研发人员同时在两个课题上干活，工时分不清，这块费用到底该怎么分？”企业财务部负责研发费用归集的会计人员谷月明指着台账上交错的数据说。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10742754.shtml",
-      "title": "空天信息产业国际生态大会在渝开幕 七项重大成果集中亮相",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742754.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 15:57:45 +0800",
-      "description": "中新网重庆12月4日电 (记者 刘相琳 刘贤)空天信息产业国际生态大会4日在重庆开幕。开幕式上，七项空天信息领域的重大成果集中发布。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10742721.shtml",
-      "title": "AI驱动 互动影游赛道升温",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742721.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 15:56:17 +0800",
-      "description": "一开局就是制作精美的真人短剧，到了关键剧情点突然弹出“选项”来决定下一步剧情走向？这种结合真人短剧和文字冒险游戏的新形态，在行业里的定义名称叫“互动影游”。这种早在2023年就火过一把的短剧+游戏的新玩法，如今随着AI时代的到来再次走到了聚光灯下。最近短短两个月时间，抖音、快手、网易、腾讯这些大厂纷纷调兵遣将，开辟独立入口、上线创作工具、推出分账政策，作为影视和游戏结合的全新赛道，“互动影游”的机会和挑战是什么？AI技术的到来又能够为产",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10742705.shtml",
-      "title": "AI产业竞赛导致用电量狂飙 虚拟电厂商业价值面临重估",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742705.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 15:47:12 +0800",
-      "description": "AI产业竞赛导致用电量狂飙 “不发电”的电厂作用异军突起",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml",
-      "title": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 3 Dec 2026 23:23:43 +0800",
-      "description": "中新网杭州12月3日电(鲍梦妮)12月3日至5日，第八届浙江国际智慧交通产业博览会在杭州举办。本届大会以“勇当开路先锋 共绘交通新篇”为主题，集中展示432项交通领域新技术、新产品、新装备，勾勒智慧交通发展新图景。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
       "region": "domestic"
     }
   ]
