@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:56:18.985342+00:00",
+  "updatedAt": "2026-12-06T18:35:44.189789+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,83 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-06/10743912.shtml",
+      "title": "晶采观察丨开局之年新兴赛道活力涌现 澎湃中国经济持强劲动能",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743912.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 6 Dec 2026 21:24:33 +0800",
+      "description": "这几天，不少人在等珠海航展开幕，期待飞行表演，等候新装备亮相。这场还未启幕的蓝天盛会，背后是一股正在崛起的新力量，也串联起全年中国经济的清晰脉络。这股力量，就是中国经济的新动能：不再依靠扩张规模、铺大摊子，而是依托技术突破、持续创新与稳固的产业链，培育实实在在的新增量。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-06/10743876.shtml",
+      "title": "2026培育钻石产业大会倡议：与国际规则衔接",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743876.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 6 Dec 2026 21:00:38 +0800",
+      "description": "中新社郑州12月6日电 (记者 韩章云)6日在河南郑州举行的2026培育钻石产业大会发布《2026培育钻石产业发展报告》(简称：报告)倡议，与国际规则衔接，推进产业规范、健康、可持续发展。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-06/10743870.shtml",
+      "title": "从“走出去”到“扎下根” 我国机械工业出口量质双升",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743870.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 6 Dec 2026 20:42:55 +0800",
+      "description": "记者从中国机械工业联合会获悉，今年以来，我国机械工业出口量质双升。中国装备出海在全球市场按下全球化布局的“升级键”。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-06/10743852.shtml",
+      "title": "专家学者在沪聚焦世界经济发展的新趋势与中国经济面临的新课题",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743852.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 6 Dec 2026 19:57:04 +0800",
+      "description": "中新网上海12月6日电 (记者 陈静)5日举行的第十一届复旦首席经济学家论坛(下称：论坛)上，国际货币基金组织(IMF)原副总裁朱民指出，全球货币体系存在结构性失衡，人民币的国际货币地位与中国实体经济实力尚不匹配，推进人民币国际化既是中国经济高质量发展的内在要求，也是全球货币体系多元化发展的客观需要。",
+      "channelId": "fund",
+      "channelName": "基金产品",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-06/10743840.shtml",
+      "title": "浙江余姚：工业百强县的“新”气象",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743840.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 6 Dec 2026 19:55:50 +0800",
+      "description": "中新网宁波12月6日电(项菁)一件无拉绳窗帘配件，正从智能生产线下线；一截不含铅的铜合金棒材，将走进千家万户的浴室；一根能为算力服务器降温的橡胶管，将从这里走向世界……",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-06/10743836.shtml",
+      "title": "“六张网”背后的资金密码丨工程建设加力提效 重大水网工程资金如何保障？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743836.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 6 Dec 2026 19:29:29 +0800",
+      "description": "今年是“十五五”开局之年，我国“六张网”及相关重点领域建设预计投资超过7万亿元。这些钱从哪里来？重大工程投资大、周期长，如何让资金跟得上建设需求？从今天(6日)起，《朝闻天下》推出“年终经济观察”系列报道《六张网背后的资金密码》，看各方如何拓宽资金来源、打通融资堵点，激发“六张网”建设活力。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-06/10743791.shtml",
+      "title": "粤北翁源2230株精品国兰“飞”向美国",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743791.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 6 Dec 2026 18:22:37 +0800",
+      "description": "中新网广东韶关12月6日电 (记者 王坚)据广东省韶关市政府6日消息，8个品种、共2230株国兰近日在“中国兰花之乡”粤北韶关翁源完成检疫、装箱，经空运发往美国。这是翁源兰花首单自主出口美国订单，标志着当地特色花卉正式打开北美高端花卉市场大门。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-06/10743777.shtml",
       "title": "什么是“漂亮饭”？一顿“漂亮饭”背后有着怎样一条产业链？",
@@ -563,83 +640,6 @@
       "description": "中新网西宁12月4日电(祁增蓓)在4日召开的青海省“开局起步‘十五五’”主题系列新闻发布会知识产权保护和运用专场上，中国科学院青海盐湖研究所党委委员、副所长冯海涛表示，“十五五”期间，青海将通过全链条知识产权布局，助力世界级盐湖产业基地建设，推动钾、锂等国家战略资源开发向高端化、智能化、绿色化迈进。",
       "channelId": "macro",
       "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10743028.shtml",
-      "title": "中国建筑业加速绿色出海 海南开辟新“出海口”",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743028.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 21:09:16 +0800",
-      "description": "中新社海口12月4日电 (记者 王子谦)全球基建市场绿色低碳转型浪潮涌动，中国建筑业出海正迎来新变局。4日在海口举办的第一届海南绿色低碳发展论坛上，建筑业如何高质量绿色出海为业界所热议。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10743030.shtml",
-      "title": "湖南工艺设计“链”上未来产业 200余项创新设计成果展示",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743030.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 21:09:12 +0800",
-      "description": "中新网长沙12月4日电 (付敬懿)穿越者1号亚轨道载人飞船模型、节点式人智协同的未来概念载具、飞行汽车、太空旅行舱......工艺设计如何参与定义未来产业？12月4日，湖南创新设计展亮相2026国际工业设计博览会，探讨产业未来发展的可能。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10743022.shtml",
-      "title": "北京中关村2025年营业收入突破10万亿元",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743022.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 21:00:21 +0800",
-      "description": "中新社北京12月4日电 (记者 陈杭)位于北京的中关村国家自主创新示范区(下称“中关村”)是中国第一个国家级高新区、国家自主创新示范区。2025年中关村营业收入突破10万亿元(人民币，下同)，贡献了全部国家高新区营收的18.6%。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10743013.shtml",
-      "title": "2026国际工业设计博览会在湖南长沙开幕",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743013.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 20:49:59 +0800",
-      "description": "中新网长沙12月4日电 (付敬懿)以“设计聚智，新质筑能”为主题的2026国际工业设计博览会4日在湖南长沙开幕，300多家境内外优秀企业参展，集中展示全球工业设计领域最新发展成果，呈现国际工业设计发展前沿趋势。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10743007.shtml",
-      "title": "郑州传感产业向“新”而行 链接人工智能新赛道",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743007.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 20:49:31 +0800",
-      "description": "中新网郑州12月4日电 (记者 韩章云 范晓恒)一平方厘米的方寸之间，密密麻麻排布上百个传感触点，即使一根羽毛轻轻拂过，这层“电子皮肤”也能精准捕捉到这种微弱力道。近日，记者在位于河南郑州高新区的汉威科技集团股份有限公司(以下简称汉威科技集团)展馆看到，一枚小小的传感器，让机器人有了“触觉”。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10742996.shtml",
-      "title": "重庆何以初步构建起空天信息全产业链条？",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742996.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 20:46:33 +0800",
-      "description": "中新网重庆12月4日电 (记者 刘贤)空天信息产业国际生态大会4日在重庆开幕。记者从会上获悉，当前，重庆空天信息产业已初步构建起涵盖原材料、核心零部件及模组、卫星及低空飞行器终端制造、地面基础设施、系统集成及运营服务的全产业链条，集聚企业350余家。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10742994.shtml",
-      "title": "广州海关签发关区首份《未再加工证明》",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742994.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 20:27:14 +0800",
-      "description": "中新网广州12月4日电 (许青青 关悦)国际转口贸易再添“省钱利器”。据广州海关4日介绍，广州海关所属南沙海关3日签发了广州海关关区首份《未再加工证明》，证明一批原产自越南的袜子，在广州南沙综合保税区(下称“南沙综保区”)存储期间未进行二次加工，经广州南沙口岸中转至马来西亚。凭借该证明及相应的优惠原产地证据资料，该批货物在目的国进口时可申请享受相应的优惠关税税率。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
       "region": "domestic"
     }
   ]
