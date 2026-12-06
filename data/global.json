@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:30:01.354377+00:00",
+  "updatedAt": "2026-12-06T09:56:24.823934+00:00",
   "count": 50,
   "sources": [
     "ABC News",
@@ -10,6 +10,193 @@
     "Nasdaq"
   ],
   "items": [
+    {
+      "id": "https://www.nasdaq.com/articles/1-reason-buy-visa-stock-holiday-shopping-hits-record",
+      "title": "1 Reason to Buy Visa Stock as Holiday Shopping Hits a Record",
+      "link": "https://www.nasdaq.com/articles/1-reason-buy-visa-stock-holiday-shopping-hits-record",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 06 Dec 2026 09:40:02 +0000",
+      "description": "Key PointsRecord holiday shopping and the rise of AI shopping both run through Visa's payment network.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/spacex-and-tesla-are-closing-merger-should-you-buy-spacex-stock-they-do",
+      "title": "SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do?",
+      "link": "https://www.nasdaq.com/articles/spacex-and-tesla-are-closing-merger-should-you-buy-spacex-stock-they-do",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 06 Dec 2026 09:35:02 +0000",
+      "description": "Key PointsSpaceX and Tesla are negotiating an all-stock merger that could become the largest in corporate history.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/statistically-president-donald-trumps-tariffs-are-failing-us-economy-and-stock-market",
+      "title": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market",
+      "link": "https://www.nasdaq.com/articles/statistically-president-donald-trumps-tariffs-are-failing-us-economy-and-stock-market",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 06 Dec 2026 09:26:02 +0000",
+      "description": "Key PointsThe Dow Jones Industrial Average, S&P 500, and Nasdaq Composite have generated well-above-average annual returns under Trump, compared to most other presidents since the late 1890s.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/stock-market-underestimating-growth-stock-down-71-heres-why-its-buy-near-once-decade",
+      "title": "The Stock Market Is Underestimating This Growth Stock. Down 71%, Here's Why It's a Buy Near a Once-in-a-Decade Valuation.",
+      "link": "https://www.nasdaq.com/articles/stock-market-underestimating-growth-stock-down-71-heres-why-its-buy-near-once-decade",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 06 Dec 2026 09:25:02 +0000",
+      "description": "Key PointsSprouts is cutting prices to win back shoppers, while its new stores and e-commerce sales continue to outperform.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/prediction-what-will-happen-microns-stock-price-2027",
+      "title": "Prediction: This Is What Will Happen to Micron's Stock Price in 2027",
+      "link": "https://www.nasdaq.com/articles/prediction-what-will-happen-microns-stock-price-2027",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 06 Dec 2026 09:05:02 +0000",
+      "description": "Key PointsMicron has been riding surging memory prices.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/2-artificial-intelligence-ai-chip-stocks-could-help-set-you-life",
+      "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
+      "link": "https://www.nasdaq.com/articles/2-artificial-intelligence-ai-chip-stocks-could-help-set-you-life",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 06 Dec 2026 08:50:02 +0000",
+      "description": "Key PointsBroadcom designs custom AI chips with Google, and its AI chip revenue more than tripled to $16.7 billion in the fiscal third quarter.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/altria-raised-its-dividend-57-straight-years-heres-how-many-shares-you-need-1000-yearly",
+      "title": "Altria Raised Its Dividend 57 Straight Years. Here's How Many Shares You Need for $1,000 in Yearly Passive Income.",
+      "link": "https://www.nasdaq.com/articles/altria-raised-its-dividend-57-straight-years-heres-how-many-shares-you-need-1000-yearly",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 06 Dec 2026 08:35:02 +0000",
+      "description": "Key PointsAltria has increased its annual dividend 61 times in the past 57 years.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/why-nobody-talking-about-hidden-risk-spacex-and-tesla-merger",
+      "title": "Why Is Nobody Talking About the Hidden Risk in a SpaceX and Tesla Merger?",
+      "link": "https://www.nasdaq.com/articles/why-nobody-talking-about-hidden-risk-spacex-and-tesla-merger",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 06 Dec 2026 07:50:02 +0000",
+      "description": "Key PointsThe demand for affordable taxis won't change in a year, and the robotaxi rollout could be substantially stronger before a merger closes.",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-06/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai",
+      "title": "Adani Ports Wins Approval to Buy Shipping Terminal Near Mumbai",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 06 Dec 2026 07:10:42 GMT",
+      "description": "Adani Ports and Special Economic Zone Ltd. said Sunday it secured approval to acquire Karanja Terminal & Logistics Pvt., strengthening billionaire Gautam Adani’s expanding maritime footprint near Mumbai harbor.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/iff-3-key-takeaways-long-term-investors",
+      "title": "IFF: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.nasdaq.com/articles/iff-3-key-takeaways-long-term-investors",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 06 Dec 2026 07:04:30 +0000",
+      "description": "Key PointsIFF agreed to sell its food ingredients business for $4.3 billion.",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/qualcomm-3-key-takeaways-long-term-investors",
+      "title": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
+      "link": "https://www.nasdaq.com/articles/qualcomm-3-key-takeaways-long-term-investors",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 06 Dec 2026 07:04:23 +0000",
+      "description": "Key PointsNonhandset chip revenue will grow by over 60% in fiscal 2027.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.nasdaq.com/articles/nvidia-now-cheapest-magnificent-seven-stocks-once-generation-buying-opportunity",
+      "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity?",
+      "link": "https://www.nasdaq.com/articles/nvidia-now-cheapest-magnificent-seven-stocks-once-generation-buying-opportunity",
+      "source": "Nasdaq",
+      "pubDate": "Sun, 06 Dec 2026 06:58:02 +0000",
+      "description": "Key PointsNvidia trades at the lowest forward earnings multiple among the \"Magnificent Seven.\"",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://abcnews.com/Business/wireStory/southern-californias-famed-roscoes-house-chicken-waffles-suspends-138698872",
+      "title": "Southern California's famed Roscoe's House of Chicken and Waffles suspends operations",
+      "link": "https://abcnews.com/Business/wireStory/southern-californias-famed-roscoes-house-chicken-waffles-suspends-138698872",
+      "source": "ABC News",
+      "pubDate": "Sun, 06 Dec 2026 01:20:23 -0500",
+      "description": "Southern California soul food chain Roscoe’s House of Chicken and Waffles says it has suspended operations",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+      "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
+      "description": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+      "title": "Australia House Auctions Struggle as Property Downturn Deepens",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 06 Dec 2026 05:07:05 GMT",
+      "description": "Australia’s housing market continued to struggle, with fewer than half of homes put up for auction finding buyers for a fourth straight week, underscoring the deepening property downturn.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-06/us-defense-chief-hegseth-urges-japan-to-ramp-up-defense-spending",
+      "title": "US Defense Chief Hegseth Urges Japan to Ramp Up Defense Spending",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/us-defense-chief-hegseth-urges-japan-to-ramp-up-defense-spending",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 06 Dec 2026 03:04:16 GMT",
+      "description": "US Defense Secretary Pete Hegseth on Saturday urged Japan to increase defense spending and said Tokyo should be responsible for a greater share of the burden to protect the region, as the Asian nation prepares to revise ",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2RnYWdCdzFBLVllWE91LXZBcnlWTFA2SEFwTTFycUFUcktUZ3J4N0VSYmZndXAxY1hDSFJPekNuN0NzNTBCVFdaTFlQeXBuN1RLdm1PblEwdldEVU9nVW9iUjZYUVhTaVhINEY5c3p4NWhtVHdOQUV5bGpfTkd3bGtTTWktUDFGQURrRTZCNU9mR1hucnpsR0kxUExGeUpwb3NYWUFCTmhuTW9FZ3EybXJXNjBObXhuT1U4?oc=5",
+      "title": "What 23-Hour Trading on Wall Street Means for Investors in Asia",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2RnYWdCdzFBLVllWE91LXZBcnlWTFA2SEFwTTFycUFUcktUZ3J4N0VSYmZndXAxY1hDSFJPekNuN0NzNTBCVFdaTFlQeXBuN1RLdm1PblEwdldEVU9nVW9iUjZYUVhTaVhINEY5c3p4NWhtVHdOQUV5bGpfTkd3bGtTTWktUDFGQURrRTZCNU9mR1hucnpsR0kxUExGeUpwb3NYWUFCTmhuTW9FZ3EybXJXNjBObXhuT1U4?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Sun, 06 Dec 2026 01:00:00 GMT",
+      "description": "What 23-Hour Trading on Wall Street Means for Investors in Asia Bloomberg",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
     {
       "id": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
       "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
@@ -22,91 +209,14 @@
       "region": "global"
     },
     {
-      "id": "https://www.nasdaq.com/articles/prediction-ai-trade-will-do-end-2027",
-      "title": "Prediction: The AI Trade Will Do This by the End of 2027",
-      "link": "https://www.nasdaq.com/articles/prediction-ai-trade-will-do-end-2027",
-      "source": "Nasdaq",
-      "pubDate": "Sun, 06 Dec 2026 00:20:02 +0000",
-      "description": "Key PointsSince early 2023, investors have been willing to give most artificial intelligence companies the benefit of the doubt.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUdjMnF3VnJhdXFHeXRfNUV4VElSdVFkcl9vMmZFbE1SVWhJZHZuWjNhRkQ4YUJ3Rm1hODhXbzZaSnF4elZoNFFHYXdfZmRiVlhEQnRseXFkTjFnUmRHQjBRa1FLa3hOM0VSc254dXA4YVc4VUF1NGlIcFEtS2l5QlM5eHJaeEprOFg3Q3J3RzJPbVNNU05Eb0E0TGlhR0hxdi1fNmdMSUhVeHZ0cWc?oc=5",
       "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-      "source": "Bloomberg",
-      "pubDate": "Sun, 06 Dec 2026 00:13:07 GMT",
-      "description": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede t",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUdjMnF3VnJhdXFHeXRfNUV4VElSdVFkcl9vMmZFbE1SVWhJZHZuWjNhRkQ4YUJ3Rm1hODhXbzZaSnF4elZoNFFHYXdfZmRiVlhEQnRseXFkTjFnUmRHQjBRa1FLa3hOM0VSc254dXA4YVc4VUF1NGlIcFEtS2l5QlM5eHJaeEprOFg3Q3J3RzJPbVNNU05Eb0E0TGlhR0hxdi1fNmdMSUhVeHZ0cWc?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Sun, 06 Dec 2026 00:13:00 GMT",
+      "description": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says Bloomberg",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/magnachip-3-key-takeaways-long-term-investors",
-      "title": "Magnachip: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.nasdaq.com/articles/magnachip-3-key-takeaways-long-term-investors",
-      "source": "Nasdaq",
-      "pubDate": "Sun, 06 Dec 2026 00:05:34 +0000",
-      "description": "Key PointsMagnachip projects announcing approximately 85 new products by late 2026.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/arbe-3-key-takeaways-long-term-investors",
-      "title": "Arbe: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.nasdaq.com/articles/arbe-3-key-takeaways-long-term-investors",
-      "source": "Nasdaq",
-      "pubDate": "Sun, 06 Dec 2026 00:05:22 +0000",
-      "description": "Key PointsHiRain selected Arbe's chipset for a Chinese Level 3 vehicle program.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/blue-owl-3-key-takeaways-long-term-investors",
-      "title": "Blue Owl: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.nasdaq.com/articles/blue-owl-3-key-takeaways-long-term-investors",
-      "source": "Nasdaq",
-      "pubDate": "Sun, 06 Dec 2026 00:05:01 +0000",
-      "description": "Key PointsBlue Owl generated adjusted net investment income of $0.33 per share.",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/evogene-3-key-takeaways-long-term-investors",
-      "title": "Evogene: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.nasdaq.com/articles/evogene-3-key-takeaways-long-term-investors",
-      "source": "Nasdaq",
-      "pubDate": "Sun, 06 Dec 2026 00:04:34 +0000",
-      "description": "Key PointsChemPass AI generated novel drug candidates for acute graft-versus-host disease.",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/futu-3-key-takeaways-long-term-investors",
-      "title": "Futu: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.nasdaq.com/articles/futu-3-key-takeaways-long-term-investors",
-      "source": "Nasdaq",
-      "pubDate": "Sun, 06 Dec 2026 00:04:28 +0000",
-      "description": "Key PointsTotal funded accounts reached 4 million, up 27.9% year-over-year.",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
-      "region": "global"
-    },
-    {
-      "id": "https://www.nasdaq.com/articles/cooper-companies-3-key-takeaways-long-term-investors",
-      "title": "Cooper Companies: 3 Key Takeaways for Long-Term Investors",
-      "link": "https://www.nasdaq.com/articles/cooper-companies-3-key-takeaways-long-term-investors",
-      "source": "Nasdaq",
-      "pubDate": "Sun, 06 Dec 2026 00:04:24 +0000",
-      "description": "Key PointsHungary plant consolidation will generate at least $50 million annually.",
-      "channelId": "gcompany",
-      "channelName": "公司商业",
       "region": "global"
     },
     {
@@ -154,23 +264,12 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWU0yTGgtX21DTTZmWnZsUlNzTVBWZ0dCZi0tZGNjdlpsVFlkYXZBQmg4SzhLNXZIa2ZzZG5IdV95Z2tYVDB2X1pzZUpGSzF3ZXhUcGpEb3FLaWZ1LWRERTlDeV9RdENCYUR3cFdXcXVQUUVpR0FjUXljV0lYc0Rvb2dRaFBwZks5SkU1Yy1aSDRIMUo0X2N4OUszN3JDOVBwZE1zNnN0MmMyT3dMM0hiTnBXekFqY0U?oc=5",
-      "title": "AI’s First Victim May Turn Out to Be Crypto: Merryn Talks Money - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWU0yTGgtX21DTTZmWnZsUlNzTVBWZ0dCZi0tZGNjdlpsVFlkYXZBQmg4SzhLNXZIa2ZzZG5IdV95Z2tYVDB2X1pzZUpGSzF3ZXhUcGpEb3FLaWZ1LWRERTlDeV9RdENCYUR3cFdXcXVQUUVpR0FjUXljV0lYc0Rvb2dRaFBwZks5SkU1Yy1aSDRIMUo0X2N4OUszN3JDOVBwZE1zNnN0MmMyT3dMM0hiTnBXekFqY0U?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Sat, 05 Dec 2026 21:39:59 GMT",
-      "description": "AI’s First Victim May Turn Out to Be Crypto: Merryn Talks Money Bloomberg.com",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
       "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
-      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
+      "source": "Bloomberg · Google News",
       "pubDate": "Sat, 05 Dec 2026 21:00:00 GMT",
-      "description": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of interest-rate increases by the world’s biggest central banks as policymakers crank up efforts to contain inflation.",
+      "description": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes Bloomberg",
       "channelId": "gbank",
       "channelName": "央行利率",
       "region": "global"
@@ -199,11 +298,11 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1VhbktYOHM4ZklOeFVNYmQ4RnltR2VWUl9GYlJyUXY3TGlrU2RKU0VycTRKRDhENWkxc21SZFVnMlZ4c2pXNDFnNnFLdnR6YVA0T0tTQjEtcWFoMVd2YW1xbDM2d3UyMGFaZTg1MWs4M3VURmZRX0NkR1l1VnppVUdWVndCazNTWUVIeGg1THNxVlNfYTREZVE1VUNQTmpDTjZXZzFFY1FIdVppZm9KSQ?oc=5",
-      "title": "In AI Tug of War, US Bond Investors Gain Ground - Bloomberg.com",
+      "title": "In AI Tug of War, US Bond Investors Gain Ground",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1VhbktYOHM4ZklOeFVNYmQ4RnltR2VWUl9GYlJyUXY3TGlrU2RKU0VycTRKRDhENWkxc21SZFVnMlZ4c2pXNDFnNnFLdnR6YVA0T0tTQjEtcWFoMVd2YW1xbDM2d3UyMGFaZTg1MWs4M3VURmZRX0NkR1l1VnppVUdWVndCazNTWUVIeGg1THNxVlNfYTREZVE1VUNQTmpDTjZXZzFFY1FIdVppZm9KSQ?oc=5",
       "source": "Bloomberg · Google News",
       "pubDate": "Sat, 05 Dec 2026 20:00:00 GMT",
-      "description": "In AI Tug of War, US Bond Investors Gain Ground Bloomberg.com",
+      "description": "In AI Tug of War, US Bond Investors Gain Ground Bloomberg",
       "channelId": "gbank",
       "channelName": "央行利率",
       "region": "global"
@@ -294,17 +393,6 @@
       "description": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
       "channelId": "gtech",
       "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
-      "title": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS0VIbzMtVTdNVnVfY3hoNlB1ekZsOGhubG1YRGlzb1JNVFBjeGpYZ0xlVXpPNlBBU2JQU3VIUkc3NFhZdW5RaHgxLTBrZmw2SjdUYTg2eGh0UjFfYU5xTkROTFFBU1lKSUk4YlR1SmlCeUVUQlNTNnNsZTRrM3hsUGREUTduSElXT3c0bDZzaG1tbXBzWFN6R1ZFZDBJTnpXZnhzdTlkUy13dnJtSl9LSWdsOA?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Sat, 05 Dec 2026 15:15:09 GMT",
-      "description": "Lawyers Suing Nvidia Seize ‘Gold Mine’ in Huang Senate Testimony Bloomberg.com",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
       "region": "global"
     },
     {
@@ -418,17 +506,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-05/huang-vague-on-exports-affairs-in-transcripts-us-pilot-rescued",
-      "title": "Huang Vague on Exports, Affairs in Transcripts, US Pilot Rescued",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-05/huang-vague-on-exports-affairs-in-transcripts-us-pilot-rescued",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 05 Dec 2026 13:05:27 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
       "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
       "link": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
@@ -448,17 +525,6 @@
       "description": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
       "channelId": "gtech",
       "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-05/macro-matters-bny-s-granet-on-treasuries-repo-and-fed-policy",
-      "title": "Macro Matters: BNY’s Granet on Treasuries, Repo and Fed Policy",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-05/macro-matters-bny-s-granet-on-treasuries-repo-and-fed-policy",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 05 Dec 2026 13:00:00 GMT",
-      "description": "With Treasury funding markets showing signs of strain and the Federal Reserve still focused on inflation, investors are weighing how market structure and monetary policy could shape rates in 2027. Jason Granet, chief inv",
-      "channelId": "gbank",
-      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -492,72 +558,6 @@
       "description": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
       "channelId": "gtech",
       "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-05/world-bank-vows-to-protect-low-cost-aid-amid-donor-squeeze",
-      "title": "World Bank Vows to Protect Low-Cost Aid Amid Donor Squeeze",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-05/world-bank-vows-to-protect-low-cost-aid-amid-donor-squeeze",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 05 Dec 2026 12:00:00 GMT",
-      "description": "The World Bank aims to preserve access to grants and affordable loans for the world’s poorest countries even as rich donor nations face mounting budget pressures, one of its top officials said in an interview, as the ban",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/newsletters/2026-12-05/china-trade-lessons-from-carter-era-treasury-chief-new-economy",
-      "title": "China Trade Lessons From Carter-Era Treasury Chief: New Economy",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-05/china-trade-lessons-from-carter-era-treasury-chief-new-economy",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 05 Dec 2026 11:45:02 GMT",
-      "description": "At 100, Michael Blumenthal explains how to address Washington’s missteps in dealing with Beijing.",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-05/nvidia-ceo-to-testify-again-next-week-f-16-pilot-rescued-more",
-      "title": "Nvidia CEO to Testify Again Next Week, F-16 Pilot Rescued, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-05/nvidia-ceo-to-testify-again-next-week-f-16-pilot-rescued-more",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 05 Dec 2026 11:39:24 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-      "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 05 Dec 2026 10:35:45 GMT",
-      "description": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the United Arab Emirates’ Fujairah port, raising fresh concerns over the safety of commercial shipping in the region.",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYjNrOE1XWVB2VDBmYWtoLVVjS0RsNVRLa1ZtS0s3T2QzaXNHMktnT3FSeFk2by1JMTlQMmtuRUJEVGtvNGViVEpnd3NJUDFPeXpYRWdWdkFQbFk5UkRFd1V1R2xRSUhFaVlZQ1dWak5hT3RIbXVCU0xqRklfR0JPTU5aLVpXV1g1MFd6MUxGaUdKbEZuaDJEcTY1XzJTdWtnRHNuTGRlWVJ3QzBqdkRZQkxqOU1ZbmtFUWc?oc=5",
-      "title": "Charting the Global Economy: US Employers Reduce Payrolls - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYjNrOE1XWVB2VDBmYWtoLVVjS0RsNVRLa1ZtS0s3T2QzaXNHMktnT3FSeFk2by1JMTlQMmtuRUJEVGtvNGViVEpnd3NJUDFPeXpYRWdWdkFQbFk5UkRFd1V1R2xRSUhFaVlZQ1dWak5hT3RIbXVCU0xqRklfR0JPTU5aLVpXV1g1MFd6MUxGaUdKbEZuaDJEcTY1XzJTdWtnRHNuTGRlWVJ3QzBqdkRZQkxqOU1ZbmtFUWc?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Sat, 05 Dec 2026 10:00:00 GMT",
-      "description": "Charting the Global Economy: US Employers Reduce Payrolls Bloomberg.com",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november",
-      "title": "World Economy Latest: US Employers Cut Jobs Unexpectedly in November",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 05 Dec 2026 10:00:00 GMT",
-      "description": "US employers unexpectedly shed jobs in November and prior months were marked down, continuing a stretch of uneven hiring this year despite a strong economic expansion.",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
       "region": "global"
     }
   ]
