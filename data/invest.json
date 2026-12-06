@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:07:23.523955+00:00",
+  "updatedAt": "2026-12-06T01:29:55.942740+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,28 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml",
+      "title": "“算力金属”爆发，价格大涨350%！",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 6 Dec 2026 08:49:04 +0800",
+      "description": "AI算力产业链，带动“算力金属”需求。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-06/10743555.shtml",
+      "title": "国产储能产品走俏海外 订单按小时调度发货",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743555.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 6 Dec 2026 06:46:50 +0800",
+      "description": "临近年底，广东深圳储能企业迎来集中出货高峰，便携储能、家庭储能产品在欧洲、北美等市场持续热销，部分品类出现脱销。火热行情快速传导至生产端，企业满负荷运转、两班倒赶交付，部分企业订单已排至明年一季度。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-05/10743526.shtml",
       "title": "中外科学家云南腾冲论道通用人工智能",
@@ -618,28 +640,6 @@
       "description": "伸手向企业要钱，再次被划下红线。",
       "channelId": "macro",
       "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10742829.shtml",
-      "title": "2026闽宁低空经济产业对接大会在宁夏举办",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742829.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 16:36:11 +0800",
-      "description": "中新网宁夏红寺堡12月4日电 (记者 杨迪)12月2日至4日，2026闽宁低空经济产业对接大会暨红寺堡区招商推介会在宁夏吴忠市红寺堡区举办，宁夏、福建两地企业、政府代表以低空经济为纽带，深化闽宁协作、共拓产业蓝海、共促高质量发展。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-04/10742828.shtml",
-      "title": "大连关区首次开展活马出口业务",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10742828.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 4 Dec 2026 16:35:25 +0800",
-      "description": "中新网大连12月4日电 (记者 杨毅)大连海关4日发布消息称，近日，在大连海关所属金普海关关员监管下，25匹活马经检疫合格后顺利通关放行。随后，这批活马被运往辽宁丹东大东港口岸，经海运出口至韩国。这是大连关区首次开展活马出口业务。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
       "region": "domestic"
     }
   ]
