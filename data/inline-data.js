@@ -1,7 +1,18 @@
 window.INLINE_HR_DATA = {
-  "updatedAt": "2026-12-07T23:37:40.028355+00:00",
+  "updatedAt": "2026-12-08T09:57:51.340919+00:00",
   "count": 100,
   "items": [
+    {
+      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261208_6142563.shtml",
+      "title": "襄阳襄城：“社保诉求直通车”开进社区",
+      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261208_6142563.shtml",
+      "source": "湖北省人社厅·工作动态",
+      "pubDate": "2026-12-08 00:00",
+      "description": "日前，襄阳市襄城社保办事处主动走访社区和街道便民服务站，张贴“社保诉求直通车”二维码，向社区工作人员和办事群众演示直通车操作流程。这是自10月份全省社保诉求直通车上线以来，围绕“让群众少跑腿、让诉求快落地”开展的基层推广行动，直通车正逐步成为社保权益维护的“第一入口”。 ...",
+      "channelId": "practical",
+      "channelName": "社保医保实务",
+      "region": "domestic"
+    },
     {
       "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261204_6140677.shtml",
       "title": "石首：仲裁院送上定制“法治体检”助企规范用工",
@@ -1087,17 +1098,6 @@ window.INLINE_HR_DATA = {
       "source": "湖北省人社厅·工作动态",
       "pubDate": "2026-09-11 00:00",
       "description": "9月8日，由三峡大学、宜昌市人力资源和社会保障局、西陵区人力资源和社会保障局联合主办的“才聚西陵 职启金秋”2026年西陵区求职能力实训营正式开营。本次实训营为期三天，旨在帮助高校毕业生及待业青年提升求职能力，助力青年群体实现更高质量就业。 开营仪式上，西陵区公共就业服务中心...",
-      "channelId": "market",
-      "channelName": "招聘市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260911_6011730.shtml",
-      "title": "红安：多措并举促就业 全力护航高校毕业生启航",
-      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260911_6011730.shtml",
-      "source": "湖北省人社厅·工作动态",
-      "pubDate": "2026-09-11 00:00",
-      "description": "今年以来，红安县公共就业与人才服务中心紧扣全县高质量发展大局，立足主责主业，优化服务流程，创新服务载体，着力破解高校毕业生就业痛点难点，为县域经济发展筑牢根基。 搭建平台，拓宽毕业生就业路径 围绕高校毕业生、返乡青年等重点群体，常态化开展专场招聘、职业指导、岗位推介...",
       "channelId": "market",
       "channelName": "招聘市场",
       "region": "domestic"
