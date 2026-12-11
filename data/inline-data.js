@@ -1,7 +1,51 @@
 window.INLINE_HR_DATA = {
-  "updatedAt": "2026-12-10T11:06:59.159303+00:00",
+  "updatedAt": "2026-12-11T05:22:59.185294+00:00",
   "count": 100,
   "items": [
+    {
+      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261211_6144961.shtml",
+      "title": "鄂州：推动治理欠薪从“末端清欠”向“源头防欠”转变",
+      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261211_6144961.shtml",
+      "source": "湖北省人社厅·工作动态",
+      "pubDate": "2026-12-11 00:00",
+      "description": "今年以来，鄂州市把治欠工作与经济社会发展一体谋划，着力推动由末端清欠向源头防欠、由部门单打向体系共治、由个案化解向制度固化“三个转变”，以责任清单化、办理闭环化、监管数字化、惩戒联动化、制度长效化协同发力，构建起源头预防、过程监管、末端惩戒相互衔接的全链条治理体系。 ...",
+      "channelId": "cases",
+      "channelName": "劳动争议案例",
+      "region": "domestic"
+    },
+    {
+      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261211_6144955.shtml",
+      "title": "宜昌西陵：流动仲裁进园区 便民维权零距离",
+      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261211_6144955.shtml",
+      "source": "湖北省人社厅·工作动态",
+      "pubDate": "2026-12-11 00:00",
+      "description": "为提升西陵区劳动争议处置效能，打通群众维权“最后一公里”，12月7日，宜昌市西陵区劳动人事争议仲裁委员会派驻宜昌市人力资源服务产业园仲裁庭举行首场派驻庭审，标志着西陵区劳动仲裁服务迈出下沉一线的重要一步，实现劳资纠纷就近审理、就地化解。 派驻仲裁庭打破传统场地束缚，将仲裁...",
+      "channelId": "cases",
+      "channelName": "劳动争议案例",
+      "region": "domestic"
+    },
+    {
+      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261211_6144949.shtml",
+      "title": "黄冈黄州：进校精准揽才 促高校毕业生就业",
+      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261211_6144949.shtml",
+      "source": "湖北省人社厅·工作动态",
+      "pubDate": "2026-12-11 00:00",
+      "description": "12月10日，黄冈市黄州区人社局组织14家企业走进湖北师范大学文理学院，带去306个岗位，现场97名毕业生达成就业意向。这是该局落实“职引未来——2026年全国人力资源市场高校毕业生就业服务专项行动”的一次具体行动。 岗位围绕产业需求设置，并按专业方向匹配。黄州区人社局立足本地产业实...",
+      "channelId": "market",
+      "channelName": "招聘市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261211_6144937.shtml",
+      "title": "枝江：打通“培训—取证—就业”闭环 赋能现代化工产业",
+      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261211_6144937.shtml",
+      "source": "湖北省人社厅·工作动态",
+      "pubDate": "2026-12-11 00:00",
+      "description": "近日，枝江市2026年第2期化工单元操作工岗前培训在湖北横佑生物科技有限公司生产车间开班，15名新入职员工将接受为期三天的实战化训练。此前，首期培训的41名学员已顺利结业并走上工作岗位，实现“结业即上岗”。这是枝江市人社局聚焦现代化工产业需求，打通“培训—取证—就业”闭环的生动实...",
+      "channelId": "market",
+      "channelName": "招聘市场",
+      "region": "domestic"
+    },
     {
       "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261208_6142563.shtml",
       "title": "襄阳襄城：“社保诉求直通车”开进社区",
@@ -1056,50 +1100,6 @@ window.INLINE_HR_DATA = {
       "description": "近日，黄冈市人社局主办的“工伤预防进校园”专题培训走进黄冈科新技工学校，为毕业班学生送上就业“安全防护指南”。 活动现场，同学们先后参与心肺复苏实操、隐患排查、VR事故模拟、触电体验等互动实训项目，直观感知各类职场安全隐患。随后，工伤预防专家带来沉浸式教学，市人社局业务...",
       "channelId": "cases",
       "channelName": "劳动争议案例",
-      "region": "domestic"
-    },
-    {
-      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260914_6013063.shtml",
-      "title": "黄石下陆：首场高校毕业生求职训练营开营 助力青年就地就业",
-      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260914_6013063.shtml",
-      "source": "湖北省人社厅·工作动态",
-      "pubDate": "2026-09-14 00:00",
-      "description": "近日，黄石市下陆区“青春逐梦下陆 求职赋能启航”高校毕业生社区求职训练营在神牛社区开营。经过逐一对接，52名有求职意愿的离校未就业大学生齐聚现场。本次活动紧扣“冲刺毕业季”专项行动部署，集合技能实训、定向企业参访、现场招聘于一体，为离校未就业高校毕业生搭建成长对接平台。 ...",
-      "channelId": "market",
-      "channelName": "招聘市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260914_6013050.shtml",
-      "title": "十堰：把话筒递给参保群众 用身边故事解读社保政策",
-      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260914_6013050.shtml",
-      "source": "湖北省人社厅·工作动态",
-      "pubDate": "2026-09-14 00:00",
-      "description": "失业期间，社保怎样为生活托底？企业规范参保，可以享受哪些政策红利？9月10日，十堰市社会保险局联合市就业局推出的《我身边的社保故事》主题直播正式开播。 直播中，有劳动者讲述失业低谷期靠领取失业金、参加技能培训稳住生活节奏、安心再就业的亲身经历；有企业分享参保的真实感受，细...",
-      "channelId": "practical",
-      "channelName": "社保医保实务",
-      "region": "domestic"
-    },
-    {
-      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260911_6011749.shtml",
-      "title": "郧西：社保政策入企宣讲 推动惠企红利直达快享",
-      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260911_6011749.shtml",
-      "source": "湖北省人社厅·工作动态",
-      "pubDate": "2026-09-11 00:00",
-      "description": "近日，郧西县公共就业和人才服务局组建工作专班，深入郧西天河工业园区、河夹绿色低碳数字化新型园区，逐一走访园区企业，面对面宣讲社保补贴扩围等惠企惠民政策，推动惠企红利从“纸上”落到“账上”。 “以前是我们找政策，现在是政策主动找上门，这样的服务真贴心！”在天河工业园区，...",
-      "channelId": "practical",
-      "channelName": "社保医保实务",
-      "region": "domestic"
-    },
-    {
-      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260911_6011734.shtml",
-      "title": "宜昌西陵：2026年求职能力实训营开营 精准赋能青年就业",
-      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260911_6011734.shtml",
-      "source": "湖北省人社厅·工作动态",
-      "pubDate": "2026-09-11 00:00",
-      "description": "9月8日，由三峡大学、宜昌市人力资源和社会保障局、西陵区人力资源和社会保障局联合主办的“才聚西陵 职启金秋”2026年西陵区求职能力实训营正式开营。本次实训营为期三天，旨在帮助高校毕业生及待业青年提升求职能力，助力青年群体实现更高质量就业。 开营仪式上，西陵区公共就业服务中心...",
-      "channelId": "market",
-      "channelName": "招聘市场",
       "region": "domestic"
     }
   ]
