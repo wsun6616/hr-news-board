@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:13:49.751241+00:00",
+  "updatedAt": "2026-12-13T05:04:38.863061+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,160 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-13/10747739.shtml",
+      "title": "助力“三峡药库”建设 这场大会在巫山举行",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747739.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 13 Dec 2026 11:49:05 +0800",
+      "description": "中新网重庆12月13日电 (张旭)12月12日，三峡库区(巫山)中药材产业高质量发展大会在当地举行。大会以“峡江沃土孕育道地百草 八方智汇共筑三峡药库”为主题，以巫山为蓝本，探索深度挖掘丰富的中药材资源，推动三峡库区中药材产业实现高质量发展。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-13/10747723.shtml",
+      "title": "2027年金融工作定调！三个信号关系你我钱袋子",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747723.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 13 Dec 2026 11:15:45 +0800",
+      "description": "财经老王丨2027年金融工作定调！三个信号关系你我钱袋子",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-13/10747697.shtml",
+      "title": "国际人士瞩目中央经济工作会议为世界发展注入稳定性",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747697.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 13 Dec 2026 10:23:08 +0800",
+      "description": "新华社北京12月12日电(记者杜静#8195;俞懋峰)中央经济工作会议日前在北京闭幕，会议释放的鲜明信号牵动世界目光。国际人士认为，会议对当前经济形势的判断客观务实，提出的工作要求方向明确，将进一步坚定发展信心、稳定发展预期。在变乱交织的世界中，持续保持定力、不断积聚发展动能的中国本身，就是世界经济的稳定力量和机遇所在。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-13/10747695.shtml",
+      "title": "纳米大片流水线桌面版上线：AI接手电脑，创意直达成片",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747695.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 13 Dec 2026 10:19:16 +0800",
+      "description": "近日，纳米大片流水线桌面客户端正式上线，将AI操作电脑的能力融入视频制作。创作者可以让AI使用浏览器寻找参考、衔接本地素材，并操作电脑软件推进后期制作。配合更丝滑的大画布和网页、桌面双端联动，此次升级进一步打通从创意到成片的制作流程。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-12/10747640.shtml",
+      "title": "中央经济工作会议两次提到\"六张网\"，释放了哪些信号？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747640.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 12 Dec 2026 23:30:56 +0800",
+      "description": "央广网北京12月11日消息(记者 万玉航)12月9日至10日召开的中央经济工作会议，两次提到“六张网”：一处是在“培育和激发内需潜力部分，与“促进投资止跌回稳”并列；另一处是在货币政策部署中，被列入金融机构重点支持领域。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-12/10747631.shtml",
+      "title": "千万辆出口背后 看动力电池如何把整条产业链带向全球",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747631.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 12 Dec 2026 23:07:31 +0800",
+      "description": "中央经济工作会议为明年经济工作作出重要部署，在推动经济转型发展方面强调要因地制宜发展新质生产力，加快建设现代化产业体系，深入推进“人工智能+”行动，扩大高水平对外开放。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-12/10747628.shtml",
+      "title": "点“经”之笔丨关键时期，我国经济如何争取主动权？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747628.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 12 Dec 2026 23:01:59 +0800",
+      "description": "明年经济怎么干？企业关心订单和投资，百姓关心就业和收入，市场关心消费和预期。12月9日至10日举行的中央经济工作会议给出了信号：“我们要把握新情况，争取主动权”。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-12/10747618.shtml",
+      "title": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747618.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 12 Dec 2026 22:32:17 +0800",
+      "description": "中新网哈尔滨12月12日电(记者 王妮娜)12月12日，黑龙江省对俄农业产业协会第二届第四次理事会在哈尔滨召开。记者从会上获悉，该协会成立十三年来，会员企业已发展至122家，与俄方共同种植面积达1000多万亩，累计回运大豆1500多万吨，为保障国家粮食安全、推动黑龙江对俄农业合作高质量发展作出积极贡献。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-12/10747615.shtml",
+      "title": "一条牛仔裤的突围：广西“世界裤都”逐绿向新",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747615.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 12 Dec 2026 22:28:41 +0800",
+      "description": "中新网广西玉林12月12日电(记者 黄艳梅 蒋雪林)南流江畔，广西玉林(福绵)节能环保产业园内蒸汽管道纵横交错，污水处理设施昼夜不息。每天，超百万条牛仔裤在这片园区完成水洗，随后发往全球市场。这里支撑着“世界裤都”广西玉林市福绵区的产业底盘——全产业链年产值突破300亿元(人民币，下同)，年产牛仔服装12亿件(套)。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-12/10747590.shtml",
+      "title": "挪威输华水产品首次通过检验检疫证书联网核查通关",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747590.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 12 Dec 2026 21:31:52 +0800",
+      "description": "中新网大连12月12日电 (记者 杨毅) 在大连海关所属大窑湾海关关员监管下，自挪威进口的21吨冷冻北方长额虾经检验检疫电子证书联网核查无误后，11日顺利通关放行。这是全国首票通过检验检疫电子证书联网核查通关的挪威输华水产品，为中挪水产品贸易跨境数据治理开启全新模式。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-12/10747582.shtml",
+      "title": "宁夏出台新规规范贺兰山东麓葡萄酒地理标志专用标志使用 2027年1月起实施",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747582.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 12 Dec 2026 21:21:30 +0800",
+      "description": "中新网银川12月12日电 (记者 李佩珊)记者12日从宁夏贺兰山东麓葡萄酒产业园区管委会获悉，宁夏知识产权局、宁夏贺兰山东麓葡萄酒产业园区管委会联合印发《宁夏贺兰山东麓葡萄酒地理标志专用标志使用管理办法》(下称《办法》)对该地理标志专用标志的申请、使用、保护、监管作出全流程规范，《办法》将于2027年1月1日正式施行。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-12/10747543.shtml",
+      "title": "中国商务部约谈通用汽车等美国车企",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747543.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 12 Dec 2026 20:55:20 +0800",
+      "description": "中新社北京12月12日电 中国商务部新闻发言人12日表示，商务部近日约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-12/10747517.shtml",
+      "title": "国际锐评丨中国经济“任务书”为世界提供了“机遇清单”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747517.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 12 Dec 2026 20:17:14 +0800",
+      "description": "作为世界第二大经济体，中国经济走向关乎着世界经济增长。2027年，中国经济怎么干？将给世界带来哪些机遇？12月9日至10日举行的中央经济工作会议，为国际社会提供了重要观察窗口。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-12/10747560.shtml",
+      "title": "加入世贸组织25周年 中国恪守承诺 推动共同发展",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747560.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 12 Dec 2026 20:12:44 +0800",
+      "description": "今年是中国加入世界贸易组织25周年。加入世贸组织25年来，中国恪守“入世”承诺，深度融入全球价值链，不断共享发展机遇、贡献治理智慧，始终以开放之姿拥抱世界，以融合之势汇聚合力，以发展之效普惠各方。中国坚持对外开放，不仅通过“入世”实现经济和贸易快速发展，也通过自身发展为全球经贸注入源源不断的“中国动能”。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-12/10747558.shtml",
       "title": "全球洞察│世行前副行长：“六张网”建设支持中国经济释放潜能、增强韧性",
@@ -486,160 +640,6 @@
       "description": "日前，机票价格走低，准备元旦前错峰出行的人们迎来利好。尽管燃油附加费连涨，但部分航线即便加上民航发展基金和燃油附加费，价格仍低于高铁。航旅纵横民航官方直销平台大数据显示，12月12日至19日，北京出发的国内机票价格(不含税)环比回调约6%，多条热门航线为旅客冬季出行提供了实惠折扣。",
       "channelId": "fund",
       "channelName": "基金产品",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-11/10746668.shtml",
-      "title": "12月11日央行开展2560亿元隔夜逆回购操作",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-11/10746668.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 11 Dec 2026 09:42:13 +0800",
-      "description": "中新网12月11日电 据中国人民银行网站消息，2026年12月11日中国人民银行以固定利率、数量招标方式开展了2560亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-11/10746698.shtml",
-      "title": "A股开盘：超5100只个股飘绿，三大指数集体低开",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-11/10746698.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 11 Dec 2026 09:35:21 +0800",
-      "description": "A股开盘：超5100只个股飘绿，三大指数集体低开；保险、电信、酒类上涨；通信设备、贵金属、半导体、软件跌幅居前",
-      "channelId": "usstock",
-      "channelName": "全球股市",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-11/10746662.shtml",
-      "title": "12月11日人民币对美元中间价报6.7088 下调35个基点",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-11/10746662.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 11 Dec 2026 09:23:52 +0800",
-      "description": "中新网12月11日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月11日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7088元，下调35个基点。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10746362.shtml",
-      "title": "中央经济工作会议：强化就业优先政策",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746362.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 10 Dec 2026 19:01:05 +0800",
-      "description": "中新网12月10日电 中央经济工作会议12月9日至10日在北京举行。会议指出，要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10746361.shtml",
-      "title": "中央经济工作会议：有效解决大企业拖欠中小企业账款问题",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746361.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 10 Dec 2026 18:59:11 +0800",
-      "description": "中新网12月10日电 中央经济工作会议12月9日至10日在北京举行。会议提出，深入整治“内卷式”竞争，坚持优质优价，强化优胜劣汰，有效解决大企业拖欠中小企业账款问题。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10746339.shtml",
-      "title": "天津落地首单浮动利率“三农”专项金融债券 规模30亿元",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746339.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 10 Dec 2026 18:00:12 +0800",
-      "description": "中新网天津12月10日电 (孙翼飞)记者从中国人民银行天津市分行获悉，近日，渤海银行在全国银行间债券市场成功发行“三农”专项金融债券，这是天津市首单浮动利率“三农”专项金融债券。",
-      "channelId": "bond",
-      "channelName": "债券市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10746291.shtml",
-      "title": "80万亿服务业需要怎样的金融创新？",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746291.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 10 Dec 2026 17:29:54 +0800",
-      "description": "不抵房子押未来、还款跟着淡旺季走，80万亿服务业需要怎样的金融创新？",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10746299.shtml",
-      "title": "第五届深圳核博会全景呈现产业链前沿成果",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746299.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 10 Dec 2026 17:17:10 +0800",
-      "description": "中新网深圳12月10日电 (记者 索有为)第五届中国核能高质量发展大会暨深圳国际核能产业创新博览会(下称“深圳核博会”)12月8日至10日在深圳会展中心举办。本届展会展览面积达10万平方米，汇聚全球800余家产业链企业与15万余名专业观众。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10746274.shtml",
-      "title": "山西寿阳推动玉米产业从“卖原粮”向全链条增值转变",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746274.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 10 Dec 2026 16:52:00 +0800",
-      "description": "中新网晋中12月10日电 (高雨晴)“十五五”时期，山西晋中寿阳县将坚持玉米主导、特色补充，推动玉米产业从卖原粮向全链条增值转变。在10日召开的“启航晋中新征程——晋中市‘十五五’系列主题新闻发布会”上，寿阳县副县长郭丽君就当地特色农业发展进行介绍。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10746267.shtml",
-      "title": "理性务实维护中美经贸合作大局",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746267.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 10 Dec 2026 16:50:26 +0800",
-      "description": "中新网北京12月10日电 11月25日，美国贸易代表办公室宣布所谓“产能过剩”301调查结果并发布拟议措施，提出对包括中国在内的14个经济体加征301关税。商务部新闻发言人11月26日明确表示，美方301调查是典型的单边主义行为，严重破坏国际经济秩序，严重违反世贸组织规则，中方对此坚决反对。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10746264.shtml",
-      "title": "中国（黑龙江）—俄罗斯贸易促进交流会在莫斯科州举行",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746264.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 10 Dec 2026 16:48:14 +0800",
-      "description": "中新网哈尔滨12月10日电(李雪莹 田德雨)黑龙江省贸促会于12月10日发布消息，莫斯科当地时间12月9日下午，黑龙江省贸促会、省商务厅、省工信厅联合省内对俄合作企业访问俄罗斯，与俄罗斯亚洲工业家与企业家联合会、叶西波沃工业城、俄罗斯中国总商会在莫斯科州索尔涅奇诺戈尔斯克市共同举办中国(黑龙江)—俄罗斯贸易促进交流会暨第三十六届哈洽会招商推介会。黑龙江省贸促会副会长王欣梅、俄罗斯亚洲工业家与企业家联合会副主席原毅出席并致辞。俄罗斯中国总",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10746258.shtml",
-      "title": "山西寿阳明确“十五五”县域经济发力方向：扬优势、融大局、优环境",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746258.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 10 Dec 2026 16:45:16 +0800",
-      "description": "中新网晋中12月10日电 (高雨晴)“十五五”期间，山西晋中寿阳县将立足资源禀赋和产业基础，扬优势、融大局、优环境，努力把资源禀赋转化为发展优势。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10746252.shtml",
-      "title": "宁夏财政投8050万元专项资金 全链赋能枸杞产业提质升级",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746252.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 10 Dec 2026 16:42:28 +0800",
-      "description": "中新网银川12月10日电 (记者 于晶)12月10日，记者从宁夏回族自治区财政厅获悉，今年宁夏统筹财政资金持续加码现代枸杞产业，安排8050万元枸杞产业专项补助资金，同步整合多渠道资金5722万元，配套启动扶持政策修订工作，沿着枸杞全产业链精准投入，推动产业延链补链强链。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-10/10746240.shtml",
-      "title": "海南补短板推进物流网建设",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746240.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 10 Dec 2026 16:35:31 +0800",
-      "description": "中新网海口12月10日电 (记者 王子谦)作为岛屿型经济体，海南进出岛物流成本高成为突出痛点。海南省发展和改革委员会经贸消费和就业收入分配处处长王飞在10日举行的相关新闻发布会上表示，海南正加快在进出岛运输和岛内流通等方面补齐设施短板，推进物流网建设。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
       "region": "domestic"
     }
   ]
