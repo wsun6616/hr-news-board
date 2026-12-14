@@ -1,7 +1,18 @@
 window.INLINE_HR_DATA = {
-  "updatedAt": "2026-12-13T20:57:52.746788+00:00",
+  "updatedAt": "2026-12-14T09:27:10.313225+00:00",
   "count": 100,
   "items": [
+    {
+      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261214_6146178.shtml",
+      "title": "郧西：劳务协作招聘会举行 提供岗位2036个",
+      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261214_6146178.shtml",
+      "source": "湖北省人社厅·工作动态",
+      "pubDate": "2026-12-14 00:00",
+      "description": "12月10日上午，由仙桃市人社局、郧西县人社局主办，仙桃市劳动就业管理局、郧西县公共就业和人才服务局承办的仙桃—郧西“双20”劳务协作暨返乡创业专场招聘会在郧西县七夕广场举行。本次活动以“双20结对促协作 跨域送岗稳就业”为主题，抢抓年末返乡求职黄金期，汇聚仙桃市及郧西县内41家优...",
+      "channelId": "market",
+      "channelName": "招聘市场",
+      "region": "domestic"
+    },
     {
       "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261211_6144961.shtml",
       "title": "鄂州：推动治理欠薪从“末端清欠”向“源头防欠”转变",
@@ -1089,17 +1100,6 @@ window.INLINE_HR_DATA = {
       "description": "为把城乡居民养老保险提档补缴政策送到群众身边，枝江市社保局组织社保规划师下沉镇村、走进农户，既讲政策、算待遇，又帮认证、教缴费，打通社保服务“最后一公里”。截至8月底，全市城乡居民养老保险补缴人数达1937人，累计补缴金额突破1.5亿元，人均补缴约7.78万元。 数据找人，摸清补...",
       "channelId": "practical",
       "channelName": "社保医保实务",
-      "region": "domestic"
-    },
-    {
-      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260915_6013689.shtml",
-      "title": "武汉新洲：惠企政策“送上门” 稳岗资金“直达账”",
-      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260915_6013689.shtml",
-      "source": "湖北省人社厅·工作动态",
-      "pubDate": "2026-09-15 00:00",
-      "description": "不用跑腿、不用填表、不用提交材料，稳岗返还资金直接打到企业账户。今年以来，武汉市新洲区人社局组建专项服务队伍，深入辖区重点企业开展上门政策宣讲帮扶，做实“免申即享、无感申办”服务，让惠企政策从“纸上”落到“账上”。 走访服务中，工作人员围绕稳岗返还资金拨付、技能提升补...",
-      "channelId": "policy",
-      "channelName": "政策法规",
       "region": "domestic"
     }
   ]
