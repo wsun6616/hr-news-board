@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:59:39.773115+00:00",
+  "updatedAt": "2026-12-19T09:58:30.511368+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,39 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751599.shtml",
+      "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751599.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 15:33:34 +0800",
+      "description": "中新网12月19日电 据商务部网站消息，商务部发布2026年第69号公告，公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751521.shtml",
+      "title": "2026“海创人才齐鲁行”威海站活动举办",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751521.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 12:00:39 +0800",
+      "description": "中新网威海12月19日电 (记者 王娇妮)18日，2026“海创人才齐鲁行”威海站暨人才引领县域高质量发展专场路演活动在山东威海启动，吸引海内外人才、创投专家、企业代表等150余人参加。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751516.shtml",
+      "title": "海南清洁能源国际创新联合会揭牌 共建清洁能源岛产业生态",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751516.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 11:54:45 +0800",
+      "description": "中新网海口12月19日电 (杨惟轶)海南清洁能源国际创新联合会18日在海口揭牌，各成员单位将协作共建海南清洁能源岛产业生态。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751494.shtml",
       "title": "山东济南以“医”为基筑新城 健康产业链条加速成型",
@@ -607,39 +640,6 @@
       "description": "中新网滨州12月17日电 (梁犇 孙倩)2026第八届滨州市企业家大会17日在渤海先进技术研究院举行。大会表彰了100位为滨州发展矢志奋斗、作出突出贡献的优秀企业家。会后，在山东省首个优秀企业旗帜广场举行升旗仪式，一面面旗帜见证着城市与企业的双向奔赴。",
       "channelId": "macro",
       "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750479.shtml",
-      "title": "商务部：中国是可以帮助欧洲解决问题的同路人",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750479.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 17:22:55 +0800",
-      "description": "中新社北京12月17日电 (记者 尹倩芸)中国商务部新闻发言人黄玲17日在例行新闻发布会上说，中国不是欧洲面临经贸问题的制造者，而是可以帮助欧洲解决问题的同路人。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750415.shtml",
-      "title": "技术有温度 善意能生长 盛趣游戏郭臻讲述AI普惠新答卷",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750415.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 16:57:36 +0800",
-      "description": "岁末的上海，一场属于游戏公益人的温暖聚会如期而至。12月17日，在2026年游戏产业年会游戏责任论坛——2026游戏公益盛典上，盛趣游戏党委书记郭臻发表《从数字平权到AI普惠：技术有温度善意能生长》主题演讲，从坚持四年的绿色电脑教室，到走进课堂的游戏化课程，再到借助AI传播的古老东巴文，用一个个带着温度的一线故事，分享了人工智能时代游戏企业投身社会责任的新实践、新思考。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750401.shtml",
-      "title": "北京城市副中心将壮大数字经济产业 力促张家湾智算中心建成",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750401.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 16:50:38 +0800",
-      "description": "中新网北京12月17日电 (记者 陈杭)记者从正在召开的北京市通州区“两会”上获悉，北京市通州区将壮大数字经济产业，力争国家卓越工程师实践基地落地。加快中国信通院通信产业研究基地建设，力促张家湾智算中心建成。推进“人工智能+文旅”建设，做实“一区一品”特色品牌。加大对互联网新业态培育扶持力度。",
-      "channelId": "industry",
-      "channelName": "产业科技",
       "region": "domestic"
     }
   ]
