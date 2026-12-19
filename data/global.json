@@ -1,14 +1,112 @@
 {
-  "updatedAt": "2026-12-19T15:26:23.934129+00:00",
+  "updatedAt": "2026-12-19T19:32:07.788603+00:00",
   "count": 50,
   "sources": [
     "Bloomberg",
-    "Bloomberg · Google News",
     "CNBC",
     "NPR",
     "Reuters · Google News"
   ],
   "items": [
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+      "title": "Gensler Sees Office Demand Returning in 2027",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 19 Dec 2026 18:33:05 GMT",
+      "description": "Gensler Co-CEOs Elizabeth Brink and Jordan Goldstein join Bloomberg This Weekend for C-Suite Saturday to discuss the architecture firm’s 2027 design forecast, highlighting renewed demand for office space and how artifici",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "source": "CNBC",
+      "pubDate": "Sat, 19 Dec 2026 18:19:58 GMT",
+      "description": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-19/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+      "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-19/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 19 Dec 2026 18:06:37 GMT",
+      "description": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as the",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea",
+      "title": "Iraq Tempts Exxon, Chevron With Oil Riches, Trump Warns S. Korea",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 19 Dec 2026 17:44:24 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video",
+      "title": "Sofar Sounds Looks to Expand Global Concert Footprint",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 19 Dec 2026 17:41:45 GMT",
+      "description": "Sofar Sounds CEO Warren Webster joins Bloomberg This Weekend to discuss how growing demand for in-person experiences is fueling the company’s expansion of intimate concerts, singles events and unconventional music venues",
+      "channelId": "gmacro",
+      "channelName": "全球宏观",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
+      "title": "Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 19 Dec 2026 17:20:22 GMT",
+      "description": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Emily Harding, Dire",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-19/trump-threatens-korean-troop-withdrawl-iraq-lures-big-oil-more",
+      "title": "Trump Threatens Korean Troop Withdrawl, Iraq Lures Big Oil, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-19/trump-threatens-korean-troop-withdrawl-iraq-lures-big-oil-more",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 19 Dec 2026 16:45:30 GMT",
+      "description": "Source: Bloomberg, 6:15",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/newsletters/2026-12-19/brokers-are-selling-a-chance-to-collect-google-s-monopoly-money",
+      "title": "Brokers Are Selling a Chance to Collect Google’s Monopoly Money",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-19/brokers-are-selling-a-chance-to-collect-google-s-monopoly-money",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 19 Dec 2026 16:00:02 GMT",
+      "description": "Seaport Global is one firm selling claims tied to the search giant’s loss of an antitrust case",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+      "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+      "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+      "source": "CNBC",
+      "pubDate": "Sat, 19 Dec 2026 15:30:01 GMT",
+      "description": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
     {
       "id": "https://www.bloomberg.com/news/audio/2026-12-19/trump-refers-to-china-as-top-chipmaker-podcast",
       "title": "Trump Refers to China as Top Chipmaker (Podcast)",
@@ -77,11 +175,11 @@
     },
     {
       "id": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
-      "title": "Anglo Faces Copper-Mine Shutdown After Fresh Spill in Chile",
+      "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
       "link": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
       "source": "Bloomberg",
       "pubDate": "Sat, 19 Dec 2026 14:01:45 GMT",
-      "description": "Chile’s environmental regulator is seeking court authorization to suspend operations at Anglo American Plc’s Los Bronces copper mine for 30 days following a fresh spill reported Saturday.",
+      "description": "Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of spills into sources of drinking water for the capital, Santiago.",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
       "region": "global"
@@ -230,17 +328,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
-      "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Sat, 19 Dec 2026 10:00:00 GMT",
-      "description": "Charting the Global Economy: ECB, BOJ Raise Interest Rate Bloomberg",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
       "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
       "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
@@ -307,28 +394,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
-      "title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 03:45:46 GMT",
-      "description": "First Brands Group’s Chapter 7 trustee has objected to the $165 million in fees and expenses law firm Weil, Gotshal & Manges is seeking for its work in the bankruptcy of the defunct auto-parts supplier.",
-      "channelId": "gcompany",
-      "channelName": "公司商业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
-      "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 02:11:55 GMT",
-      "description": "VietJet Aviation JSC is set to take delivery of 14 new aircraft over the next two weeks as it seeks to put a long-running leasing dispute that has overshadowed its ambitious expansion plans behind it.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/newsletters/2026-12-19/g20-puts-us-china-friendship-on-display-as-trade-risks-loom",
       "title": "G20 Puts US-China Friendship on Display as Trade Risks Loom",
       "link": "https://www.bloomberg.com/news/newsletters/2026-12-19/g20-puts-us-china-friendship-on-display-as-trade-risks-loom",
@@ -337,17 +402,6 @@
       "description": "The warmth on display at the G20 belies growing protectionism in Washington that could hurt the region’s trade.",
       "channelId": "gmacro",
       "channelName": "全球宏观",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 18 Dec 2026 23:14:46 GMT",
-      "description": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
       "region": "global"
     },
     {
@@ -362,45 +416,12 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-18/bloomberg-businessweek-daily-tech-drives-broad-rally-podcast",
-      "title": "Bloomberg Businessweek Daily: Tech Drives Broad Rally (Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-18/bloomberg-businessweek-daily-tech-drives-broad-rally-podcast",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 18 Dec 2026 23:03:35 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-18/stock-movers-jabil-nike-alkermes-podcast",
-      "title": "Stock Movers: Jabil, Nike, Alkermes (Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-18/stock-movers-jabil-nike-alkermes-podcast",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 18 Dec 2026 22:49:07 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
       "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
       "source": "CNBC",
       "pubDate": "Fri, 18 Dec 2026 22:43:03 GMT",
       "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
-      "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 18 Dec 2026 22:42:28 GMT",
-      "description": "A US soldier who made bets on Polymarket tied to the capture of then-Venezuelan President Nicolás Maduro was found guilty of wire fraud and acquitted of other charges in the first criminal trial over alleged insider trad",
       "channelId": "gstocks",
       "channelName": "海外股市",
       "region": "global"
@@ -439,17 +460,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "source": "CNBC",
-      "pubDate": "Fri, 18 Dec 2026 21:27:34 GMT",
-      "description": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
       "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
       "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
@@ -458,28 +468,6 @@
       "description": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
       "channelId": "gtech",
       "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFRDcUgwU28yZkVtOHp3V21nQXJ0Nl8yc0dYSDJwV3g0NUxvT2phZXMydWNfWXQ3SU05TWFTRVBBQ3RFajJLOWF3dnBmWVJOWlZkOHBFYk9UYzlYeDZFTHozWF85RFVfN0UtSDh1U1VVbEhxVzFqV211b3czN3pCbXNEV0F6VGdNdG1pa3ZhUk5BcWpHRWZscUZ0Z1NjdGp0R1U5OEhuTFFKUkdFRTRTRg?oc=5",
-      "title": "Wall Street Playbooks Unravel in Year of Reversals, Rotations",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFRDcUgwU28yZkVtOHp3V21nQXJ0Nl8yc0dYSDJwV3g0NUxvT2phZXMydWNfWXQ3SU05TWFTRVBBQ3RFajJLOWF3dnBmWVJOWlZkOHBFYk9UYzlYeDZFTHozWF85RFVfN0UtSDh1U1VVbEhxVzFqV211b3czN3pCbXNEV0F6VGdNdG1pa3ZhUk5BcWpHRWZscUZ0Z1NjdGp0R1U5OEhuTFFKUkdFRTRTRg?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Fri, 18 Dec 2026 21:23:53 GMT",
-      "description": "Wall Street Playbooks Unravel in Year of Reversals, Rotations Bloomberg",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
-      "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Fri, 18 Dec 2026 20:45:34 GMT",
-      "description": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen Bloomberg",
-      "channelId": "gbank",
-      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -494,14 +482,14 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaXhfLTliTTFYYjc2eUt1d3M3YUJFSWg3MlAzMUhzeFcwODZZX0U0di1HeXVyY1VMQWxaZEZHdXY5ZURNeFVzVWtESGhscDRDNGMta1lqT0xwMkM2WUV5Q2FoV096bzNpOVRTY0wybFN0TU5sXzJPNWIyRld1akZVYWZNZ1B6SG5lWU5PV0g5UVRqRlFEUVVydHNOSzZfdw?oc=5",
-      "title": "Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaXhfLTliTTFYYjc2eUt1d3M3YUJFSWg3MlAzMUhzeFcwODZZX0U0di1HeXVyY1VMQWxaZEZHdXY5ZURNeFVzVWtESGhscDRDNGMta1lqT0xwMkM2WUV5Q2FoV096bzNpOVRTY0wybFN0TU5sXzJPNWIyRld1akZVYWZNZ1B6SG5lWU5PV0g5UVRqRlFEUVVydHNOSzZfdw?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Fri, 18 Dec 2026 20:05:51 GMT",
-      "description": "Oil Steadies After Two-Day Jump as Iran Steps Up Gulf Attacks Bloomberg",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
+      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 18 Dec 2026 20:26:13 GMT",
+      "description": "Bitcoin likely to remain subdued next year after a painful 2026 Reuters",
+      "channelId": "gtech",
+      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -513,17 +501,6 @@
       "description": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
       "channelId": "gbank",
       "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-      "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-      "source": "CNBC",
-      "pubDate": "Fri, 18 Dec 2026 19:31:31 GMT",
-      "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -557,6 +534,28 @@
       "description": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
       "channelId": "gtech",
       "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVU1nNU0zZ1JpMElvOEM3aGEtZFVXUWtRdWhJT3UzWlRzMnpyQUdpV1NyRERoT3lkaldsT0xhQUd3TEw3WVNDSHFua3NpSm5DOGluQVJBUUNkaGtPNjN0Rm1tcTEySklYTm5lMWo4R3lJSmFvX0N5d18wOURKRDNHWVNoQzVjQXNzcDhIRGprWnc5dTNXd09tbjJET1BKM3RZbVpCMDQtVmRrWHR3d25uYkV1djQtdmNscVZ5RE85aw?oc=5",
+      "title": "European shares gain as investors digest ECB rate decision",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVU1nNU0zZ1JpMElvOEM3aGEtZFVXUWtRdWhJT3UzWlRzMnpyQUdpV1NyRERoT3lkaldsT0xhQUd3TEw3WVNDSHFua3NpSm5DOGluQVJBUUNkaGtPNjN0Rm1tcTEySklYTm5lMWo4R3lJSmFvX0N5d18wOURKRDNHWVNoQzVjQXNzcDhIRGprWnc5dTNXd09tbjJET1BKM3RZbVpCMDQtVmRrWHR3d25uYkV1djQtdmNscVZ5RE85aw?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 18 Dec 2026 17:50:42 GMT",
+      "description": "European shares gain as investors digest ECB rate decision Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "source": "CNBC",
+      "pubDate": "Fri, 18 Dec 2026 17:11:02 GMT",
+      "description": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "channelId": "gbank",
+      "channelName": "央行利率",
       "region": "global"
     }
   ]
