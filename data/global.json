@@ -1,13 +1,57 @@
 {
-  "updatedAt": "2026-12-19T19:32:07.788603+00:00",
+  "updatedAt": "2026-12-19T22:49:17.600273+00:00",
   "count": 50,
   "sources": [
     "Bloomberg",
+    "Bloomberg · Google News",
     "CNBC",
-    "NPR",
-    "Reuters · Google News"
+    "NPR"
   ],
   "items": [
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea-mxuxo0v1",
+      "title": "Iraq Tempts Exxon, Chevron with Oil Riches, Trump Warns S. Korea",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea-mxuxo0v1",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 19 Dec 2026 21:32:40 GMT",
+      "description": "Source: Bloomberg, 5:41",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-lures-big-oil-trump-threatens-korean-troop-withdrawal-more",
+      "title": "Iraq Lures Big Oil, Trump Threatens Korean Troop Withdrawal,More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-lures-big-oil-trump-threatens-korean-troop-withdrawal-more",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 19 Dec 2026 20:04:14 GMT",
+      "description": "Source: Bloomberg, 4:53",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFDYU52ZThZQ1NjdGdsYWFuZHRyMVE2ak9aVjJSVnI1dmlFRUV2bXNrNEVIZ2lBUVpGeEN1LUd6SGZyeklOREZ3eTBmc2RzWVV2RXdUTC1xU1FxREpUTmMyZlpQWnlvNjBTbnVmQlZ2UllmZ2FXTEFPTEJ5WjFkMk1RUlB1LXd0SkVScnZYekZtY3VhbDFNS0Z5SjcwbXpVZDZCZGVnSjZNb0Zza0JhOUdB?oc=5",
+      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFDYU52ZThZQ1NjdGdsYWFuZHRyMVE2ak9aVjJSVnI1dmlFRUV2bXNrNEVIZ2lBUVpGeEN1LUd6SGZyeklOREZ3eTBmc2RzWVV2RXdUTC1xU1FxREpUTmMyZlpQWnlvNjBTbnVmQlZ2UllmZ2FXTEFPTEJ5WjFkMk1RUlB1LXd0SkVScnZYekZtY3VhbDFNS0Z5SjcwbXpVZDZCZGVnSjZNb0Zza0JhOUdB?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Sat, 19 Dec 2026 20:00:00 GMT",
+      "description": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly Bloomberg.com",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 19 Dec 2026 20:00:00 GMT",
+      "description": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
     {
       "id": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
       "title": "Gensler Sees Office Demand Returning in 2027",
@@ -39,17 +83,6 @@
       "description": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as the",
       "channelId": "gbank",
       "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea",
-      "title": "Iraq Tempts Exxon, Chevron With Oil Riches, Trump Warns S. Korea",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-19/iraq-tempts-exxon-chevron-with-oil-riches-trump-warns-s-korea",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 17:44:24 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
       "region": "global"
     },
     {
@@ -152,6 +185,17 @@
       "region": "global"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5",
+      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Sat, 19 Dec 2026 14:56:56 GMT",
+      "description": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour Bloomberg.com",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
       "id": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
       "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
       "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
@@ -237,6 +281,17 @@
       "description": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
       "channelId": "gtech",
       "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGotbDZvOTlnaWtUMnMtY0xWQjZuOVZDZE5oT3NnbjN3eGJlb3RhMklRZkQ1dU9PY3lBTFVGSnhXWXlMeXBmamtYWlBfNTc5UWFISG9CQWVsTC1kczFYUFRaNDkzdjZtVWg2bWxHYlFZZXdURWlVY1dfdXM4eXd3TjlxaVlkQm1SUHc2WHZCa01jLXN5eVQtSjVaUVhuZ0FLY3JJQ05wbGFoU0pyS3BXZjFwYw?oc=5",
+      "title": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGotbDZvOTlnaWtUMnMtY0xWQjZuOVZDZE5oT3NnbjN3eGJlb3RhMklRZkQ1dU9PY3lBTFVGSnhXWXlMeXBmamtYWlBfNTc5UWFISG9CQWVsTC1kczFYUFRaNDkzdjZtVWg2bWxHYlFZZXdURWlVY1dfdXM4eXd3TjlxaVlkQm1SUHc2WHZCa01jLXN5eVQtSjVaUVhuZ0FLY3JJQ05wbGFoU0pyS3BXZjFwYw?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Sat, 19 Dec 2026 13:00:00 GMT",
+      "description": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace Bloomberg.com",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
       "region": "global"
     },
     {
@@ -328,6 +383,17 @@
       "region": "global"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
+      "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Sat, 19 Dec 2026 10:00:00 GMT",
+      "description": "Charting the Global Economy: ECB, BOJ Raise Interest Rate Bloomberg.com",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
       "id": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
       "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
       "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
@@ -369,17 +435,6 @@
       "description": "In the 206 pages of Andy Burnham’s 10-year plan for fixing Britain and bringing growth to every postcode in the land, there was a stark omission: London’s centuries old stock market.",
       "channelId": "gtech",
       "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
-      "title": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 06:17:45 GMT",
-      "description": "China’s Guangdong provincial financial authorities cited Zhuhai Huafa Group Co.’s bond payment arrangements as evidence of the company’s efforts to honor debt obligations amid concerns over its liquidity.",
-      "channelId": "gbank",
-      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -471,89 +526,34 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5",
-      "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Fri, 18 Dec 2026 20:37:29 GMT",
-      "description": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023 Reuters",
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFRDcUgwU28yZkVtOHp3V21nQXJ0Nl8yc0dYSDJwV3g0NUxvT2phZXMydWNfWXQ3SU05TWFTRVBBQ3RFajJLOWF3dnBmWVJOWlZkOHBFYk9UYzlYeDZFTHozWF85RFVfN0UtSDh1U1VVbEhxVzFqV211b3czN3pCbXNEV0F6VGdNdG1pa3ZhUk5BcWpHRWZscUZ0Z1NjdGp0R1U5OEhuTFFKUkdFRTRTRg?oc=5",
+      "title": "Wall Street Playbooks Unravel in Year of Reversals, Rotations - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFRDcUgwU28yZkVtOHp3V21nQXJ0Nl8yc0dYSDJwV3g0NUxvT2phZXMydWNfWXQ3SU05TWFTRVBBQ3RFajJLOWF3dnBmWVJOWlZkOHBFYk9UYzlYeDZFTHozWF85RFVfN0UtSDh1U1VVbEhxVzFqV211b3czN3pCbXNEV0F6VGdNdG1pa3ZhUk5BcWpHRWZscUZ0Z1NjdGp0R1U5OEhuTFFKUkdFRTRTRg?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Fri, 18 Dec 2026 21:23:53 GMT",
+      "description": "Wall Street Playbooks Unravel in Year of Reversals, Rotations Bloomberg.com",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0xmTzIxSzMtZnM5cENBcEpyWmhIN1lNQllLRWlJSFN5X0hSQzZWdG43YUJuX0lsb0ZIazl1OHhSMmRCRVdqQTJjTkhwVEhfVW8xVnpqVVhCdWFJd0JybTZ4YnVKM3F0bWhQbFBkSmppSlJ4LWhjb1UtU0xwaTRHZ2podG4tRWhJem1QcGNseTdrLTZkOUpRdTFUX2JOZmF6VHUyQWtOUnFfa3VSNE5sTFhRZHU?oc=5",
+      "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0xmTzIxSzMtZnM5cENBcEpyWmhIN1lNQllLRWlJSFN5X0hSQzZWdG43YUJuX0lsb0ZIazl1OHhSMmRCRVdqQTJjTkhwVEhfVW8xVnpqVVhCdWFJd0JybTZ4YnVKM3F0bWhQbFBkSmppSlJ4LWhjb1UtU0xwaTRHZ2podG4tRWhJem1QcGNseTdrLTZkOUpRdTFUX2JOZmF6VHUyQWtOUnFfa3VSNE5sTFhRZHU?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Fri, 18 Dec 2026 20:47:14 GMT",
+      "description": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% Bloomberg.com",
       "channelId": "gbank",
       "channelName": "央行利率",
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Fri, 18 Dec 2026 20:26:13 GMT",
-      "description": "Bitcoin likely to remain subdued next year after a painful 2026 Reuters",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-      "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-      "source": "CNBC",
-      "pubDate": "Fri, 18 Dec 2026 19:58:58 GMT",
-      "description": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-      "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-      "source": "CNBC",
-      "pubDate": "Fri, 18 Dec 2026 19:25:48 GMT",
-      "description": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
-      "channelId": "gcompany",
-      "channelName": "公司商业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-      "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Fri, 18 Dec 2026 19:21:40 GMT",
-      "description": "Gold set for second weekly fall as hawkish Fed keeps investors wary Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "source": "CNBC",
-      "pubDate": "Fri, 18 Dec 2026 19:20:57 GMT",
-      "description": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVU1nNU0zZ1JpMElvOEM3aGEtZFVXUWtRdWhJT3UzWlRzMnpyQUdpV1NyRERoT3lkaldsT0xhQUd3TEw3WVNDSHFua3NpSm5DOGluQVJBUUNkaGtPNjN0Rm1tcTEySklYTm5lMWo4R3lJSmFvX0N5d18wOURKRDNHWVNoQzVjQXNzcDhIRGprWnc5dTNXd09tbjJET1BKM3RZbVpCMDQtVmRrWHR3d25uYkV1djQtdmNscVZ5RE85aw?oc=5",
-      "title": "European shares gain as investors digest ECB rate decision",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVU1nNU0zZ1JpMElvOEM3aGEtZFVXUWtRdWhJT3UzWlRzMnpyQUdpV1NyRERoT3lkaldsT0xhQUd3TEw3WVNDSHFua3NpSm5DOGluQVJBUUNkaGtPNjN0Rm1tcTEySklYTm5lMWo4R3lJSmFvX0N5d18wOURKRDNHWVNoQzVjQXNzcDhIRGprWnc5dTNXd09tbjJET1BKM3RZbVpCMDQtVmRrWHR3d25uYkV1djQtdmNscVZ5RE85aw?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Fri, 18 Dec 2026 17:50:42 GMT",
-      "description": "European shares gain as investors digest ECB rate decision Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "source": "CNBC",
-      "pubDate": "Fri, 18 Dec 2026 17:11:02 GMT",
-      "description": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
+      "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Fri, 18 Dec 2026 20:45:34 GMT",
+      "description": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen Bloomberg.com",
       "channelId": "gbank",
       "channelName": "央行利率",
       "region": "global"
