@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:58:30.511368+00:00",
+  "updatedAt": "2026-12-19T15:25:34.607347+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,105 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
+      "title": "解读中央经济工作会议：进出口增长如何延续？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 22:33:47 +0800",
+      "description": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml",
+      "title": "中外专家共议具身智能落地“最后一公里”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 22:21:06 +0800",
+      "description": "中新社北京12月19日电 (记者 陈杭)“2026北京人形全球生态伙伴大会暨品牌焕新发布”19日在北京举行，中外专家与产业人士围绕具身智能从实验室、赛场走向真实场景的“最后一公里”展开对话。与会专家判断，具身智能模型泛化能力有望在2027年大幅提升，真实场景中的可靠性是落地关键。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751780.shtml",
+      "title": "广西柳州打工业旅游“特色牌”赋能文旅融合发展",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751780.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 21:23:28 +0800",
+      "description": "中新网柳州12月19日电(林馨)12月18日至19日，广西柳州市第九届文化旅游产业发展大会举行。本届大会以“工业智造让旅游体验更美好”为主题，开展文化旅游项目观摩、集中会议及文化旅游招商推介会等系列活动，展示柳州“工业+文旅”融合发展的新成果、新场景、新玩法，打造“潮玩柳州”城市品牌。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
+      "title": "一纸法案焊死了美国汽车产业创新的门",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 21:01:07 +0800",
+      "description": "给中国汽车加了高额关税，也缓解不了美国的焦虑。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751760.shtml",
+      "title": "2026中国国际名酒博览会宜宾开幕 白酒产业向C端出发",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751760.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 20:34:43 +0800",
+      "description": "中新网宜宾12月19日电 (张新)以“酒都宜宾·和美世界”为主题的2026中国国际名酒博览会19日在宜宾开幕。本届博览会开幕式集中释放一批行业新成果，传递出中国白酒面向C端(消费者)、推动高质量发展的鲜明信号。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751747.shtml",
+      "title": "人工智能产业科协在杭州成立",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751747.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 20:30:09 +0800",
+      "description": "中新网杭州12月19日电(鲍梦妮)12月19日，全国首个产业科协——人工智能产业科协在杭州成立。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751722.shtml",
+      "title": "广东制造业优化升级：“老树”如何迸发新芽？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751722.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 19:40:08 +0800",
+      "description": "中新网广州12月19日电 (记者 程景伟)近年来，外界谈及广东制造，常常聚焦新能源、人工智能、机器人等风头正劲的新兴赛道。但读懂广东产业全貌，不能忽略传统制造业的分量。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751729.shtml",
+      "title": "海南自贸港封关一年：封关展新程 开放向未来",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751729.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 19:37:30 +0800",
+      "description": "2025年12月18日，一艘装载着17.9万吨石化原辅料的船舶泊入国投洋浦油储码头30万吨级原油泊位(无人机照片)。自2025年12月18日起，海南自由贸易港正式启动全岛封关。新华社记者 郭程 摄 2026年12月18日",
+      "channelId": "commodity",
+      "channelName": "大宗商品",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751713.shtml",
+      "title": "产业向新、动能向优：发展新质生产力成为投资重点",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751713.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 19:09:22 +0800",
+      "description": "经”彩新图景｜产业向新、动能向优：发展新质生产力成为投资重点",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751599.shtml",
       "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
@@ -541,105 +640,6 @@
       "description": "中新社杭州12月17日电 (蓝伊旎)2026低空装备产业创新发展大会16日至17日在浙江杭州举办。以多元场景需求为牵引，低空装备产业正加速从技术验证迈向体系化发展新阶段。",
       "channelId": "macro",
       "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750642.shtml",
-      "title": "政策红利加速释放 海口开放动能跃升",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750642.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 20:59:49 +0800",
-      "description": "中新网海口12月17日电 (记者 张茜翼)进口货物平均通关时间压缩20%，“零关税”政策享惠主体达5749家，新增经营主体11.3万户……自贸港封关运作一年，海口用一组组数据，勾勒出海南自贸港核心引领区的开放热度。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750587.shtml",
-      "title": "河南中牟新区锚定“五同一联动” 推动郑开同城化进入产业咬合期",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750587.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 20:55:39 +0800",
-      "description": "中新网郑州12月17日电 (记者 张楠)记者17日从郑州市政府新闻办举行的“开局起步‘十五五’”系列新闻发布会上获悉，未来五年，中牟新区将锚定“五同一联动”，推动郑开同城化从交通连通进入产业咬合期，协同培育千亿级汽车产业集群，地区生产总值再跨越600亿元、700亿元两个百亿元台阶。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750594.shtml",
-      "title": "青海前11个月外贸进出口64亿元 11月创今年单月最大进出口值",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750594.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 20:52:09 +0800",
-      "description": "中新网西宁12月17日电 (记者 孙睿)西宁海关17日统计，2026年前11个月，青海省外贸进出口64亿元(人民币，下同)，其中出口54.7亿元、进口9.3亿元。11月当月进出口8亿元，创今年单月最大进出口值，同比增长64.9%，增幅为今年单月最大。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750622.shtml",
-      "title": "平潭“一线”“二线”联动释放开放红利 企业踊跃增资扩产",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750622.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 20:43:50 +0800",
-      "description": "中新社福建平潭12月17日电 (记者 闫旭)一批从法国运抵的香精原料近日陆续进入位于福建平潭综合实验区金井片区的蔻蒂桑香水工厂生产线。这家扎根平潭的企业表示，新一轮税收政策红利临近，在此增资扩产的信心进一步增强。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750607.shtml",
-      "title": "（经济观察）告别规模扩张 中国房地产“技术红利”加速释放",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750607.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 20:41:46 +0800",
-      "description": "中新社北京12月17日电 (记者 庞无忌)过去中国房地产依赖土地增值、规模扩张和金融杠杆实现快速增长的模式已然见顶，但并不意味着行业增长的停滞。随着市场从增量开发转向存量运营，“技术红利”成为行业破局的新引擎。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750627.shtml",
-      "title": "中国金融债券面向全球投资者直投发行首单落地",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750627.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 20:40:36 +0800",
-      "description": "中新社上海12月17日电 中国金融债券面向全球投资者直投发行启动会17日在中国外汇交易中心上海外滩大楼举行，当日首单业务落地。",
-      "channelId": "bond",
-      "channelName": "债券市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750629.shtml",
-      "title": "南非投资推介圆桌会在京举行 望聚焦三大产业夯实合作",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750629.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 20:40:08 +0800",
-      "description": "中新网北京12月17日电(吴昕妮 肖欣)南非驻华大使馆17日在京举办投资推介圆桌会，旨在夯实中南经贸合作基础，推介南非投资机会，推动两国工商界深化务实合作。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750520.shtml",
-      "title": "鄂尔多斯东胜羊绒在北京举行推介活动",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750520.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 18:17:42 +0800",
-      "description": "中新网北京12月17日电 (记者 陈溯)17日，以“京遇东胜绒暖人心”为主题的2026“鄂尔多斯东胜羊绒走进新华社”推介活动在北京举办，活动设置专场推介、品牌分享、产品展销等环节，集中呈现鄂尔多斯市东胜区羊绒产业高质量发展成效，为区域公用品牌培育、全面推进乡村振兴注入动能。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750516.shtml",
-      "title": "2026第八届滨州市企业家大会举行 百位优秀企业家受表彰",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750516.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 18:15:10 +0800",
-      "description": "中新网滨州12月17日电 (梁犇 孙倩)2026第八届滨州市企业家大会17日在渤海先进技术研究院举行。大会表彰了100位为滨州发展矢志奋斗、作出突出贡献的优秀企业家。会后，在山东省首个优秀企业旗帜广场举行升旗仪式，一面面旗帜见证着城市与企业的双向奔赴。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
       "region": "domestic"
     }
   ]
