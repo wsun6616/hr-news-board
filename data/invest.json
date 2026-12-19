@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:22:02.627458+00:00",
+  "updatedAt": "2026-12-19T03:59:39.773115+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,28 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751494.shtml",
+      "title": "山东济南以“医”为基筑新城 健康产业链条加速成型",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751494.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 10:57:57 +0800",
+      "description": "中新网济南12月19日电 (记者 孙婷婷)引入质子中心等高端医疗机构，布局精准医学产业园等产业载体，搭建济南微生态生物医学省实验室等科研平台……山东济南以“医”为基筑“医学新城”，医教研产养深度融合的健康产业链条加速成型。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml",
+      "title": "西藏政银联合发布“非遗振兴贷” 现场首次授信金额达1.2亿元",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 19 Dec 2026 08:54:51 +0800",
+      "description": "中新网拉萨12月19日电 (卢鑫)18日，西藏自治区文化和旅游厅与中国农业银行西藏自治区分行在拉萨联合举行“非遗振兴贷”发布仪式。发布会现场还举行了现场授信仪式，现场首次授信53笔，金额达1.2亿元(人民币，下同)。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-18/10751415.shtml",
       "title": "沁州黄、潞党参带动 山西长治推动特优农业提质增效",
@@ -616,28 +638,6 @@
       "source": "中新网·财经",
       "pubDate": "Thu, 17 Dec 2026 16:50:38 +0800",
       "description": "中新网北京12月17日电 (记者 陈杭)记者从正在召开的北京市通州区“两会”上获悉，北京市通州区将壮大数字经济产业，力争国家卓越工程师实践基地落地。加快中国信通院通信产业研究基地建设，力促张家湾智算中心建成。推进“人工智能+文旅”建设，做实“一区一品”特色品牌。加大对互联网新业态培育扶持力度。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750416.shtml",
-      "title": "商务部回应“对3家欧盟企业在华实体开展外国补贴影响初步调查”进展",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750416.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 16:49:03 +0800",
-      "description": "中新网12月17日电 商务部12月17日举行例行新闻发布会。会上，有记者提问：此前，商务部曾约见了几家在华欧洲企业，了解其接受欧盟及成员国补贴情况，请问相关工作是否有新的进展？",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750399.shtml",
-      "title": "中国新能源汽车出海下半场：要从整车出海走向体系出海",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750399.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 16:44:19 +0800",
-      "description": "中新网上海12月17日电 (记者 缪璐)“中国新能源汽车出海，可以说是‘小荷才露尖尖角’。”近日，在上海举办的“智汇金桥”智能汽车产业媒体对话会上，上海恩井汽车科技有限公司董事长兼总经理连晓刚接受中新网记者采访时说。他所说的“小荷才露尖尖角”，指的是中国新能源汽车企业出海正在经历从产品输出向能力输出的跃迁。",
       "channelId": "industry",
       "channelName": "产业科技",
       "region": "domestic"
