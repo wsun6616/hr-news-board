@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:39:21.000711+00:00",
+  "updatedAt": "2026-12-20T14:06:41.532486+00:00",
   "count": 50,
   "sources": [
     "Bloomberg",
@@ -10,14 +10,179 @@
   ],
   "items": [
     {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
-      "title": "Essar Ports Wins Bid for $867-Million India Logistics Hub",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+      "id": "https://www.bloomberg.com/news/videos/2026-12-20/netanyahu-vows-to-fight-on-as-protest-rocks-tel-aviv-video",
+      "title": "Freshly-Ousted Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-20/netanyahu-vows-to-fight-on-as-protest-rocks-tel-aviv-video",
       "source": "Bloomberg",
-      "pubDate": "Sun, 20 Dec 2026 05:20:28 GMT",
-      "description": "Essar Ports Ltd. won the contract to build an integrated infrastructure hub at Dadri in northern India with an investment of about 80 billion rupees ($867 million), expanding operations beyond seaports into inland freigh",
+      "pubDate": "Sun, 20 Dec 2026 13:41:47 GMT",
+      "description": "Thousands of right-wing protesters, including freshly-ousted members of Benjamin Netanyahu’s former government, faced off with riot police and shut down a Tel Aviv highway after he promised a “relentless struggle” to bri",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
+      "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 20 Dec 2026 13:30:12 GMT",
+      "description": "El entusiasmo por los mercados emergentes dio paso a la cautela. Con el dólar fuerte y la Fed elevando las tasas, seis grandes gestores revelan sus apuestas y los riesgos que ven para 2027.",
       "channelId": "gbank",
       "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+      "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 20 Dec 2026 13:30:00 GMT",
+      "description": "All across emerging markets, bonds and currencies were rallying as the Federal Reserve’s interest-rate cuts and the dollar’s slide sent investors hunting for bigger payouts around the globe. By the time 2025 drew to a cl",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-20/what-s-happening-in-em-2027-bond-outlook-podcast",
+      "title": "What’s Happening in EM: 2027 Bond Outlook (Podcast)",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-20/what-s-happening-in-em-2027-bond-outlook-podcast",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 20 Dec 2026 13:30:00 GMT",
+      "description": "This week, GMO’s head of emerging-market debt Tina Vandersteel joins Vinicius Andrade to discuss why she expects a rebound in local-currency debt in 2027 and her highest-conviction trades for the year ahead.",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 20 Dec 2026 13:26:34 GMT",
+      "description": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
+      "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 20 Dec 2026 13:10:00 GMT",
+      "description": "Related Group Founder and Executive Chairman Jorge Pérez joins Bloomberg This Weekend to discuss Miami’s resilient luxury condo market and how rising construction costs, higher interest rates and declining affordability ",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 20 Dec 2026 13:08:38 GMT",
+      "description": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+      "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 20 Dec 2026 13:07:37 GMT",
+      "description": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 20 Dec 2026 13:07:07 GMT",
+      "description": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
+      "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
+      "link": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 20 Dec 2026 13:04:02 GMT",
+      "description": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
+      "title": "How China’s Milk Tea Wars Sparked an Export Boom",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 20 Dec 2026 13:03:43 GMT",
+      "description": "Chinese milk tea brands are expanding rapidly in the US as the market becomes saturated at home. HeyTea has opened more than 50 US locations since entering the market in late 2023 while its footprint at home has slowed. ",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+      "title": "Running shoes are booming. Wall Street isn't sold",
+      "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 20 Dec 2026 13:00:01 GMT",
+      "description": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+      "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+      "link": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 20 Dec 2026 13:00:01 GMT",
+      "description": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 20 Dec 2026 12:45:45 GMT",
+      "description": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+      "title": "New Berkshire buys push its Delta stake above 10%",
+      "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+      "source": "CNBC",
+      "pubDate": "Sun, 20 Dec 2026 12:30:21 GMT",
+      "description": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "title": "What to know about Trump Accounts — and its $1,000 gift",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "source": "NPR",
+      "pubDate": "Sun, 20 Dec 2026 05:00:00 -0500",
+      "description": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -110,22 +275,11 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFDYU52ZThZQ1NjdGdsYWFuZHRyMVE2ak9aVjJSVnI1dmlFRUV2bXNrNEVIZ2lBUVpGeEN1LUd6SGZyeklOREZ3eTBmc2RzWVV2RXdUTC1xU1FxREpUTmMyZlpQWnlvNjBTbnVmQlZ2UllmZ2FXTEFPTEJ5WjFkMk1RUlB1LXd0SkVScnZYekZtY3VhbDFNS0Z5SjcwbXpVZDZCZGVnSjZNb0Zza0JhOUdB?oc=5",
-      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly - Bloomberg.com",
+      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFDYU52ZThZQ1NjdGdsYWFuZHRyMVE2ak9aVjJSVnI1dmlFRUV2bXNrNEVIZ2lBUVpGeEN1LUd6SGZyeklOREZ3eTBmc2RzWVV2RXdUTC1xU1FxREpUTmMyZlpQWnlvNjBTbnVmQlZ2UllmZ2FXTEFPTEJ5WjFkMk1RUlB1LXd0SkVScnZYekZtY3VhbDFNS0Z5SjcwbXpVZDZCZGVnSjZNb0Zza0JhOUdB?oc=5",
       "source": "Bloomberg · Google News",
       "pubDate": "Sat, 19 Dec 2026 20:00:00 GMT",
-      "description": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly Bloomberg.com",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-      "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 20:00:00 GMT",
-      "description": "Hedge funds are taking a bigger role in purchasing high-grade corporate bonds as Wall Street increasingly leans on fast-money buyers to absorb an unprecedented wave of AI debt.",
+      "description": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly Bloomberg",
       "channelId": "gtech",
       "channelName": "科技产业",
       "region": "global"
@@ -264,22 +418,11 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5",
-      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour - Bloomberg.com",
+      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5",
       "source": "Bloomberg · Google News",
       "pubDate": "Sat, 19 Dec 2026 14:56:56 GMT",
-      "description": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour Bloomberg.com",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
-      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 14:56:56 GMT",
-      "description": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz. It could also raise tensi",
+      "description": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour Bloomberg",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
       "region": "global"
@@ -307,50 +450,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-      "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 14:00:00 GMT",
-      "description": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
-      "title": "Burnham Faces Questions Over Sweeping UK Reforms",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 13:50:36 GMT",
-      "description": "Bloomberg Daybreak Europe Anchor Caroline Hepker joins Bloomberg This Weekend to discuss UK Prime Minister Andy Burnham’s sweeping reform agenda, including plans to abolish the House of Lords, expand social housing and d",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
-      "title": "Luigi Mangione Sentenced to 35 Years in Prison",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 13:28:53 GMT",
-      "description": "Bloomberg News Senior Reporter Miles Miller joins Bloomberg This Weekend to discuss Luigi Mangione’s federal prison sentence of more than 35 years, emotional testimony from UnitedHealthcare CEO Brian Thompson’s family an",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
-      "title": "Can Trump Sustain His Embrace of Xi?",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 13:03:07 GMT",
-      "description": "The G20 meetings in Miami offered a fresh look at the strains running through America’s relationships with traditional allies. Former Canadian Foreign Minister Chrystia Freeland and Centerview Partners Senior Counselor R",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
       "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
       "link": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
@@ -363,46 +462,13 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGotbDZvOTlnaWtUMnMtY0xWQjZuOVZDZE5oT3NnbjN3eGJlb3RhMklRZkQ1dU9PY3lBTFVGSnhXWXlMeXBmamtYWlBfNTc5UWFISG9CQWVsTC1kczFYUFRaNDkzdjZtVWg2bWxHYlFZZXdURWlVY1dfdXM4eXd3TjlxaVlkQm1SUHc2WHZCa01jLXN5eVQtSjVaUVhuZ0FLY3JJQ05wbGFoU0pyS3BXZjFwYw?oc=5",
-      "title": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace - Bloomberg.com",
+      "title": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOGotbDZvOTlnaWtUMnMtY0xWQjZuOVZDZE5oT3NnbjN3eGJlb3RhMklRZkQ1dU9PY3lBTFVGSnhXWXlMeXBmamtYWlBfNTc5UWFISG9CQWVsTC1kczFYUFRaNDkzdjZtVWg2bWxHYlFZZXdURWlVY1dfdXM4eXd3TjlxaVlkQm1SUHc2WHZCa01jLXN5eVQtSjVaUVhuZ0FLY3JJQ05wbGFoU0pyS3BXZjFwYw?oc=5",
       "source": "Bloomberg · Google News",
       "pubDate": "Sat, 19 Dec 2026 13:00:00 GMT",
-      "description": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace Bloomberg.com",
+      "description": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace Bloomberg",
       "channelId": "gcompany",
       "channelName": "公司商业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-19/florida-s-small-businesses-are-going-bankrupt-at-a-record-pace",
-      "title": "Florida’s Small Businesses Are Going Bankrupt at a Record Pace",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/florida-s-small-businesses-are-going-bankrupt-at-a-record-pace",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 13:00:00 GMT",
-      "description": "Florida is leading a nationwide surge in small-business bankruptcy filings, as years of rising costs, high interest rates and labor shortages take a toll on mom-and-pop businesses.",
-      "channelId": "gcompany",
-      "channelName": "公司商业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-19/tech-disruptors-inside-ces-2027-with-cta-ceo-kinsey-fabrizio",
-      "title": "Tech Disruptors: Inside CES 2027 With CTA CEO Kinsey Fabrizio",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-19/tech-disruptors-inside-ces-2027-with-cta-ceo-kinsey-fabrizio",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 13:00:00 GMT",
-      "description": "CES 2027 could mark a shift from AI hype to real-world adoption across consumer devices, digital health, robotics and mobility. Consumer Technology Association CEO Kinsey Fabrizio joins the Tech Disruptors podcast host B",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-19/us-sending-marines-to-cuba-trump-pushes-s-korea-on-trade-more",
-      "title": "US Sending Marines to Cuba, Trump Pushes S. Korea on Trade, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-19/us-sending-marines-to-cuba-trump-pushes-s-korea-on-trade-more",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 12:41:43 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
       "region": "global"
     },
     {
@@ -439,56 +505,12 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/newsletters/2026-12-19/trump-s-jensen-huang-china-flip-scenario-has-precedent-new-economy",
-      "title": "Trump’s Jensen Huang China-Flip Scenario Has Precedent: New Economy",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-19/trump-s-jensen-huang-china-flip-scenario-has-precedent-new-economy",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 11:45:01 GMT",
-      "description": "History shows the long-term damage that can come from chasing away talent amid a Washington political furor.",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
-      "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 10:57:43 GMT",
-      "description": "The International Monetary Fund increased funding available to the Democratic Republic of Congo by around $530 million, bringing its two lending programs to more than $3 billion as the nation battles an Ebola outbreak an",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
-      "region": "global"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
-      "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg.com",
+      "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
       "source": "Bloomberg · Google News",
       "pubDate": "Sat, 19 Dec 2026 10:00:00 GMT",
-      "description": "Charting the Global Economy: ECB, BOJ Raise Interest Rate Bloomberg.com",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
-      "title": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 10:00:00 GMT",
-      "description": "The European Central Bank and Bank of Japan raised interest rates a week after a similar move by the US Federal Reserve as monetary officials in the world’s top economies aim to curb inflation.",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-19/merz-is-piling-debt-onto-world-s-last-big-top-rated-sovereign",
-      "title": "Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-19/merz-is-piling-debt-onto-world-s-last-big-top-rated-sovereign",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 19 Dec 2026 08:30:00 GMT",
-      "description": "Chancellor Friedrich Merz is about to test just how far Germany can keep banking on the world’s best credit ratings.",
+      "description": "Charting the Global Economy: ECB, BOJ Raise Interest Rate Bloomberg",
       "channelId": "gbank",
       "channelName": "央行利率",
       "region": "global"
@@ -533,28 +555,6 @@
       "source": "Bloomberg · Google News",
       "pubDate": "Sat, 19 Dec 2026 00:09:18 GMT",
       "description": "Wall Street Braces for Triple Witching as Stocks Rally Fades Bloomberg.com",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-      "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-      "source": "CNBC",
-      "pubDate": "Fri, 18 Dec 2026 23:14:06 GMT",
-      "description": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "source": "CNBC",
-      "pubDate": "Fri, 18 Dec 2026 22:43:03 GMT",
-      "description": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
       "channelId": "gstocks",
       "channelName": "海外股市",
       "region": "global"
