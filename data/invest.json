@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:48:29.657834+00:00",
+  "updatedAt": "2026-12-20T01:41:39.948584+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,17 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml",
+      "title": "奕境注册资本增至55亿元 战略加码落地",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 20 Dec 2026 09:11:21 +0800",
+      "description": "天眼查显示，近日，东风乘用车科技(成都)有限公司发生工商变更，注册资本由1亿元增至约55亿元。该公司是奕境品牌的运营主体，此次注册资本调整，是东风集团围绕奕境品牌西南产业布局和中长期发展规划作出的部署。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
       "title": "解读中央经济工作会议：进出口增长如何延续？",
@@ -627,17 +638,6 @@
       "source": "中新网·财经",
       "pubDate": "Thu, 17 Dec 2026 21:02:01 +0800",
       "description": "中新网深圳12月17日电 (记者 索有为)由广东省农业农村厅主办的广东好茶全国产销对接活动17日在深圳会展中心(福田)举办。借助同期开幕的2026中国(深圳)国际秋季茶产业博览会(下称“第34届深圳国际茶博会”)平台，广东好茶市集区开市。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-17/10750649.shtml",
-      "title": "中国低空装备“飞入”多元场景 产业化提速",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750649.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 17 Dec 2026 21:01:21 +0800",
-      "description": "中新社杭州12月17日电 (蓝伊旎)2026低空装备产业创新发展大会16日至17日在浙江杭州举办。以多元场景需求为牵引，低空装备产业正加速从技术验证迈向体系化发展新阶段。",
       "channelId": "macro",
       "channelName": "宏观市场",
       "region": "domestic"
