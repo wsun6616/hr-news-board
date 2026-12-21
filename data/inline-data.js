@@ -1,7 +1,18 @@
 window.INLINE_HR_DATA = {
-  "updatedAt": "2026-12-21T04:10:36.576090+00:00",
+  "updatedAt": "2026-12-21T12:38:40.664191+00:00",
   "count": 100,
   "items": [
+    {
+      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261221_6151098.shtml",
+      "title": "孝昌：校园招聘进广西大学 精准引才助发展",
+      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261221_6151098.shtml",
+      "source": "湖北省人社厅·工作动态",
+      "pubDate": "2026-12-21 00:00",
+      "description": "日前，“才聚孝感 共创未来”2027年度孝感市高层次和急需紧缺人才校园招聘孝昌专场在广西大学举办。孝昌县组织16家企事业单位现场招才引智，推出100多个优质岗位，配套系列人才优惠政策。 活动举行孝昌专场推介会，观看城市宣传片，广西大学学生工作部负责人、孝昌县委组织部相关负责人分...",
+      "channelId": "market",
+      "channelName": "招聘市场",
+      "region": "domestic"
+    },
     {
       "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261218_6150133.shtml",
       "title": "当阳：开展欠薪治理冬季专项行动 守护劳动者“薪”安",
@@ -1087,17 +1098,6 @@ window.INLINE_HR_DATA = {
       "source": "湖北省人社厅·工作动态",
       "pubDate": "2026-09-16 00:00",
       "description": "9月中旬以来，襄阳市人社部门聚焦工伤预防重点行业、重点岗位，分别指导市安全生产技术协会、市人力资源服务协会举办8场工伤预防培训班，参训人员900余人次，推动工伤预防从“事后赔付”向“事前预防”转变。 培训坚持分行业、分岗位、分层级精准施训。在行业方面，紧扣电子信息、智能制造...",
-      "channelId": "cases",
-      "channelName": "劳动争议案例",
-      "region": "domestic"
-    },
-    {
-      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260916_6015219.shtml",
-      "title": "公安：构建全链条欠薪治理体系 筑牢劳动者工资权益保障网",
-      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260916_6015219.shtml",
-      "source": "湖北省人社厅·工作动态",
-      "pubDate": "2026-09-16 00:00",
-      "description": "公安县人社局聚焦群众薪资维权痛点，围绕“清存减增”工作目标，创新构建源头防控、联动处置、追责问责、多元调解的全链条欠薪治理体系。 前置防控织密网，从源头遏制欠薪隐患 全县对在建项目、市场企业开展常态化摸排，精准掌握26个在建项目的劳动用工、工资支付动态。建立企业包保回...",
       "channelId": "cases",
       "channelName": "劳动争议案例",
       "region": "domestic"
