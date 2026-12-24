@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:25:47.188300+00:00",
+  "updatedAt": "2026-12-24T23:56:28.503332+00:00",
   "count": 50,
   "sources": [
     "ABC News",
@@ -10,14 +10,201 @@
   ],
   "items": [
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-will-sign-chips-bill-storms-delay-holiday-travel",
-      "title": "Report: Trump Will Sign Chips Bill, Storms Delay Holiday Travel",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-will-sign-chips-bill-storms-delay-holiday-travel",
+      "id": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "source": "CNBC",
+      "pubDate": "Thu, 24 Dec 2026 23:09:22 GMT",
+      "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-24/trump-says-he-will-sign-chip-bill-holiday-storms-snarl-travel",
+      "title": "Trump Says He Will Sign Chip Bill, Holiday Storms Snarl Travel",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-24/trump-says-he-will-sign-chip-bill-holiday-storms-snarl-travel",
       "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 19:19:59 GMT",
+      "pubDate": "Thu, 24 Dec 2026 23:00:41 GMT",
       "description": "Source: Bloomberg, 0:00",
       "channelId": "gtech",
       "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/newsletters/2026-12-24/trump-retreats-on-china-chip-bill-evening-briefing-americas",
+      "title": "Trump Retreats on China Chip Bill: Evening Briefing Americas",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/trump-retreats-on-china-chip-bill-evening-briefing-americas",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 24 Dec 2026 22:55:32 GMT",
+      "description": "Get caught up.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+      "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 24 Dec 2026 22:48:39 GMT",
+      "description": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "title": "Business is booming in the year-round Christmas town",
+      "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "source": "CNBC",
+      "pubDate": "Thu, 24 Dec 2026 22:35:24 GMT",
+      "description": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-to-sign-chips-bill-holiday-travel-hit-by-storms",
+      "title": "Report: Trump to Sign Chips Bill, Holiday Travel Hit By Storms",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-to-sign-chips-bill-holiday-travel-hit-by-storms",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 24 Dec 2026 21:59:40 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 21:39:47 GMT",
+      "description": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains Reuters",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
+      "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Thu, 24 Dec 2026 21:38:18 GMT",
+      "description": "EM Stocks, Currencies Gain as US-China Trade Truce Extended Bloomberg.com",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-24/everybody-s-business-an-economic-christmas-carol-podcast",
+      "title": "Everybody's Business: An Economic Christmas Carol (Podcast)",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-24/everybody-s-business-an-economic-christmas-carol-podcast",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 24 Dec 2026 21:12:06 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-will-sign-chips-bill-storms-delay-holiday-travel-my21y6ci",
+      "title": "Report: Trump Will Sign Chips Bill, Storms Delay Holiday Travel",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-will-sign-chips-bill-storms-delay-holiday-travel-my21y6ci",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 24 Dec 2026 21:06:55 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+      "title": "No precious metals market report on Friday, Dec 25",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 20:36:58 GMT",
+      "description": "No precious metals market report on Friday, Dec 25 Reuters",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-to-sign-chips-bill-storms-hamper-holiday-travel",
+      "title": "Report: Trump to Sign Chips Bill, Storms Hamper Holiday Travel",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-to-sign-chips-bill-storms-hamper-holiday-travel",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 24 Dec 2026 20:12:00 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 20:01:53 GMT",
+      "description": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+      "title": "Bloomberg News Now",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 24 Dec 2026 20:00:49 GMT",
+      "description": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
+      "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Thu, 24 Dec 2026 19:54:03 GMT",
+      "description": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus Bloomberg.com",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-24/bloomberg-businessweek-daily-rip-van-s-todd-tillemans-podcast",
+      "title": "Bloomberg Businessweek Daily: Rip Van's Todd Tillemans (Podcast)",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-24/bloomberg-businessweek-daily-rip-van-s-todd-tillemans-podcast",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 24 Dec 2026 19:50:50 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 19:41:31 GMT",
+      "description": "Wall Street higher, dollar dips as Trump to sign chip crackdown Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://abcnews.com/Business/wireStory/british-copper-mine-chile-major-toxic-spill-remain-139171994",
+      "title": "British copper mine in Chile behind toxic spill to remain closed for 3 more weeks",
+      "link": "https://abcnews.com/Business/wireStory/british-copper-mine-chile-major-toxic-spill-remain-139171994",
+      "source": "ABC News",
+      "pubDate": "Thu, 24 Dec 2026 14:40:59 -0500",
+      "description": "A copper mine in Chile, owned by the British company Anglo American, will remain closed for at least three more weeks after toxic spills contaminated the Mapocho River",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
       "region": "global"
     },
     {
@@ -43,14 +230,25 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZElPOHpaRUlXYjFxVjdQYk9UWE1Rc09taFZDd1Uta0VuLURKdHlmaktFb0JmV2p6dUktTjFjVzUwd0N4SG56c296RnNTNGFYZkxlRTk5dTMxRFRueTR4Q0tEaVNoQ1VvdjVxMktvWS1VcktVckduQjdLaTQwQzBhbVYwMUJZUFdnLUJmQUNwYWQ2bXJjT2tBcm5DZmd6TV9WSGI2YVE1OVVOZ0d3SkNJdl9kR2xmRUo5bXk0?oc=5",
-      "title": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZElPOHpaRUlXYjFxVjdQYk9UWE1Rc09taFZDd1Uta0VuLURKdHlmaktFb0JmV2p6dUktTjFjVzUwd0N4SG56c296RnNTNGFYZkxlRTk5dTMxRFRueTR4Q0tEaVNoQ1VvdjVxMktvWS1VcktVckduQjdLaTQwQzBhbVYwMUJZUFdnLUJmQUNwYWQ2bXJjT2tBcm5DZmd6TV9WSGI2YVE1OVVOZ0d3SkNJdl9kR2xmRUo5bXk0?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 18:56:25 GMT",
+      "description": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
+      "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
       "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 18:34:52 GMT",
-      "description": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge Bloomberg.com",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
+      "pubDate": "Thu, 24 Dec 2026 18:14:50 GMT",
+      "description": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades Bloomberg.com",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
       "region": "global"
     },
     {
@@ -84,17 +282,6 @@
       "description": "Source: Bloomberg, 0:00",
       "channelId": "gstocks",
       "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 18:02:45 GMT",
-      "description": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains Reuters",
-      "channelId": "gtech",
-      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -208,28 +395,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 16:37:45 GMT",
-      "description": "Oil slips as Trump eases Iran fears, but set for big annual gain Reuters",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
-      "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 16:35:42 GMT",
-      "description": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus Bloomberg.com",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
       "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
@@ -238,17 +403,6 @@
       "description": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
       "channelId": "gtech",
       "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 16:33:27 GMT",
-      "description": "Gold heads for third straight weekly loss on Fed rate hike concerns Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -274,28 +428,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "title": "Business is booming in the year-round Christmas town",
-      "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "source": "CNBC",
-      "pubDate": "Thu, 24 Dec 2026 16:08:01 GMT",
-      "description": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-      "channelId": "gcompany",
-      "channelName": "公司商业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/winter-storm-snarls-flights-china-truce-cheers-markets-more",
-      "title": "Winter Storm Snarls Flights, China Truce Cheers Markets, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/winter-storm-snarls-flights-china-truce-cheers-markets-more",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 16:06:54 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
       "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
       "link": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
@@ -307,17 +439,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/masters-in-business-charles-ellis-podcast",
-      "title": "Masters in Business: Charles Ellis (Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/masters-in-business-charles-ellis-podcast",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 15:52:47 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gcompany",
-      "channelName": "公司商业",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
       "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
       "link": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
@@ -326,17 +447,6 @@
       "description": "On this episode of Stock Movers: - Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure (XIFR)for $11 per unit in cash. XPLR Infrastructure shares surged around 95% premarket after a brief t",
       "channelId": "gstocks",
       "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 15:31:26 GMT",
-      "description": "Stocks get Christmas boost from US-China trade truce, dollar firm Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -362,17 +472,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/ground-stops-at-three-airports-china-trade-truce-extended-more",
-      "title": "Ground Stops at Three Airports, China Trade Truce Extended, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/ground-stops-at-three-airports-china-trade-truce-extended-more",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 15:23:25 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
       "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
       "link": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
@@ -395,39 +494,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/nvidia-s-jensen-huang-alice-huang-and-the-mss-spy-playbook",
-      "title": "Nvidia’s Jensen Huang, Alice Huang and the MSS Spy Playbook",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/nvidia-s-jensen-huang-alice-huang-and-the-mss-spy-playbook",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 15:00:00 GMT",
-      "description": "Jensen Huang’s affair with an alleged Chinese intelligence asset has raised a lot of questions: What was her mission? What exactly did she steal? How could Nvidia’s CEO be so easy to access? And as the company, and the U",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/bloomberg-surveillance-markets-gain-on-ai-recovery-podcast",
-      "title": "Bloomberg Surveillance: Markets Gain on AI Recovery (Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/bloomberg-surveillance-markets-gain-on-ai-recovery-podcast",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 14:53:46 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-      "title": "Dollar eyes best year since 2022, yuan rises on trade truce",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 14:41:43 GMT",
-      "description": "Dollar eyes best year since 2022, yuan rises on trade truce Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
       "id": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399",
       "title": "US stocks tick higher in their final, abbreviated day of trading for the week",
       "link": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399",
@@ -436,17 +502,6 @@
       "description": "The U.S. stock market is ticking higher as it heads toward the finish of a second straight winning week",
       "channelId": "gstocks",
       "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-24/what-s-really-the-best-way-to-get-a-stain-out-of-a-shirt",
-      "title": "What’s Really the Best Way To Get a Stain Out of A Shirt?",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-24/what-s-really-the-best-way-to-get-a-stain-out-of-a-shirt",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 14:00:32 GMT",
-      "description": "What’s the best way to get a stain out of a shirt? Is it really seltzer water? Zachary Pozniak, Vice President of operations of Jeeves New York, a professional dry cleaner, debunks a common household remedy for stains (S",
-      "channelId": "gtech",
-      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -502,61 +557,6 @@
       "description": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm Bloomberg.com",
       "channelId": "gbank",
       "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVU3VlFDd3RLVXR1X0FDSkxNb3FVVVRtWmRBdDByWXdId1dNRm9XdHF1RmJuVkxWQkoyUlp6cmQ0OHIyV0kzdlU1YmNoTk52TFhIV2lnNUxpN1JqeWhMbUtYNGh4X0dkRmRybHphN2xjdVVDRXUyenBmM3VvMVFRcUpYVEdBY3h5d2dtcXBRcE5SNEJPcWRGWFpFeGtrZUppQ0w5dGU4RWhBMGd3WWN6dGFGYm10dw?oc=5",
-      "title": "Big Short’s Michael Burry Places a Bet on British Housing Market - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVU3VlFDd3RLVXR1X0FDSkxNb3FVVVRtWmRBdDByWXdId1dNRm9XdHF1RmJuVkxWQkoyUlp6cmQ0OHIyV0kzdlU1YmNoTk52TFhIV2lnNUxpN1JqeWhMbUtYNGh4X0dkRmRybHphN2xjdVVDRXUyenBmM3VvMVFRcUpYVEdBY3h5d2dtcXBRcE5SNEJPcWRGWFpFeGtrZUppQ0w5dGU4RWhBMGd3WWN6dGFGYm10dw?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 12:19:24 GMT",
-      "description": "Big Short’s Michael Burry Places a Bet on British Housing Market Bloomberg.com",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDRfbDIybXZKTFVNRnJJdzZkeWhLaWo1QmJfY1J2Y0xzbi0za1lEb0ZNT3VFekhXUFMzdzJwNXhXNG9Ob0M3NGczU09WbjRfSzFpdzFENDFjYzRubFlBWUJkcGhWX3I3MnZRaUFmSVhBbmdqSVhXLTEtUGlETjctZmpGem8ydzlKSUw2RldqbnlPaFR1WkdIZVEtZ0hONjZYWWU0Wjd3am80eVlYRVE?oc=5",
-      "title": "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDRfbDIybXZKTFVNRnJJdzZkeWhLaWo1QmJfY1J2Y0xzbi0za1lEb0ZNT3VFekhXUFMzdzJwNXhXNG9Ob0M3NGczU09WbjRfSzFpdzFENDFjYzRubFlBWUJkcGhWX3I3MnZRaUFmSVhBbmdqSVhXLTEtUGlETjctZmpGem8ydzlKSUw2RldqbnlPaFR1WkdIZVEtZ0hONjZYWWU0Wjd3am80eVlYRVE?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 11:39:33 GMT",
-      "description": "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market Bloomberg.com",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-24/a-4-5-billion-surge-in-gilt-futures-trading-puzzles-market",
-      "title": "A £4.5 Billion Surge in Gilt Futures Trading Puzzles Market",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-4-5-billion-surge-in-gilt-futures-trading-puzzles-market",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 11:39:33 GMT",
-      "description": "A series of unusually large transactions in Intercontinental Exchange Inc. bond futures contracts has baffled market participants.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://abcnews.com/Business/wireStory/detty-december-turns-nigerian-city-lagos-global-party-139161655",
-      "title": "‘Detty December’ turns the Nigerian city of Lagos into a global party destination",
-      "link": "https://abcnews.com/Business/wireStory/detty-december-turns-nigerian-city-lagos-global-party-139161655",
-      "source": "ABC News",
-      "pubDate": "Thu, 24 Dec 2026 06:14:22 -0500",
-      "description": "Nigeria's economic capital of Lagos is buzzing with excitement as “Detty December” continues",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/newsletters/2026-12-24/us-china-trade-truce",
-      "title": "US-China trade truce",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/us-china-trade-truce",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 10:45:01 GMT",
-      "description": "For cargo owners, the uncertainty continues and supply chain stability remains a challenge",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
       "region": "global"
     }
   ]
