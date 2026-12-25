@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:56:28.503332+00:00",
+  "updatedAt": "2026-12-25T04:54:21.405337+00:00",
   "count": 50,
   "sources": [
     "ABC News",
@@ -10,14 +10,146 @@
   ],
   "items": [
     {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-will-sign-chip-bill-ukraine-to-receive-interceptors-more",
+      "title": "Trump Will Sign Chip Bill, Ukraine to Receive Interceptors, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-will-sign-chip-bill-ukraine-to-receive-interceptors-more",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 04:20:58 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
+      "title": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 04:14:17 GMT",
+      "description": "Thailand’s trade deficit widened to an all-time high for a second straight month and imports grew at a record pace, underscoring the scale of the global artificial intelligence investment boom reshaping the country’s tra",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-bill-ukraine-to-get-patriot-missiles-more",
+      "title": "Trump to Sign Chip Bill, Ukraine to Get Patriot Missiles, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-bill-ukraine-to-get-patriot-missiles-more",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 03:40:26 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZElPOHpaRUlXYjFxVjdQYk9UWE1Rc09taFZDd1Uta0VuLURKdHlmaktFb0JmV2p6dUktTjFjVzUwd0N4SG56c296RnNTNGFYZkxlRTk5dTMxRFRueTR4Q0tEaVNoQ1VvdjVxMktvWS1VcktVckduQjdLaTQwQzBhbVYwMUJZUFdnLUJmQUNwYWQ2bXJjT2tBcm5DZmd6TV9WSGI2YVE1OVVOZ0d3SkNJdl9kR2xmRUo5bXk0?oc=5",
+      "title": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZElPOHpaRUlXYjFxVjdQYk9UWE1Rc09taFZDd1Uta0VuLURKdHlmaktFb0JmV2p6dUktTjFjVzUwd0N4SG56c296RnNTNGFYZkxlRTk5dTMxRFRueTR4Q0tEaVNoQ1VvdjVxMktvWS1VcktVckduQjdLaTQwQzBhbVYwMUJZUFdnLUJmQUNwYWQ2bXJjT2tBcm5DZmd6TV9WSGI2YVE1OVVOZ0d3SkNJdl9kR2xmRUo5bXk0?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Fri, 25 Dec 2026 03:34:53 GMT",
+      "description": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge Bloomberg.com",
+      "channelId": "gmacro",
+      "channelName": "全球宏观",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-export-bill-ukraine-to-get-interceptors-soon",
+      "title": "Trump to Sign Chip Export Bill, Ukraine to Get Interceptors Soon",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-export-bill-ukraine-to-get-interceptors-soon",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 02:41:59 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "source": "CNBC",
+      "pubDate": "Fri, 25 Dec 2026 02:26:05 GMT",
+      "description": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+      "title": "Masayoshi Son's $500 Billion Ohio Data Center Bet Tested by SB Energy IPO Pause",
+      "link": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 02:03:37 GMT",
+      "description": "Stalled SB Energy listing complicates bankrolling of Ohio data center project.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-will-sign-chip-bill-us-interceptors-for-ukraine-soon",
+      "title": "Trump: Will Sign Chip Bill, US Interceptors for Ukraine Soon",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-will-sign-chip-bill-us-interceptors-for-ukraine-soon",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 02:00:33 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-bill-says-ukraine-to-get-interceptors-soon",
+      "title": "Trump to Sign Chip Bill, Says Ukraine to Get Interceptors Soon",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-bill-says-ukraine-to-get-interceptors-soon",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 01:09:43 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027",
+      "title": "Japan’s Cabinet Approves Record $937 Billion Budget for FY27",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 00:29:18 GMT",
+      "description": "Japanese Prime Minister Sanae Takaichi’s cabinet approved a record $937 billion budget for the next fiscal year to fund ambitious policy initiatives and rising social security and debt-servicing costs.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
       "id": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
       "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
       "source": "CNBC",
-      "pubDate": "Thu, 24 Dec 2026 23:09:22 GMT",
+      "pubDate": "Fri, 25 Dec 2026 00:22:25 GMT",
       "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
       "channelId": "gcompany",
       "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+      "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 00:22:02 GMT",
+      "description": "Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April.",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-plans-to-sign-chip-bill-holiday-storms-hit-us-more",
+      "title": "Trump Plans to Sign Chip Bill, Holiday Storms Hit US, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-plans-to-sign-chip-bill-holiday-storms-hit-us-more",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 00:02:47 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -117,17 +249,6 @@
       "description": "Source: Bloomberg, 0:00",
       "channelId": "gtech",
       "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-      "title": "No precious metals market report on Friday, Dec 25",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 20:36:58 GMT",
-      "description": "No precious metals market report on Friday, Dec 25 Reuters",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
       "region": "global"
     },
     {
@@ -241,6 +362,17 @@
       "region": "global"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
+      "title": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Thu, 24 Dec 2026 18:35:32 GMT",
+      "description": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends Bloomberg.com",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
       "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
@@ -296,17 +428,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/stock-movers-usa-rare-earth-crypto-stocks-sk-hynix-podcast",
-      "title": "Stock Movers: USA Rare Earth, Crypto Stocks, SK Hynix(Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/stock-movers-usa-rare-earth-crypto-stocks-sk-hynix-podcast",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 17:22:39 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
       "id": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
       "title": "Average US 30-year mortgage rate inches up to 7.21% this week",
       "link": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
@@ -318,17 +439,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/newsletters/2026-12-24/russia-and-ukraine-christmas-truce-holds-kremlin-downplays-longer-pause",
-      "title": "Russia and Ukraine Christmas Truce Holds, Kremlin Downplays Longer Pause",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/russia-and-ukraine-christmas-truce-holds-kremlin-downplays-longer-pause",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 17:13:32 GMT",
-      "description": "Get caught up.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
       "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
@@ -337,17 +447,6 @@
       "description": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease Bloomberg.com",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/holiday-storm-hampers-travel-stocks-higher-on-china-truce-more",
-      "title": "Holiday Storm Hampers Travel, Stocks Higher on China Truce, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/holiday-storm-hampers-travel-stocks-higher-on-china-truce-more",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 17:09:10 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
       "region": "global"
     },
     {
@@ -370,17 +469,6 @@
       "description": "From department stores to grocery stores, most retailers across the U.S. close early on Christmas Eve and shut their doors entirely on Christmas Day — while others opt to cut back hours",
       "channelId": "gtech",
       "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/stock-movers-usa-rare-earth-sk-hynix-altria-podcast",
-      "title": "Stock Movers: USA Rare Earth, SK Hynix, Altria (Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/stock-movers-usa-rare-earth-sk-hynix-altria-podcast",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 16:48:28 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
       "region": "global"
     },
     {
@@ -469,94 +557,6 @@
       "description": "Carlyle Group Inc.-backed Quest Global Ltd. has filed its documents to raise as much as 107.66 billion rupees ($1.2 billion) in an Indian initial public offering.",
       "channelId": "gstocks",
       "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
-      "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 15:18:18 GMT",
-      "description": "The London Metal Exchange made a fourth intervention in the trading of aluminum as a protracted market squeeze continues to expose producers and traders to potential losses.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-      "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 15:00:00 GMT",
-      "description": "Mitsubishi UFJ Financial Group Inc. aims to boost revenue from its main brokerage arm’s Japan operations by more than 40% over the next three years by further leveraging its alliance with Morgan Stanley, a senior executi",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399",
-      "title": "US stocks tick higher in their final, abbreviated day of trading for the week",
-      "link": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399",
-      "source": "ABC News",
-      "pubDate": "Thu, 24 Dec 2026 09:35:09 -0500",
-      "description": "The U.S. stock market is ticking higher as it heads toward the finish of a second straight winning week",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-      "source": "CNBC",
-      "pubDate": "Thu, 24 Dec 2026 13:43:10 GMT",
-      "description": "Bitmine is down about 51% this year, while ether has fallen 48%.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMFZGUXNRX0xYbjRhT3ZhY2xsejlrdG1oZ2drNXVUX045djN3QjNjZ3ljY1NLRG13YldpWjd1NXY2YmVzenp0MHJEOEstdHdRWHRzOEdmdV8zbUVKVDl1dVVPWHA2U3RPVDZWNWtZWGo0Rjd3YXktME4ybWlLWGxhZFZkOXdrZUItczdfVWwzdVIxTnhMcndRYjRlclFpbWpNNDlUSVRHRm44Q0pkeU15V0FINkRqemc?oc=5",
-      "title": "Uzbek president fires state oil and gas company head as fuel runs short",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMFZGUXNRX0xYbjRhT3ZhY2xsejlrdG1oZ2drNXVUX045djN3QjNjZ3ljY1NLRG13YldpWjd1NXY2YmVzenp0MHJEOEstdHdRWHRzOEdmdV8zbUVKVDl1dVVPWHA2U3RPVDZWNWtZWGo0Rjd3YXktME4ybWlLWGxhZFZkOXdrZUItczdfVWwzdVIxTnhMcndRYjRlclFpbWpNNDlUSVRHRm44Q0pkeU15V0FINkRqemc?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 13:42:20 GMT",
-      "description": "Uzbek president fires state oil and gas company head as fuel runs short Reuters",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXdIS3BPSHJ3dzlfMWNyUmE0eS0tcmVqTHlSczY2UUdpUVowNzY4ZUtZandqejVjOUJPVGhtTUgtNklFTGd6Y1BKT2dQVENCbDVGRHBrcWlUMVVHRDR3aEVUUnQwaENKemtoMjNSNF9rNjAxSWwyV2JhbzdsakhtdnhXV1kxMER1UDlNMUdIMVZvLXRTRk9tenVoOEx0YVViM1J3Q3dmWFNzYjhJ?oc=5",
-      "title": "European shares scale five-week peak in Christmas Eve rally",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXdIS3BPSHJ3dzlfMWNyUmE0eS0tcmVqTHlSczY2UUdpUVowNzY4ZUtZandqejVjOUJPVGhtTUgtNklFTGd6Y1BKT2dQVENCbDVGRHBrcWlUMVVHRDR3aEVUUnQwaENKemtoMjNSNF9rNjAxSWwyV2JhbzdsakhtdnhXV1kxMER1UDlNMUdIMVZvLXRTRk9tenVoOEx0YVViM1J3Q3dmWFNzYjhJ?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 13:34:16 GMT",
-      "description": "European shares scale five-week peak in Christmas Eve rally Reuters",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-      "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 13:04:22 GMT",
-      "description": "Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdDRJRnBJVkRVaUZOR0gwdERhREtxVzNxLUdOVGdFVWpxZW9lRTlZVnhHcWhmcjZKUzBvVmF3NWIyQTUzUUs0UWM0Q1J3bExsaW9oTGVVQ250eWlDdUJONzdDbm94X0NHWlVGcEdtSDd4MFg1eVd2QWdyYnRhSDFtYTNnTWh3R1VXZ2xnVXEtSVAtRWVBT3dFVG9GU0JYRjFaQjVkZTlIdG5EenA5ZHlrMW1RTnlBZw?oc=5",
-      "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdDRJRnBJVkRVaUZOR0gwdERhREtxVzNxLUdOVGdFVWpxZW9lRTlZVnhHcWhmcjZKUzBvVmF3NWIyQTUzUUs0UWM0Q1J3bExsaW9oTGVVQ250eWlDdUJONzdDbm94X0NHWlVGcEdtSDd4MFg1eVd2QWdyYnRhSDFtYTNnTWh3R1VXZ2xnVXEtSVAtRWVBT3dFVG9GU0JYRjFaQjVkZTlIdG5EenA5ZHlrMW1RTnlBZw?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 13:00:00 GMT",
-      "description": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm Bloomberg.com",
-      "channelId": "gbank",
-      "channelName": "央行利率",
       "region": "global"
     }
   ]
