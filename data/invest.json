@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:57:23.796581+00:00",
+  "updatedAt": "2026-12-25T18:32:55.700200+00:00",
   "count": 50,
   "quotes": [
     {
@@ -83,15 +83,136 @@
       "code": "USDCNY",
       "name": "在岸人民币",
       "price": 6.6808,
-      "change": 0.0344,
-      "changePercent": 0.0023,
+      "change": -0.0015,
+      "changePercent": -0.0001,
       "high": 6.6874,
       "low": 6.677,
-      "time": "19:56:02",
+      "time": "02:32:01",
       "category": "汇率"
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10755071.shtml",
+      "title": "平潭进出口税收政策优化 推动产业提质升级",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755071.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 22:17:51 +0800",
+      "description": "中新社福州12月25日电 (记者 闫旭)福建省政府新闻办公室25日召开平潭综合实验区实施“一线”放开、“二线”管住政策新闻发布会，介绍政策相关情况。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10755068.shtml",
+      "title": "三年来拉萨综保区业务规模从千万级迈入十亿级",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755068.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 22:15:36 +0800",
+      "description": "中新社拉萨12月25日电 (赵朗 卢鑫)拉萨综合保税区(以下简称“综保区”)建设与发展新闻发布会25日在拉萨召开。发布会介绍，综保区自运行以来，保税业务规模从2023年3512万元(人民币，下同)起步，到2026年11月完成21.93亿元，三年时间从千万级迈入十亿级，年均增速达296.73%，增幅连续两年在全国综保区绩效评估中位居前列。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10755009.shtml",
+      "title": "美拟签署《2026年出口管制现代化法案》 中方将坚决反制",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755009.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 22:14:40 +0800",
+      "description": "中新社北京12月25日电 就美拟签署《2026年出口管制现代化法案》，中国商务部新闻发言人25日答记者问时表示，中方必将坚决反制，坚定维护国家主权、安全、发展利益。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754974.shtml",
+      "title": "“千万工程”促融合 浙江“缩差共富”交出何种答卷？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754974.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 22:14:26 +0800",
+      "description": "中新网湖州12月25日电(黄彦君)河网密布的水乡，一条条产业链蓬勃生长；高山密林间，共富车、医疗车穿梭往来；山海协作架起“桥梁”，技术、资本跨域流转，闲置地块长出新产业……",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754971.shtml",
+      "title": "广州今年以来外贸进出口额突破1.3万亿元创新高",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754971.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 22:11:28 +0800",
+      "description": "中新网广州12月25日电 (王华 秦小雅)据广州市商务局25日消息，今年截至12月24日，广州外贸进出口额约1.31万亿元(人民币，下同)，同比增长7%，呈现机电产品与轻工消费品“双驱动”格局。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
+      "title": "中国证监会与央行等将谋划出台更多增量政策",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 22:10:20 +0800",
+      "description": "中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要负责人，就进一步完善资本市场稳市机制、持续深化资本市场投融资综合改革等进行了深入交流。下一步，各方将谋划出台更多增量政策。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754998.shtml",
+      "title": "通车二十年 杭徽高速“载”沿线山区发展一路向新",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754998.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 22:10:16 +0800",
+      "description": "中新网杭州12月25日电(蓝伊旎 王小乙)12月25日，杭徽高速迎来全线通车二十周年。这条黄金通道联通浙皖、辐射赣闽，终结了临安不通高速的历史，如今已成长为畅通物流、带动文旅、暖心惠民、数智升级的民生大道。",
+      "channelId": "metals",
+      "channelName": "贵金属与铜",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10755015.shtml",
+      "title": "“大美青海遇见壮美广西”冬春文旅推广活动在南宁启幕",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755015.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 22:08:24 +0800",
+      "description": "中新网南宁12月25日电(黄令妍)12月25日，“冬韵春趣 ‘青’你来玩——大美青海遇见壮美广西”冬春文旅推广活动在南宁启幕。活动立足桂青两地资源禀赋差异，深化跨区域文旅交流合作，推动青海冬春文旅资源走出高原，助力文旅产业全季节均衡发展。两地50余家旅行社、文旅企业代表齐聚，共赴高原之约。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754961.shtml",
+      "title": "今年前11个月中国新设外企近6万家",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754961.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 22:07:06 +0800",
+      "description": "中新社北京12月25日电 中国商务部25日公布的最新数据显示，今年1月-11月，全国新设立外商投资企业59851家，同比下降2.2%；实际使用外资金额6616.3亿元(人民币，下同)，同比下降4.6%。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10755035.shtml",
+      "title": "聚焦“超低轨空间认知与利用” 136个关键科技问题在北京发布",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755035.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 21:56:13 +0800",
+      "description": "中新网北京12月25日电 (记者 孙自法)由中国科学院力学研究所主办的超低轨技术创新与产业发展专题研讨会12月25日在北京举行。会上，涵盖6个领域方向、34个主题方向的“超低轨空间认知与利用136个关键科技问题”正式发布。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10755041.shtml",
+      "title": "广西融安金桔装上“智慧大脑” 助力特色果业提质增效",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755041.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 21:53:55 +0800",
+      "description": "中新网广西柳州12月25日电 (陈梅)眼下正是金桔丰收时节，漫山金果缀枝，满园桔香四溢。12月25日，广西柳州市融安县举行第十七届金桔文化旅游嘉年华，推动“融安金桔+文旅”深度融合，持续提升“融安金桔”区域公用品牌影响力与市场竞争力，推动金桔产业由规模扩张加快转向高质量发展。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754873.shtml",
       "title": "述评：创新是长跑，浙江以耐心赢长远",
@@ -519,127 +640,6 @@
       "description": "中新社北京12月24日电 (陶思阅)中国央行24日宣布，为保持银行体系流动性充裕，将于25日以固定数量、利率招标、多重价位中标方式开展2000亿元(人民币，下同)MLF(中期借贷便利)操作，期限为1年期。",
       "channelId": "macro",
       "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754327.shtml",
-      "title": "新疆博州：“十四五”GDP连跨两个百亿台阶",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754327.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 20:01:29 +0800",
-      "description": "中新网乌鲁木齐12月24日电 (张家伟)新疆维吾尔自治区人民政府新闻办公室24日举行新闻发布会。新疆博州党委副书记、代州长阿尔特在会上介绍，“十四五”以来，博州地区生产总值连跨两个百亿台阶，2025年达到575.15亿元、较“十三五”末增长48.5%；外贸进出口总额达648.12亿元、增长1.8倍。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754351.shtml",
-      "title": "（经济观察）中国推出“一揽子”政策包回应民企核心关切",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754351.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:58:37 +0800",
-      "description": "中新社北京12月24日电 (记者 王恩博)中央经济工作会议召开后不久，中国七部门针对民营企业反映集中的问题，推出“一揽子”政策包。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754279.shtml",
-      "title": "前11月中央企业新兴产业投资达1.9万亿元",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754279.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:57:37 +0800",
-      "description": "中新社北京12月24日电 (记者 庞无忌)人工智能、集成电路、航空航天、低空经济、6G……中央企业正加快向新兴产业和未来产业布局。12月23日至24日，中国国务院国资委在北京召开中央企业负责人会议。会议透露，1至11月，中央企业完成新兴产业投资1.9万亿元(人民币，下同)，产业转型升级步伐持续加快。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754263.shtml",
-      "title": "中央企业资产总额首次突破百万亿元",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754263.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:43:40 +0800",
-      "description": "中新社北京12月24日电 (记者 庞无忌)中国国务院国资委12月23日至24日在北京召开中央企业负责人会议。国务院国资委主任程福波出席会议并讲话。程福波透露，1至11月，中央企业实现增加值9.9万亿元(人民币，下同)、利润总额2.4万亿元，资产总额首次突破百万亿元，国民经济压舱石作用进一步彰显。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754292.shtml",
-      "title": "吉林发力新兴与未来产业 拓国际合作新空间",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754292.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:43:20 +0800",
-      "description": "中新网长春12月24日电 (高龙安 石洪宇)在24日举行的吉林省政府新闻办政策吹风会上，吉林省工业和信息化厅副厅长孙一明表示，该省正在培育壮大新能源、新装备、新材料等新兴产业，前瞻布局人工智能、空天信息等未来产业，并通过各类开放平台与国际物流通道，扩大高水平开放合作。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754260.shtml",
-      "title": "报告称自贸试验区应以国际项目扩大制度型开放",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754260.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:43:10 +0800",
-      "description": "中新社郑州12月24日电 (记者 王佳宁)第五届河南高质量发展高层论坛24日在河南郑州举行，会上发布的《自由贸易试验区蓝皮书：中国(河南)自由贸易试验区发展报告(2026)》(下称“报告”)指出，自贸试验区应依托国际经贸合作项目扩大制度型开放。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754259.shtml",
-      "title": "商务部谈中美吉隆坡经贸磋商联合安排延期：符合两国人民期待",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754259.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:40:54 +0800",
-      "description": "中新社北京12月24日电 (记者 尹倩芸)就中美同意吉隆坡经贸磋商联合安排延期，中国商务部新闻发言人黄玲24日在例行新闻发布会上称，本次延期安排符合两国人民期待，中方期待与美方通过中美经贸磋商机制继续保持建设性沟通。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754311.shtml",
-      "title": "从一锅卤味看湖南沅江传统食品产业转型升级",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754311.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:33:21 +0800",
-      "description": "中新网益阳12月24日电 (付敬懿 周志文)一锅卤味如何从传统手艺走向现代化生产，推动特色食品实现标准化、规模化生产？在湖南益阳沅江市，一座智慧工厂的投产，展现了传统食品制造业转型升级的新探索。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754305.shtml",
-      "title": "“老地方”焕发新活力 浙江推进产业空间更新提质",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754305.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:24:27 +0800",
-      "description": "中新网杭州12月24日电(鲍梦妮)“老地方”如何通过改造更新焕发新活力？在12月24日举行的浙江省“十五五”自然资源保护和利用规划新闻发布会上，浙江省住房和城乡建设厅副厅长姚昭晖接受中新网记者提问时表示，未来五年浙江将从打造复合型创新社区、推动老旧厂区(园区)更新、促进老旧街区(商区)向新型消费载体转型三个方面推进产业空间更新提质。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754244.shtml",
-      "title": "厦门深化外汇领域改革释放跨境贸易投融资便利化红利",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754244.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:20:10 +0800",
-      "description": "中新网厦门12月24日电(记者 林永传) 24日，人民银行厦门市分行、国家外汇管理局厦门市分局举办2026年第四次新闻发布会，披露辖区外汇管理运行情况。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754320.shtml",
-      "title": "吉林“发储输用”全链条发力 构建绿色能源产业高地",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754320.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:15:54 +0800",
-      "description": "中新网长春12月24日电 (高龙安 石洪宇)吉林省能源局副局长王兴东24日表示，“十四五”期间，吉林省从“发储输用”全链发力，推动重点用能行业提升绿电消费比例，打造绿色能源产业高地。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
       "region": "domestic"
     }
   ]

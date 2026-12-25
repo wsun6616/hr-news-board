@@ -1,14 +1,114 @@
 {
-  "updatedAt": "2026-12-25T11:58:12.331276+00:00",
+  "updatedAt": "2026-12-25T18:33:43.855227+00:00",
   "count": 50,
   "sources": [
     "ABC News",
     "Bloomberg",
     "Bloomberg · Google News",
     "CNBC",
+    "NPR",
     "Reuters · Google News"
   ],
   "items": [
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-missile-crimea-bridge-reopens-more",
+      "title": "Finland Downs Missile, Crimea Bridge Reopens, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-missile-crimea-bridge-reopens-more",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 17:02:18 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-russian-missile-trinidad-tobago-backs-off-cuba",
+      "title": "Finland Downs Russian Missile, Trinidad & Tobago Backs Off Cuba",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-russian-missile-trinidad-tobago-backs-off-cuba",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 16:09:43 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-suspected-russian-missile-trump-to-sign-chip-bill",
+      "title": "Finland Downs Suspected Russian Missile, Trump to Sign Chip Bill",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-suspected-russian-missile-trump-to-sign-chip-bill",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 14:45:57 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/finland-shot-down-likely-russian-missile-us-ukraine-air-defense",
+      "title": "Finland Shot Down Likely Russian Missile, US-Ukraine Air Defense",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-shot-down-likely-russian-missile-us-ukraine-air-defense",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 13:45:09 GMT",
+      "description": "Source: Bloomberg, 5:07",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
+      "title": "Russian government says new equipment at oil plants will boost fuel supply",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 25 Dec 2026 13:41:43 GMT",
+      "description": "Russian government says new equipment at oil plants will boost fuel supply Reuters",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-likely-russian-missile-trump-to-sign-chip-bill",
+      "title": "Finland Downs 'Likely' Russian Missile, Trump to Sign Chip Bill",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-likely-russian-missile-trump-to-sign-chip-bill",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 12:36:22 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza in Christmas message",
+      "link": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324",
+      "source": "ABC News",
+      "pubDate": "Fri, 25 Dec 2026 07:13:46 -0500",
+      "description": "Pope Leo XIV has called for an awakening of the world's conscience in his Christmas Day message",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC",
+      "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
+      "description": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+      "title": "How AI companies can avoid paying their fair share",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+      "source": "NPR",
+      "pubDate": "Fri, 25 Dec 2026 07:00:00 -0500",
+      "description": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
     {
       "id": "https://www.bloomberg.com/news/audio/2026-12-25/finland-shot-down-likely-russian-missile-crimea-bridge-opens",
       "title": "Finland Shot Down 'Likely' Russian Missile, Crimea Bridge Opens",
@@ -32,28 +132,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZElPOHpaRUlXYjFxVjdQYk9UWE1Rc09taFZDd1Uta0VuLURKdHlmaktFb0JmV2p6dUktTjFjVzUwd0N4SG56c296RnNTNGFYZkxlRTk5dTMxRFRueTR4Q0tEaVNoQ1VvdjVxMktvWS1VcktVckduQjdLaTQwQzBhbVYwMUJZUFdnLUJmQUNwYWQ2bXJjT2tBcm5DZmd6TV9WSGI2YVE1OVVOZ0d3SkNJdl9kR2xmRUo5bXk0?oc=5",
-      "title": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZElPOHpaRUlXYjFxVjdQYk9UWE1Rc09taFZDd1Uta0VuLURKdHlmaktFb0JmV2p6dUktTjFjVzUwd0N4SG56c296RnNTNGFYZkxlRTk5dTMxRFRueTR4Q0tEaVNoQ1VvdjVxMktvWS1VcktVckduQjdLaTQwQzBhbVYwMUJZUFdnLUJmQUNwYWQ2bXJjT2tBcm5DZmd6TV9WSGI2YVE1OVVOZ0d3SkNJdl9kR2xmRUo5bXk0?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Fri, 25 Dec 2026 11:04:53 GMT",
-      "description": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge Bloomberg.com",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
-      "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 10:58:42 GMT",
-      "description": "Finland said the missile its airforce shot down in the country’s airspace on Wednesday was “highly likely” Russian.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
       "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
       "link": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
@@ -62,17 +140,6 @@
       "description": "Restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal on the Odd Lots podcast about how he sources beef for his restaurants around the world. (Source: Bloomberg)",
       "channelId": "gbank",
       "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324",
-      "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
-      "link": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324",
-      "source": "ABC News",
-      "pubDate": "Fri, 25 Dec 2026 05:39:58 -0500",
-      "description": "Pope Leo XIV has warned against prioritizing economic interests over human life in a Christmas Day homily",
-      "channelId": "gtech",
-      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -121,7 +188,7 @@
     },
     {
       "id": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
-      "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+      "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
       "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
       "source": "Bloomberg",
       "pubDate": "Fri, 25 Dec 2026 08:04:38 GMT",
@@ -153,6 +220,17 @@
       "region": "global"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj?oc=5",
+      "title": "South Korea battles oil spill in rough seas after tankers collide",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 25 Dec 2026 05:11:43 GMT",
+      "description": "South Korea battles oil spill in rough seas after tankers collide Reuters",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
       "id": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
       "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
       "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
@@ -161,6 +239,28 @@
       "description": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
       "channelId": "gstocks",
       "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
+      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 25 Dec 2026 05:04:15 GMT",
+      "description": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5",
+      "title": "China plans to boost spending next year to prop up economy",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFZiZlVHelJNUjRra2JfazkwV2l3ZDFNUTdvZWcyMU9LUmxXMWU4NV8tSUJFbGtfdW1CWElDdVhqWkdwZnVqOF8tZUtaWENoUjBQaFJ0ZGFlbnI1NEdwX1BNSXI4eWNORlI1STNJdmJELTBjQnU4N1ozeXYwZ2hMbWtIcVdHXy0yXzcxTWtSSFFIbEhPZ1haVGpOTEZQTTdLcEt3?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 25 Dec 2026 04:33:43 GMT",
+      "description": "China plans to boost spending next year to prop up economy Reuters",
+      "channelId": "gmacro",
+      "channelName": "全球宏观",
       "region": "global"
     },
     {
@@ -373,47 +473,14 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/everybody-s-business-an-economic-christmas-carol-podcast",
-      "title": "Everybody's Business: An Economic Christmas Carol (Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/everybody-s-business-an-economic-christmas-carol-podcast",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 21:12:06 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gcompany",
-      "channelName": "公司商业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-will-sign-chips-bill-storms-delay-holiday-travel-my21y6ci",
-      "title": "Report: Trump Will Sign Chips Bill, Storms Delay Holiday Travel",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-will-sign-chips-bill-storms-delay-holiday-travel-my21y6ci",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 21:06:55 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-to-sign-chips-bill-storms-hamper-holiday-travel",
-      "title": "Report: Trump to Sign Chips Bill, Storms Hamper Holiday Travel",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-to-sign-chips-bill-storms-hamper-holiday-travel",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 20:12:00 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+      "title": "No precious metals market report on Friday, Dec 25",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
       "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 20:01:53 GMT",
-      "description": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
+      "pubDate": "Thu, 24 Dec 2026 20:36:58 GMT",
+      "description": "No precious metals market report on Friday, Dec 25 Reuters",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
       "region": "global"
     },
     {
@@ -439,17 +506,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/bloomberg-businessweek-daily-rip-van-s-todd-tillemans-podcast",
-      "title": "Bloomberg Businessweek Daily: Rip Van's Todd Tillemans (Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/bloomberg-businessweek-daily-rip-van-s-todd-tillemans-podcast",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 19:50:50 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://abcnews.com/Business/wireStory/british-copper-mine-chile-major-toxic-spill-remain-139171994",
       "title": "British copper mine in Chile behind toxic spill to remain closed for 3 more weeks",
       "link": "https://abcnews.com/Business/wireStory/british-copper-mine-chile-major-toxic-spill-remain-139171994",
@@ -467,17 +523,6 @@
       "source": "Bloomberg",
       "pubDate": "Thu, 24 Dec 2026 19:06:12 GMT",
       "description": "A strong, unusually warm storm system is lashing the Northeastern US with rain and high winds on Christmas Eve, disrupting holiday air travel on one of the busiest days of the year. (Source: Bloomberg)",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/balance-of-power-trump-to-sign-chip-curb-bill-podcast",
-      "title": "Balance of Power: Trump to Sign Chip Curb Bill (Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/balance-of-power-trump-to-sign-chip-curb-bill-podcast",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 19:03:16 GMT",
-      "description": "Source: Bloomberg, 0:00",
       "channelId": "gtech",
       "channelName": "科技产业",
       "region": "global"
@@ -505,56 +550,12 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-      "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 18:14:50 GMT",
-      "description": "Wall Street got a dose of holiday cheer this week after a harrowing few months in financial markets. Anyone counting on a more predictable 2027 might want to temper their expectations.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/storms-hamper-holiday-travel-report-trump-will-sign-chip-bill",
-      "title": "Storms Hamper Holiday Travel, Report: Trump Will Sign Chip Bill",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/storms-hamper-holiday-travel-report-trump-will-sign-chip-bill",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 18:11:13 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
       "title": "Average US 30-year mortgage rate inches up to 7.21% this week",
       "link": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
       "source": "ABC News",
       "pubDate": "Thu, 24 Dec 2026 12:16:14 -0500",
       "description": "The average long-term U.S. mortgage rate inched up this week, adding to the overall costs for home shoppers",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
-      "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 17:10:03 GMT",
-      "description": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease Bloomberg.com",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcHhZRzQ2VXJVSG8yWTJYMzQxZG1jM0kzUE1hNlU4dUNwR3l1aDNBTV9ERURKRVJSaTQ1TThrVkpkbnI5ZW80VlZOemlFYXAtZERmajdTWTZhX1pkcmVFQlhQV0htRXFlSGtpRkxLOHoyY1huQWE1SHJIMW00RDdrUWtwRWJ5dF9vQnVoRmVtdzJsVnNreWtydjNjOW9LZU81MU1DMmg3RXpVZjFSeGJYaUV2OA?oc=5",
-      "title": "HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcHhZRzQ2VXJVSG8yWTJYMzQxZG1jM0kzUE1hNlU4dUNwR3l1aDNBTV9ERURKRVJSaTQ1TThrVkpkbnI5ZW80VlZOemlFYXAtZERmajdTWTZhX1pkcmVFQlhQV0htRXFlSGtpRkxLOHoyY1huQWE1SHJIMW00RDdrUWtwRWJ5dF9vQnVoRmVtdzJsVnNreWtydjNjOW9LZU81MU1DMmg3RXpVZjFSeGJYaUV2OA?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 17:08:04 GMT",
-      "description": "HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras Reuters",
       "channelId": "gbank",
       "channelName": "央行利率",
       "region": "global"
