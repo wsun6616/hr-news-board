@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:53:33.218411+00:00",
+  "updatedAt": "2026-12-25T11:57:23.796581+00:00",
   "count": 50,
   "quotes": [
     {
@@ -82,16 +82,203 @@
     {
       "code": "USDCNY",
       "name": "在岸人民币",
-      "price": 6.6836,
-      "change": 0.0764,
-      "changePercent": 0.0051,
-      "high": 6.6844,
+      "price": 6.6808,
+      "change": 0.0344,
+      "changePercent": 0.0023,
+      "high": 6.6874,
       "low": 6.677,
-      "time": "12:52:01",
+      "time": "19:56:02",
       "category": "汇率"
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754873.shtml",
+      "title": "述评：创新是长跑，浙江以耐心赢长远",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754873.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 19:14:19 +0800",
+      "description": "中新网杭州12月25日电(奚金燕)浙江省委经济工作会议日前在杭州召开。会上，“创新浙江”被列为战略抓手，提出要在“政产学研、校企地金”有效融合协同上加快破题，更好促进人才、企业、高校、科研院所等多元主体相互赋能、良性互动、迸发活力。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754869.shtml",
+      "title": "浙江瞄准海洋电子信息产业 力争产值年增速超15%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754869.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 18:51:02 +0800",
+      "description": "中新网杭州12月25日电(鲍梦妮)12月25日，浙江海洋电子信息产业与技术对接交流活动在杭州举办，现场发布《浙江省海洋电子信息产业发展指引》(下称《指引》)，提出到2030年，浙江全省海洋电子信息产业产值年增速达15%以上。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754864.shtml",
+      "title": "从果树更新到全链提质 湖南永兴冰糖橙重塑产业竞争力",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754864.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 18:33:08 +0800",
+      "description": "中新网郴州12月25日电 (鲁毅 李丹霞)12月，湖南郴州永兴县迎来冰糖橙采收季。走进当地最大的冰糖橙基地——黄泥镇涌水村，漫山橙树枝头缀满金黄色的果实，果农穿梭林间采摘、装筐。山下的分选车间里，智能设备对鲜果进行筛选分级，一批批冰糖橙经过包装后发往各地。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754863.shtml",
+      "title": "湖北十堰张湾区光储氢一体化项目进入冲刺阶段",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754863.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 18:30:52 +0800",
+      "description": "中新网十堰12月25日电(洪鑫 余哲)近日，由中交二航局长江国际公司承建的湖北十堰市张湾区光储氢一体化项目场平及试桩工程完工，项目进入冲刺阶段。该项目是十堰市首个“光伏+储能+绿氢+充换电”一体化综合能源港，也是张湾区布局新能源产业、打造零碳产业园区的重点项目。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754875.shtml",
+      "title": "支持三币种即时清算 广发银行升级澳门地区跨境支付服务",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754875.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 18:02:59 +0800",
+      "description": "12月14日，内地与澳门快速支付系统互联互通合作，“跨境支付通(内地-澳门)”正式上线。广发银行于12月14日正式同步上线“跨境支付通”北向服务及“过数易”三期人民币清算服务，两项业务均实现7×24小时全天候运行，标志着广发银行在跨境及支付服务领域迈出重要一步，进一步完善了大湾区跨境支付服务体系。上线首日系统运行平稳，业务办理顺畅。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754851.shtml",
+      "title": "甘肃民勤：沙地“捂”出软黄金",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754851.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 17:56:14 +0800",
+      "description": "中新网兰州12月25日电 (马爱彬)寒冬时节，甘肃省武威市民勤县蔡旗镇韭黄种植基地暖意融融。农户手持专用镰刀，俯身沿垄采收，一簇簇金黄韭黄从松软土垄间显露出来。",
+      "channelId": "metals",
+      "channelName": "贵金属与铜",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754850.shtml",
+      "title": "重庆端出年末“产业+年货”大餐",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754850.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 17:45:55 +0800",
+      "description": "中新网重庆12月25日电 (马佳欣 梁钦卿)25日，2026重庆市食品及农产品加工产业高质量发展大会(以下简称“产业大会”)与第二十三届中国西部(重庆)国际农产品交易会(以下简称“西部农交会”)在重庆国际会议展览中心(南坪)同期启幕。两场活动共同为重庆食品及农产品加工产业高质量发展搭建成果发布、产销对接、品牌推广平台。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754843.shtml",
+      "title": "报告：中国2025年制造强国发展指数位居全球第三",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754843.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 17:44:13 +0800",
+      "description": "中新社北京12月25日电 (记者 孙自法)中国工程院、国家制造强国建设战略咨询委员会25日在北京联合举办《2026中国制造强国发展指数报告》《中国产业基础发展报告》(2026年)发布会。根据2025年全球制造强国发展指数排名，中国位居全球第三，迈入全球制造强国行列。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754852.shtml",
+      "title": "商务部：2026年1-11月全国吸收外资6616.3亿元人民币",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754852.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 17:16:25 +0800",
+      "description": "中新网12月25日电 据商务部网站消息，2026年1-11月，全国新设立外商投资企业59851家，同比下降2.2%；实际使用外资金额6616.3亿元人民币，同比下降4.6%。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754840.shtml",
+      "title": "“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754840.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 17:12:53 +0800",
+      "description": "回望2026年，高科技相关行业利润增长显著，部分传统行业、中小微企业则暂时承压。表现在微观层面，不少人感慨“生意不好做”“赚钱更难了”。我们既要正视普通人微观感受背后的真问题，也要警惕所谓“经济寒冬论”流感病毒扩散，把暂时困难渲染成永远失去赚钱机会的假象，加剧焦虑和悲观情绪。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754806.shtml",
+      "title": "广东将推动200个传统本科专业智能化升级",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754806.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 17:10:27 +0800",
+      "description": "中新网广州12月25日电 (记者 程景伟)在广东省人民政府新闻办公室25日举行的新闻发布会上，广东省教育厅一级巡视员李璧亮表示，“十五五”期间，高校方面，广东将实施面向人工智能领域人才培养的“天玑计划”，建设20个以上“人工智能+”“冲补强”重点建设学科，推动200个传统本科专业智能化升级，加快培养“人工智能+X”复合型人才。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754812.shtml",
+      "title": "推动海洋产业融合发展 激发海洋经济新活力",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754812.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 17:05:45 +0800",
+      "description": "产业融合是培育海洋新质生产力、壮大海洋经济的关键路径。顺应海洋产业迭代升级趋势，通过推动产业纵向延伸、横向融合与陆海统筹，加强技术攻关、成果转化和人才培养，强化政策协同、金融支持和场景牵引，多措并举推动海洋产业融合发展落地见效，持续激发海洋经济新活力。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754797.shtml",
+      "title": "全国首份五金刀剪行业转型金融实施指南在穗发布",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754797.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 16:45:17 +0800",
+      "description": "中新网广州12月25日电 (记者 王坚)据广州南沙粤港澳大湾区气候投融资中心25日消息称，《五金制品(刀剪)行业转型金融实施指南》(简称《指南》)近日在广州正式发布。这是国内首个面向五金刀剪这一细分行业的转型金融实施指南，填补了该领域的标准空白。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754794.shtml",
+      "title": "给科研人员更大自由！广东将试点专家实名推荐非共识项目",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754794.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 16:42:35 +0800",
+      "description": "中新网广州12月25日电 (记者 程景伟)在广东省人民政府新闻办公室25日举行的新闻发布会上，广东省科学技术厅二级巡视员黄江康表示，面向“十五五”，广东将扩大省自然科学基金面上项目数量、预计到1.5万项，并试点专家实名推荐非共识项目，包容原创、鼓励探索，给科研人员更大自由探索空间。",
+      "channelId": "fund",
+      "channelName": "基金产品",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754793.shtml",
+      "title": "创建后重整阶段企业信用修复机制 湖南株洲营商环境改革显实效",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754793.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 16:39:23 +0800",
+      "description": "中新网株洲12月25日电 (刘曼)湖南株洲一家有着近40年历史的重型装备制造企业完成重整后，重整计划书中列明的债务已逐一清偿，但征信系统仍标记为 “逾期”。受此影响，银行无法为其出具保函、办理贷款。海外客户约定的交付期限日渐临近，为订单备好的钢材已经进场，企业负责人面对新拿到的海外订单一筹莫展。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754826.shtml",
+      "title": "（年终特稿）中国成为全球“超级买家”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754826.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 16:32:39 +0800",
+      "description": "中新社北京12月25日电 (记者 尹倩芸)即将过去的2026年，中国外贸的一个显著变化来自进口端。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754790.shtml",
+      "title": "长沙市发布新型工业化“十五五”规划 重点培育四大新兴产业",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754790.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 25 Dec 2026 16:10:06 +0800",
+      "description": "中新网长沙12月25日电 (冯军)《长沙市新型工业化十五五规划》(简称《规划》)25日对外发布。《规划》明确，“十五五”时期，长沙在新兴产业方面将重点培育智能机器人、新一代信息技术、音视频、航空航天及北斗(含低空经济)四大产业。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754670.shtml",
       "title": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌",
@@ -453,193 +640,6 @@
       "description": "中新网长春12月24日电 (高龙安 石洪宇)吉林省能源局副局长王兴东24日表示，“十四五”期间，吉林省从“发储输用”全链发力，推动重点用能行业提升绿电消费比例，打造绿色能源产业高地。",
       "channelId": "macro",
       "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754319.shtml",
-      "title": "前10个月实际使用外资增11.8%，巨头们把总部、研发中心和首店留在上海",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754319.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:13:12 +0800",
-      "description": "今年1—10月，上海实际使用外资147.26亿美元，同比增长11.8%。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754288.shtml",
-      "title": "国家发改委开门纳企聚合力",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754288.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:09:30 +0800",
-      "description": "12月21日，冬至前一天，国家发展改革委主任郑栅洁主持召开民营企业座谈会。走进会场的五家企业负责人，分别来自鲁花集团、鼎力机械、三环集团、佳惠百货、镁伽科技。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754262.shtml",
-      "title": "2027年中央企业将进一步深化战略性专业化重组整合",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754262.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 19:05:17 +0800",
-      "description": "中新社北京12月24日电 (记者 庞无忌)中央企业重组整合将进一步聚焦战略性、专业化方向。12月23日至24日，中国国务院国资委在北京召开中央企业负责人会议。会议指出，2027年要全面落实进一步深化国资国企改革方案要求，稳妥实施战略性专业化重组整合，推动各项重点改革任务取得更多实质性成果。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754249.shtml",
-      "title": "重庆发布营商环境发展报告 企业群众办事环节平均减少71.9%",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754249.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 18:56:59 +0800",
-      "description": "中新网重庆12月24日电 (记者 刘相琳)重庆市发展和改革委员会24日发布《重庆市营商环境发展报告(2026年)》(以下简称《报告》)。《报告》显示，目前，重庆企业群众办事环节平均减少71.9%；依托“AI+企业码上服务”，企业政策匹配时间由2小时缩短至2分钟。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754232.shtml",
-      "title": "京津冀共建“法治走廊” 助力三地创新发展产业融合",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754232.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 18:48:10 +0800",
-      "description": "中新网北京12月24日电 (记者 杜燕)今天，记者从北京市怀柔区了解到，北京市怀柔区司法局、天津市滨海新区司法局、河北雄安新区社会工作部负责人共同签署“怀柔区—滨海新区—雄安新区司法行政‘法治走廊’合作框架协议”，携手打造跨区域法治服务链条，为沿线创新发展、产业融合、要素流动提供坚实法治保障，以法治协同服务京津冀协同发展。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754031.shtml",
-      "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754031.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 12:35:59 +0800",
-      "description": "在两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754026.shtml",
-      "title": "1.6万亿增量市场来了 这6个城市先行落地",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754026.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 11:56:38 +0800",
-      "description": "近日，国家发展改革委公布136项标志性重大应用场景项目清单，“数字家庭全产业链培育和开放场景”位列其中。建设项目为期三年，将在深圳、青岛、宁波、合肥、东莞、金华6个城市先行落地。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754017.shtml",
-      "title": "A股午评：超2600只个股飘红，沪指微跌，深指、创业板指收涨",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754017.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 11:39:39 +0800",
-      "description": "A股午评：超2600只个股飘红，沪指微跌，深指、创业板指收涨；AI、人形机器人概念股爆发，汽车大涨；通信设备冲高回落，煤炭、白酒下跌",
-      "channelId": "usstock",
-      "channelName": "全球股市",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10753975.shtml",
-      "title": "商务部：1-11月我国全行业对外直接投资10438.9亿元人民币",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753975.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 10:25:55 +0800",
-      "description": "中新网12月24日电 据商务部网站消息，据商务部、外汇局统计，2026年1-11月，我国全行业对外直接投资10438.9亿元人民币，同比下降7.7%(以美元计为1528.4亿美元，下降3.4%)。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10753971.shtml",
-      "title": "商务部：1-11月我国企业共向境外派出各类劳务人员46万人",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753971.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 10:22:21 +0800",
-      "description": "中新网12月24日电 据商务部网站消息，2026年1-11月，我国企业共向境外派出各类劳务人员46万人，较上年同期增加7.4万人；其中承包工程项下派出13.1万人，劳务合作项下派出32.9万人。月末在外各类劳务人员70.6万人。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10753948.shtml",
-      "title": "“美好安徽智汇行”活动累计对接170多个产学研项目",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753948.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 10:01:21 +0800",
-      "description": "中新网宣城12月24日电(刘鸿鹤)党外专家安徽行暨“美好安徽智汇行”活动项目签约仪式23日在安徽宣城举行。活动围绕“助力推动科技创新和产业创新融合发展”主题，现场签约5个产学研合作项目。截至目前，该活动已累计对接产学研项目170余个。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10753941.shtml",
-      "title": "A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753941.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 09:47:52 +0800",
-      "description": "A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开；通信设备、半导体、贵金属上涨；教育、油气下跌",
-      "channelId": "usstock",
-      "channelName": "全球股市",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10753927.shtml",
-      "title": "12月24日央行开展585亿元隔夜逆回购操作",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753927.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 09:37:50 +0800",
-      "description": "中新网12月24日电 据中国人民银行网站消息，2026年12月24日中国人民银行以固定利率、数量招标方式开展了585亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10753909.shtml",
-      "title": "12月24日人民币对美元中间价报6.7040 上调41个基点",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753909.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 09:36:14 +0800",
-      "description": "中新网12月24日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月24日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7040元，上调41个基点。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10753854.shtml",
-      "title": "新能源汽车出海，这些城市是“隐性搭子”",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753854.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 06:32:22 +0800",
-      "description": "相关数据显示：今年前11月，我国汽车出口1030.3万辆。同期，新能源汽车出口517.4万辆，同比增长1.2倍，占汽车出口总量的50.2%。从整车出口到零部件域外组装，从“产品出海”到“服务出海”，中国新能源汽车破浪出海的背后，生产、出口、服务各环节紧密衔接，全链路协同发力，共同助力中国新能源汽车驶向全球市场。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
-      "title": "一“码”一“单”见证金融高水平开放步伐加快",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 23 Dec 2026 23:32:58 +0800",
-      "description": "央视网消息：中央经济工作会议提出，推进百年变局下高水平对外开放，稳步推进人民币国际化。外籍人士来华扫码支付体验改善，首家中资新能源车险落地欧洲，一“码”一“单”，金融高水平开放步伐加快。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml",
-      "title": "活力、转型、共赢！“数”看前11个月电子商务稳定创新发展",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 23 Dec 2026 23:20:57 +0800",
-      "description": "央视网消息：记者从商务部了解到，1—11月，我国电子商务稳定创新发展，线上线下消费融合互促，推动各产业数智化转型升级，助力经济动能向新、结构向优。其中，旅游网上零售额增长24%。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
       "region": "domestic"
     }
   ]
