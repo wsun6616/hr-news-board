@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:33:43.855227+00:00",
+  "updatedAt": "2026-12-25T23:20:25.341345+00:00",
   "count": 50,
   "sources": [
     "ABC News",
@@ -10,6 +10,50 @@
     "Reuters · Google News"
   ],
   "items": [
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/helsinki-russia-violated-airspace-crimea-bridge-reopened-more",
+      "title": "Helsinki: Russia Violated Airspace, Crimea Bridge Reopened, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/helsinki-russia-violated-airspace-crimea-bridge-reopened-more",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 22:54:37 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/finland-russia-violated-airspace-crimea-bridge-reopened-more",
+      "title": "Finland: Russia Violated Airspace, Crimea Bridge Reopened, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-russia-violated-airspace-crimea-bridge-reopened-more",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 21:58:13 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/finn-suspects-russia-air-violation-crimea-bridge-reopens-more",
+      "title": "Finn Suspects Russia Air Violation, Crimea Bridge Reopens, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finn-suspects-russia-air-violation-crimea-bridge-reopens-more",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 21:04:13 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza in Christmas message",
+      "link": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324",
+      "source": "ABC News",
+      "pubDate": "Fri, 25 Dec 2026 14:14:56 -0500",
+      "description": "Pope Leo XIV has called for an awakening of the world's conscience in his Christmas Day message",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
     {
       "id": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-missile-crimea-bridge-reopens-more",
       "title": "Finland Downs Missile, Crimea Bridge Reopens, More",
@@ -77,17 +121,6 @@
       "region": "global"
     },
     {
-      "id": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324",
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza in Christmas message",
-      "link": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324",
-      "source": "ABC News",
-      "pubDate": "Fri, 25 Dec 2026 07:13:46 -0500",
-      "description": "Pope Leo XIV has called for an awakening of the world's conscience in his Christmas Day message",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
       "title": "AI is accelerating cyberattacks. The playbook looks familiar",
       "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
@@ -118,6 +151,17 @@
       "description": "Source: Bloomberg, 0:00",
       "channelId": "gstocks",
       "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+      "title": "China's central bank vows to maintain financial market stability",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 25 Dec 2026 11:06:20 GMT",
+      "description": "China's central bank vows to maintain financial market stability Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -341,17 +385,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-bill-says-ukraine-to-get-interceptors-soon",
-      "title": "Trump to Sign Chip Bill, Says Ukraine to Get Interceptors Soon",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-bill-says-ukraine-to-get-interceptors-soon",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 01:09:43 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
       "title": "Japan’s Industry Ministry to Get $44 Billion for FY27 Budget",
       "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
@@ -396,39 +429,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-plans-to-sign-chip-bill-holiday-storms-hit-us-more",
-      "title": "Trump Plans to Sign Chip Bill, Holiday Storms Hit US, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-plans-to-sign-chip-bill-holiday-storms-hit-us-more",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 00:02:47 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/trump-says-he-will-sign-chip-bill-holiday-storms-snarl-travel",
-      "title": "Trump Says He Will Sign Chip Bill, Holiday Storms Snarl Travel",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/trump-says-he-will-sign-chip-bill-holiday-storms-snarl-travel",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 23:00:41 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/newsletters/2026-12-24/trump-retreats-on-china-chip-bill-evening-briefing-americas",
-      "title": "Trump Retreats on China Chip Bill: Evening Briefing Americas",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/trump-retreats-on-china-chip-bill-evening-briefing-americas",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 22:55:32 GMT",
-      "description": "Get caught up.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
       "title": "Business is booming in the year-round Christmas town",
       "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
@@ -437,17 +437,6 @@
       "description": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
       "channelId": "gcompany",
       "channelName": "公司商业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-to-sign-chips-bill-holiday-travel-hit-by-storms",
-      "title": "Report: Trump to Sign Chips Bill, Holiday Travel Hit By Storms",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-to-sign-chips-bill-holiday-travel-hit-by-storms",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 21:59:40 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -484,14 +473,14 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
-      "title": "Bloomberg News Now",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 20:00:49 GMT",
-      "description": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 20:36:53 GMT",
+      "description": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -506,6 +495,17 @@
       "region": "global"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 19:41:31 GMT",
+      "description": "Wall Street higher, dollar dips as Trump to sign chip crackdown Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
       "id": "https://abcnews.com/Business/wireStory/british-copper-mine-chile-major-toxic-spill-remain-139171994",
       "title": "British copper mine in Chile behind toxic spill to remain closed for 3 more weeks",
       "link": "https://abcnews.com/Business/wireStory/british-copper-mine-chile-major-toxic-spill-remain-139171994",
@@ -514,17 +514,6 @@
       "description": "A copper mine in Chile, owned by the British company Anglo American, will remain closed for at least three more weeks after toxic spills contaminated the Mapocho River",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
-      "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
-      "source": "Bloomberg",
-      "pubDate": "Thu, 24 Dec 2026 19:06:12 GMT",
-      "description": "A strong, unusually warm storm system is lashing the Northeastern US with rain and high winds on Christmas Eve, disrupting holiday air travel on one of the busiest days of the year. (Source: Bloomberg)",
-      "channelId": "gtech",
-      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -558,6 +547,17 @@
       "description": "The average long-term U.S. mortgage rate inched up this week, adding to the overall costs for home shoppers",
       "channelId": "gbank",
       "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
+      "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Thu, 24 Dec 2026 17:10:03 GMT",
+      "description": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease Bloomberg.com",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
       "region": "global"
     }
   ]
