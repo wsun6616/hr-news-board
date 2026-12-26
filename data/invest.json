@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:27:57.010977+00:00",
+  "updatedAt": "2026-12-26T17:23:23.845887+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,83 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
+      "title": "支持好地配好房 明年房地产市场有哪些新趋势？最新解读",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 26 Dec 2026 21:10:57 +0800",
+      "description": "住房城乡建设部昨天表示，2027年将落实土地供应与房地产库存挂钩机制，“一项目一策”推动库存处置，支持城市出让“好地块”，企业建设“好房子”；完善住房需求支持政策，支持城市因城施策，畅通新房和二手房交易链条；规范发展住房租赁市场，培育市场化、专业化住房租赁企业。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml",
+      "title": "众智园在北京启动 将建设国家众智人工智能产业园",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 26 Dec 2026 21:01:46 +0800",
+      "description": "中新网北京12月26日电 (记者 陈杭)记者26日从北京市海淀区获悉，位于该区的众智园正式启动，向着建设国家众智人工智能产业园的目标迈出坚实一步。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755358.shtml",
+      "title": "国家创业投资引导基金京津冀基金在津签约 6只子基金落地总规模49亿元",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755358.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 26 Dec 2026 20:37:33 +0800",
+      "description": "中新网天津12月26日电 (孙翼飞)国家创业投资引导基金京津冀基金天津专场签约暨科创对接活动26日在天开高教科创园举行，约200位嘉宾参会。活动现场，京津冀基金与天津子基金管理机构签约，中金资本联合泰达科投、朝希资本、中信建投资本、中信私募等机构签约落地子基金。",
+      "channelId": "fund",
+      "channelName": "基金产品",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755369.shtml",
+      "title": "全球储能竞速，中国企业优势何在？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755369.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 26 Dec 2026 20:35:47 +0800",
+      "description": "中新网上海12月26日电(记者 缪璐)“储能正在从能源体系的‘配套选项’变为全球主要经济体竞相布局的‘战略必选项’。中国已形成制造与供应链的显著优势，但下一步的关键是要在技术研发、良性竞争和全球合作中把优势转化为长期领先。”近日，在上海举办的“智汇金桥”储能产业对话会上，上海第二工业大学能源与材料学院副院长许剑光接受中新网记者采访时说。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755360.shtml",
+      "title": "广州论坛发布五项成果 研判2027全球政经形势",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755360.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 26 Dec 2026 20:02:37 +0800",
+      "description": "中新网广州12月26日电 (记者 王坚)以“创新驱动新质赋能，开放协作共建湾区”为主题的广州论坛2026年年会25日在广州开幕。论坛现场举行年度研究成果发布会，集中发布五份研究报告，涵盖全球政经形势预测、医疗旅游发展、游艇产业政策、湾区经济学构建及科技金融服务等议题。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
+      "title": "聚焦智能穿戴产业 江西南昌拓展科技消费新空间",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 26 Dec 2026 19:33:49 +0800",
+      "description": "中新网南昌12月26日电 (卢梦梦)2026中国(南昌)智能穿戴产业对接活动26日在江西省南昌市红谷滩区举办。为促进智能穿戴产业链上下游交流合作，活动现场，主办方围绕智能穿戴产业协同、科技创新与消费应用三大方向组织专场对接，助力南昌智能穿戴产业高质量发展。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755345.shtml",
+      "title": "赛场设在产业链上 黑龙江机器人赛场上演“真刀真枪”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755345.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 26 Dec 2026 19:32:01 +0800",
+      "description": "中新网哈尔滨12月26日电 (赵凯)机械臂精准轨迹、语音交互毫秒响应、仿生表情细微控制……26日，第十三届TRCC全国机器人创意设计大赛黑龙江省赛在哈尔滨太敬智谷智能制造产业园开赛。17所高校、101支队伍、339名选手同台竞技，把创新成果带到产业一线检验。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755318.shtml",
       "title": "云南省级重大项目年度计划投资完成率超100%",
@@ -563,83 +640,6 @@
       "description": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌；通信设备、半导体下跌；稀土概念爆发，保险、券商、银行上涨",
       "channelId": "usstock",
       "channelName": "全球股市",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754633.shtml",
-      "title": "农业银行成功向特定对象发行A股股票",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754633.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 11:13:00 +0800",
-      "description": "12月24日，农业银行成功向特定对象发行A股股票，发行对象为财政部、中国烟草总公司及其子公司江苏烟草、浙江烟草、湖北烟草、北京烟草和双维投资，募集资金总额为人民币1,600亿元，扣除相关发行费用后，全部用于补充农业银行核心一级资本。",
-      "channelId": "usstock",
-      "channelName": "全球股市",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754616.shtml",
-      "title": "“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754616.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 10:49:51 +0800",
-      "description": "回望2026年，高科技相关行业利润增长显著，部分传统行业、中小微企业则暂时承压。表现在微观层面，不少人感慨“生意不好做”“赚钱更难了”。我们既要正视普通人微观感受背后的真问题，也要警惕所谓“经济寒冬论”流感病毒扩散，把暂时困难渲染成永远失去赚钱机会的假象，加剧焦虑和悲观情绪。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754527.shtml",
-      "title": "销量或飙升500%！年夜饭“新宠”，是它→",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754527.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 10:37:20 +0800",
-      "description": "随着元旦、春节双节临近，各地海鲜贸易企业抓紧备货。吉林珲春口岸是我国进口帝王蟹的主要通道，最近，这里的冰冻和鲜活帝王蟹进口量都大幅增加。有企业负责人表示，春节前的半个月的订单销量可能会翻到平常的5倍。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754569.shtml",
-      "title": "A股三大指数集体火速翻红，超3400只个股下跌",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754569.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 09:50:15 +0800",
-      "description": "25日，A股三大指数低开高走，集体翻红。截至发稿，沪指涨0.38%，深成指涨0.13%，创业板指涨0.18%。全市超3400只个股下跌。",
-      "channelId": "usstock",
-      "channelName": "全球股市",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754565.shtml",
-      "title": "A股开盘：超2700只个股飘绿，三大指数集体低开",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754565.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 09:43:43 +0800",
-      "description": "A股开盘：超2700只个股飘绿，三大指数集体低开；通信设备、半导体、贵金属下跌；汽车、航天军工飘红",
-      "channelId": "usstock",
-      "channelName": "全球股市",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754548.shtml",
-      "title": "12月25日央行开展180亿元隔夜逆回购操作",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754548.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 09:39:32 +0800",
-      "description": "中新网12月25日电 据中国人民银行网站消息，2026年12月25日中国人民银行以固定利率、数量招标方式开展了180亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754537.shtml",
-      "title": "12月25日人民币对美元中间价报6.7004 上调36个基点",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754537.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 09:31:22 +0800",
-      "description": "中新网12月25日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月25日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7004元，上调36个基点。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
       "region": "domestic"
     }
   ]
