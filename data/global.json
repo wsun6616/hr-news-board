@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:45:40.044122+00:00",
+  "updatedAt": "2026-12-26T11:28:44.273112+00:00",
   "count": 50,
   "sources": [
     "ABC News",
@@ -11,25 +11,25 @@
   ],
   "items": [
     {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
-      "title": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+      "id": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+      "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
       "source": "Bloomberg",
-      "pubDate": "Sat, 26 Dec 2026 03:42:02 GMT",
-      "description": "The directive from Malaysia’s king, Sultan Ibrahim Iskandar, that United Malays National Organisation cabinet members who resigned should remain in their roles does not apply to party chief Ahmad Zahid Hamidi, Bernama ci",
-      "channelId": "gtech",
-      "channelName": "科技产业",
+      "pubDate": "Sat, 26 Dec 2026 08:46:02 GMT",
+      "description": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-      "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 26 Dec 2026 01:32:40 GMT",
-      "description": "Ukraine’s capital Kyiv came under ballistic missile attack hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
+      "id": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "source": "CNBC",
+      "pubDate": "Sat, 26 Dec 2026 06:00:01 GMT",
+      "description": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "channelId": "gbank",
+      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -41,17 +41,6 @@
       "description": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
       "channelId": "gbank",
       "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
-      "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 26 Dec 2026 00:01:00 GMT",
-      "description": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
       "region": "global"
     },
     {
@@ -187,17 +176,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-      "source": "CNBC",
-      "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
-      "description": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
       "title": "How AI companies can avoid paying their fair share",
       "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
@@ -231,50 +209,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-      "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 11:06:16 GMT",
-      "description": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
-      "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 10:41:03 GMT",
-      "description": "Restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal on the Odd Lots podcast about how he sources beef for his restaurants around the world. (Source: Bloomberg)",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-export-bill-cuba-ready-for-us-action-more",
-      "title": "Trump to Sign Chip Export Bill, Cuba 'Ready' for US Action, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-export-bill-cuba-ready-for-us-action-more",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 10:31:20 GMT",
-      "description": "Source: Bloomberg, 4:35",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
-      "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 10:26:54 GMT",
-      "description": "How is McDonald’s restaurant decor “brilliantly designed for fast food”? On this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal about the scien",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd21zMHZ6V1YyeUZHMjFPU1o2RTdkZ0FZd2I3LUU0ajRpdWR2SmdjR3l5X3VIYkJ0d3Y4cGdKMzRTWk9rajdsM0kzMWJVejZZNU5EOEV5Y2NfVHZ5LWk4VHlDTm9hYlNzcW5MdVhCUlI4cFQ4eGFYbTlMUThjSDJuOTd2NmhJWGhYVGZN?oc=5",
       "title": "The Global Oil Shock That Wasn’t - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd21zMHZ6V1YyeUZHMjFPU1o2RTdkZ0FZd2I3LUU0ajRpdWR2SmdjR3l5X3VIYkJ0d3Y4cGdKMzRTWk9rajdsM0kzMWJVejZZNU5EOEV5Y2NfVHZ5LWk4VHlDTm9hYlNzcW5MdVhCUlI4cFQ4eGFYbTlMUThjSDJuOTd2NmhJWGhYVGZN?oc=5",
@@ -286,50 +220,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
-      "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 09:00:00 GMT",
-      "description": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he’s had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time Ind",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
-      "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 08:04:38 GMT",
-      "description": "Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/newsletters/2026-12-25/trump-says-he-will-sign-chip-export-control-bill",
-      "title": "Trump Says He Will Sign Chip Export Control Bill",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-25/trump-says-he-will-sign-chip-export-control-bill",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 05:32:18 GMT",
-      "description": "Get caught up.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
-      "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 05:20:41 GMT",
-      "description": "China will speed up government spending in 2027 as it seeks to make fiscal policy more effective, the Ministry of Finance said, after sluggish outlays turned government finances into a major drag on economic growth this ",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
-      "region": "global"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj?oc=5",
       "title": "South Korea battles oil spill in rough seas after tankers collide",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj?oc=5",
@@ -338,28 +228,6 @@
       "description": "South Korea battles oil spill in rough seas after tankers collide Reuters",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-      "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 05:08:12 GMT",
-      "description": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
-      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Fri, 25 Dec 2026 05:04:15 GMT",
-      "description": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -382,6 +250,17 @@
       "description": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "source": "CNBC",
+      "pubDate": "Fri, 25 Dec 2026 01:00:01 GMT",
+      "description": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -506,6 +385,17 @@
       "region": "global"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmRUZkJQX3hWTVM0MXFuVXpPbGtDZDNNVjJCQW1ZZnZtSmVLZHRVY2JGb0NISUIyVExTMW0tVGRPaXJMWVYzLVh4T2JPTnhjMy1haGw4RVFNSHdUbHhoOFM1Q3dDb3FmaFBEMHRiakhoWnFlUEt4dWxMZUg3NTJlRW5kZGtncUFZQTVVa3JpRG1uN3hOaG1LYjZucS1BNXVaYmZzXzd3cmVNMWlxZmJlS2xDSGRKZw?oc=5",
+      "title": "Here’s What’s Next for China’s US Ties, AI Ambitions and More in 2027 - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmRUZkJQX3hWTVM0MXFuVXpPbGtDZDNNVjJCQW1ZZnZtSmVLZHRVY2JGb0NISUIyVExTMW0tVGRPaXJMWVYzLVh4T2JPTnhjMy1haGw4RVFNSHdUbHhoOFM1Q3dDb3FmaFBEMHRiakhoWnFlUEt4dWxMZUg3NTJlRW5kZGtncUFZQTVVa3JpRG1uN3hOaG1LYjZucS1BNXVaYmZzXzd3cmVNMWlxZmJlS2xDSGRKZw?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Thu, 24 Dec 2026 17:16:50 GMT",
+      "description": "Here’s What’s Next for China’s US Ties, AI Ambitions and More in 2027 Bloomberg.com",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
       "id": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
       "title": "Average US 30-year mortgage rate inches up to 7.21% this week",
       "link": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
@@ -558,6 +448,116 @@
       "description": "US Mortgage Rates Rise, Staying Above 7% for 14th Straight Week Bloomberg.com",
       "channelId": "gbank",
       "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "source": "CNBC",
+      "pubDate": "Thu, 24 Dec 2026 16:44:04 GMT",
+      "description": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "source": "CNBC",
+      "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
+      "description": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 16:20:32 GMT",
+      "description": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "source": "CNBC",
+      "pubDate": "Thu, 24 Dec 2026 16:11:59 GMT",
+      "description": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399",
+      "title": "US stocks tick higher in their final, abbreviated day of trading for the week",
+      "link": "https://abcnews.com/Business/wireStory/shares-advance-us-china-trade-truce-extension-rally-139162399",
+      "source": "ABC News",
+      "pubDate": "Thu, 24 Dec 2026 09:35:09 -0500",
+      "description": "The U.S. stock market is ticking higher as it heads toward the finish of a second straight winning week",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY09MVTA0SE9RT28wckt4SWh0ZUtzSkc0QzVBeGFnX1lVX2FDd1prNlRsUkNXMVBqdGRpaU9DQldoT292TUktVDJlMHlTSksxZklVM09sWlE0TmpHZ0VIOWFsQ2ltaFVpalo2VmpabDJUaHQtSE9zZDFqV0NKZjFsZGhWbG1NbEVqdGJSeUxHTi1Uc1QxelRfeFFJM21Zd19TeEJ1ZnVmY2UwM2ozeTlRaXVWU2VrcW9aMFE?oc=5",
+      "title": "India Stock Turnover Trails Record as Retail Investors Stay Wary - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY09MVTA0SE9RT28wckt4SWh0ZUtzSkc0QzVBeGFnX1lVX2FDd1prNlRsUkNXMVBqdGRpaU9DQldoT292TUktVDJlMHlTSksxZklVM09sWlE0TmpHZ0VIOWFsQ2ltaFVpalo2VmpabDJUaHQtSE9zZDFqV0NKZjFsZGhWbG1NbEVqdGJSeUxHTi1Uc1QxelRfeFFJM21Zd19TeEJ1ZnVmY2UwM2ozeTlRaXVWU2VrcW9aMFE?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Thu, 24 Dec 2026 14:34:46 GMT",
+      "description": "India Stock Turnover Trails Record as Retail Investors Stay Wary Bloomberg.com",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "source": "CNBC",
+      "pubDate": "Thu, 24 Dec 2026 13:43:10 GMT",
+      "description": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMFZGUXNRX0xYbjRhT3ZhY2xsejlrdG1oZ2drNXVUX045djN3QjNjZ3ljY1NLRG13YldpWjd1NXY2YmVzenp0MHJEOEstdHdRWHRzOEdmdV8zbUVKVDl1dVVPWHA2U3RPVDZWNWtZWGo0Rjd3YXktME4ybWlLWGxhZFZkOXdrZUItczdfVWwzdVIxTnhMcndRYjRlclFpbWpNNDlUSVRHRm44Q0pkeU15V0FINkRqemc?oc=5",
+      "title": "Uzbek president fires state oil and gas company head as fuel runs short",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMFZGUXNRX0xYbjRhT3ZhY2xsejlrdG1oZ2drNXVUX045djN3QjNjZ3ljY1NLRG13YldpWjd1NXY2YmVzenp0MHJEOEstdHdRWHRzOEdmdV8zbUVKVDl1dVVPWHA2U3RPVDZWNWtZWGo0Rjd3YXktME4ybWlLWGxhZFZkOXdrZUItczdfVWwzdVIxTnhMcndRYjRlclFpbWpNNDlUSVRHRm44Q0pkeU15V0FINkRqemc?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 13:42:20 GMT",
+      "description": "Uzbek president fires state oil and gas company head as fuel runs short Reuters",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXdIS3BPSHJ3dzlfMWNyUmE0eS0tcmVqTHlSczY2UUdpUVowNzY4ZUtZandqejVjOUJPVGhtTUgtNklFTGd6Y1BKT2dQVENCbDVGRHBrcWlUMVVHRDR3aEVUUnQwaENKemtoMjNSNF9rNjAxSWwyV2JhbzdsakhtdnhXV1kxMER1UDlNMUdIMVZvLXRTRk9tenVoOEx0YVViM1J3Q3dmWFNzYjhJ?oc=5",
+      "title": "European shares scale five-week peak in Christmas Eve rally",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXdIS3BPSHJ3dzlfMWNyUmE0eS0tcmVqTHlSczY2UUdpUVowNzY4ZUtZandqejVjOUJPVGhtTUgtNklFTGd6Y1BKT2dQVENCbDVGRHBrcWlUMVVHRDR3aEVUUnQwaENKemtoMjNSNF9rNjAxSWwyV2JhbzdsakhtdnhXV1kxMER1UDlNMUdIMVZvLXRTRk9tenVoOEx0YVViM1J3Q3dmWFNzYjhJ?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 13:34:16 GMT",
+      "description": "European shares scale five-week peak in Christmas Eve rally Reuters",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeXpKSkxKSnVRSzlvSkF5ck5zMzRQS3NVSFBYakROMWhXSmFLTXdJSG1zNlMxV25CcGVHYTRWRkpRa0wtSFpYb3o5U0hzVWhpXzVpQVpneVVOdWctLXAzTmpCeW1CSFRGWkZnNEZVRVQybFZDdWxqUkZEeTcySU9mNE9uUDY3bzFGUlhqM25EcE1tcVV3OGN2ZVFQLUh2NUpnSFFVeC1UV3FXak9sYTVqd0Q3bk13ekllU1dibW9SRQ?oc=5",
+      "title": "Watch Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeXpKSkxKSnVRSzlvSkF5ck5zMzRQS3NVSFBYakROMWhXSmFLTXdJSG1zNlMxV25CcGVHYTRWRkpRa0wtSFpYb3o5U0hzVWhpXzVpQVpneVVOdWctLXAzTmpCeW1CSFRGWkZnNEZVRVQybFZDdWxqUkZEeTcySU9mNE9uUDY3bzFGUlhqM25EcE1tcVV3OGN2ZVFQLUh2NUpnSFFVeC1UV3FXak9sYTVqd0Q3bk13ekllU1dibW9SRQ?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Thu, 24 Dec 2026 13:32:51 GMT",
+      "description": "Watch Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs Bloomberg.com",
+      "channelId": "gtech",
+      "channelName": "科技产业",
       "region": "global"
     }
   ]
