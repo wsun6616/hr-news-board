@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:19:36.675745+00:00",
+  "updatedAt": "2026-12-26T04:44:51.489078+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,28 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755165.shtml",
+      "title": "解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755165.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 26 Dec 2026 11:49:50 +0800",
+      "description": "科技成果转化是衔接创新链与产业链、把科研存量转化为发展增量的关键一环。2022年，陕西以体制机制改革为突破口，在全省高校院所部署开展职务科技成果单列管理、技术转移人才评价和职称评定、横向科研项目结余经费出资科技成果转化“三项改革”试点，为科研人员减负松绑，为成果转化铺路架桥。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755150.shtml",
+      "title": "主播说联播丨30项硬举措！护航民营经济再出招",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755150.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 26 Dec 2026 11:39:33 +0800",
+      "description": "给民企“撑腰”，七部门出招。近日，国家发展改革委等七部门联合印发通知，实施“法治护航民营经济”行动，回应民营企业关心关切。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
       "title": "金价今年跌超16% 明年或将怎么走？",
@@ -618,28 +640,6 @@
       "description": "中新网上海12月24日电 (高志苗)上海证券交易所24日发布《关于进一步优化不动产投资信托基金(REITs)发行交易机制有关事项的通知》(以下简称《通知》)，围绕资产评估、发行定价、询价配售、二级交易和配套支持政策等方面，进一步完善REITs市场制度安排。",
       "channelId": "fund",
       "channelName": "基金产品",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754375.shtml",
-      "title": "浙江力争“十五五”期间林业年总产值超1万亿元",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754375.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 22:00:42 +0800",
-      "description": "中新网杭州12月24日电(鲍梦妮)浙江省“十五五”自然资源保护和利用规划新闻发布会24日在杭州举行。据发布会消息，浙江将持续做大林业富民产业，推动林下经济、木本粮油等特色产业全链条发展，力争“十五五”期末林业年总产值突破1万亿元。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-24/10754368.shtml",
-      "title": "商业航天新技术亮相长沙 湖南造“筷子”计划2028年前后首次“夹”火箭",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754368.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Thu, 24 Dec 2026 21:34:03 +0800",
-      "description": "中新网长沙12月24日电 (记者 唐小晴)24日，2026首届湖南(长沙)国防科技产业博览会在长沙国际会展中心启幕，集中展示国防科技工业自主创新成果，搭建成果转化与产业对接的专业平台。",
-      "channelId": "industry",
-      "channelName": "产业科技",
       "region": "domestic"
     }
   ]

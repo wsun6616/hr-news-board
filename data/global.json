@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:20:25.341345+00:00",
+  "updatedAt": "2026-12-26T04:45:40.044122+00:00",
   "count": 50,
   "sources": [
     "ABC News",
@@ -10,6 +10,61 @@
     "Reuters · Google News"
   ],
   "items": [
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+      "title": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 26 Dec 2026 03:42:02 GMT",
+      "description": "The directive from Malaysia’s king, Sultan Ibrahim Iskandar, that United Malays National Organisation cabinet members who resigned should remain in their roles does not apply to party chief Ahmad Zahid Hamidi, Bernama ci",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+      "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 26 Dec 2026 01:32:40 GMT",
+      "description": "Ukraine’s capital Kyiv came under ballistic missile attack hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+      "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+      "source": "NPR",
+      "pubDate": "Fri, 25 Dec 2026 19:01:13 -0500",
+      "description": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+      "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 26 Dec 2026 00:01:00 GMT",
+      "description": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-25/finland-russia-violated-airspace-crimea-bridge-reopens-more",
+      "title": "Finland: Russia Violated Airspace, Crimea Bridge Reopens, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-russia-violated-airspace-crimea-bridge-reopens-more",
+      "source": "Bloomberg",
+      "pubDate": "Fri, 25 Dec 2026 23:50:50 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
     {
       "id": "https://www.bloomberg.com/news/audio/2026-12-25/helsinki-russia-violated-airspace-crimea-bridge-reopened-more",
       "title": "Helsinki: Russia Violated Airspace, Crimea Bridge Reopened, More",
@@ -107,6 +162,17 @@
       "description": "Russian government says new equipment at oil plants will boost fuel supply Reuters",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
+      "title": "UAE markets subdued as US interest rate expectations weigh",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 25 Dec 2026 12:46:58 GMT",
+      "description": "UAE markets subdued as US interest rate expectations weigh Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -308,50 +374,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-will-sign-chip-bill-ukraine-to-receive-interceptors-more",
-      "title": "Trump Will Sign Chip Bill, Ukraine to Receive Interceptors, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-will-sign-chip-bill-ukraine-to-receive-interceptors-more",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 04:20:58 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
-      "title": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 04:14:17 GMT",
-      "description": "Thailand’s trade deficit widened to an all-time high for a second straight month and imports grew at a record pace, underscoring the scale of the global artificial intelligence investment boom reshaping the country’s tra",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-bill-ukraine-to-get-patriot-missiles-more",
-      "title": "Trump to Sign Chip Bill, Ukraine to Get Patriot Missiles, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-bill-ukraine-to-get-patriot-missiles-more",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 03:40:26 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-export-bill-ukraine-to-get-interceptors-soon",
-      "title": "Trump to Sign Chip Export Bill, Ukraine to Get Interceptors Soon",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-export-bill-ukraine-to-get-interceptors-soon",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 02:41:59 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
       "title": "Copper faces a $332 billion mining investment gap even as prices slide",
       "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
@@ -363,50 +385,6 @@
       "region": "global"
     },
     {
-      "id": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
-      "title": "Masayoshi Son's $500 Billion Ohio Data Center Bet Tested by SB Energy IPO Pause",
-      "link": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 02:03:37 GMT",
-      "description": "Stalled SB Energy listing complicates bankrolling of Ohio data center project.",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-25/trump-will-sign-chip-bill-us-interceptors-for-ukraine-soon",
-      "title": "Trump: Will Sign Chip Bill, US Interceptors for Ukraine Soon",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-will-sign-chip-bill-us-interceptors-for-ukraine-soon",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 02:00:33 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
-      "title": "Japan’s Industry Ministry to Get $44 Billion for FY27 Budget",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 00:32:32 GMT",
-      "description": "Japan’s Industry Ministry secured an unprecedented ¥7.06 trillion ($44 billion) in its annual budget to fund intiatives that include fresh investment in artificial intelligence and semiconductors, a pillar of Prime Minis",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027",
-      "title": "Japan’s Cabinet Approves Record $937 Billion Budget for FY27",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-cabinet-approves-record-937-billion-budget-for-fy2027",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 00:29:18 GMT",
-      "description": "Japanese Prime Minister Sanae Takaichi’s cabinet approved a record $937 billion budget for the next fiscal year to fund ambitious policy initiatives and rising social security and debt-servicing costs.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
       "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
@@ -415,17 +393,6 @@
       "description": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
       "channelId": "gcompany",
       "channelName": "公司商业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
-      "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 00:22:02 GMT",
-      "description": "Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April.",
-      "channelId": "gbank",
-      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -484,6 +451,17 @@
       "region": "global"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 20:15:02 GMT",
+      "description": "Wall Street higher, dollar dips as Trump to sign chip crackdown Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
       "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
@@ -492,17 +470,6 @@
       "description": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus Bloomberg.com",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 19:41:31 GMT",
-      "description": "Wall Street higher, dollar dips as Trump to sign chip crackdown Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -558,6 +525,39 @@
       "description": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease Bloomberg.com",
       "channelId": "gcommodities",
       "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcHhZRzQ2VXJVSG8yWTJYMzQxZG1jM0kzUE1hNlU4dUNwR3l1aDNBTV9ERURKRVJSaTQ1TThrVkpkbnI5ZW80VlZOemlFYXAtZERmajdTWTZhX1pkcmVFQlhQV0htRXFlSGtpRkxLOHoyY1huQWE1SHJIMW00RDdrUWtwRWJ5dF9vQnVoRmVtdzJsVnNreWtydjNjOW9LZU81MU1DMmg3RXpVZjFSeGJYaUV2OA?oc=5",
+      "title": "HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcHhZRzQ2VXJVSG8yWTJYMzQxZG1jM0kzUE1hNlU4dUNwR3l1aDNBTV9ERURKRVJSaTQ1TThrVkpkbnI5ZW80VlZOemlFYXAtZERmajdTWTZhX1pkcmVFQlhQV0htRXFlSGtpRkxLOHoyY1huQWE1SHJIMW00RDdrUWtwRWJ5dF9vQnVoRmVtdzJsVnNreWtydjNjOW9LZU81MU1DMmg3RXpVZjFSeGJYaUV2OA?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Thu, 24 Dec 2026 17:08:04 GMT",
+      "description": "HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://abcnews.com/Business/wireStory/heres-stores-open-closed-christmas-day-139168701",
+      "title": "What stores will be open on Christmas and Christmas Eve?",
+      "link": "https://abcnews.com/Business/wireStory/heres-stores-open-closed-christmas-day-139168701",
+      "source": "ABC News",
+      "pubDate": "Thu, 24 Dec 2026 12:07:22 -0500",
+      "description": "From department stores to grocery stores, most retailers across the U.S. close early on Christmas Eve and shut their doors entirely on Christmas Day — while others opt to cut back hours",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2J3QjZTUTl1RklZU0hlMEhPYnVrbldCNjFvd3dSZnJybmR2TG9RRFhweVdsT1ZLZTJiRXZ4MUROa0hiMzk3S3VfMFltMUJvaG5zckFMU1NjNGhWb2UtaWtoZ3BMVDg0NnJIRUtQSnFFV09ic2lfYlNMUlZERTltUzFaS25WbzI0V3FEUGRVaHZMNzg4NmlaUmVuZ3VKbmNfVUNyQ2Y4S2FsbG9ZYTFWQ3RR?oc=5",
+      "title": "US Mortgage Rates Rise, Staying Above 7% for 14th Straight Week - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2J3QjZTUTl1RklZU0hlMEhPYnVrbldCNjFvd3dSZnJybmR2TG9RRFhweVdsT1ZLZTJiRXZ4MUROa0hiMzk3S3VfMFltMUJvaG5zckFMU1NjNGhWb2UtaWtoZ3BMVDg0NnJIRUtQSnFFV09ic2lfYlNMUlZERTltUzFaS25WbzI0V3FEUGRVaHZMNzg4NmlaUmVuZ3VKbmNfVUNyQ2Y4S2FsbG9ZYTFWQ3RR?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Thu, 24 Dec 2026 17:00:18 GMT",
+      "description": "US Mortgage Rates Rise, Staying Above 7% for 14th Straight Week Bloomberg.com",
+      "channelId": "gbank",
+      "channelName": "央行利率",
       "region": "global"
     }
   ]
