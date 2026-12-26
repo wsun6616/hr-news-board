@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:24:12.431783+00:00",
+  "updatedAt": "2026-12-26T21:26:51.160801+00:00",
   "count": 50,
   "sources": [
     "ABC News",
@@ -10,6 +10,39 @@
     "Reuters · Google News"
   ],
   "items": [
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-in-fl-russia-renews-ukraine-attacks",
+      "title": "Report: Air Force Tankers in FL, Russia Renews Ukraine Attacks",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-in-fl-russia-renews-ukraine-attacks",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 26 Dec 2026 20:05:50 GMT",
+      "description": "Source: Bloomberg, 4:48",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+      "title": "Christmas Saturday Special",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 26 Dec 2026 17:51:31 GMT",
+      "description": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Aut",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-land-in-fl-russia-renews-kyiv-attacks",
+      "title": "Report: Air Force Tankers Land in FL, Russia Renews Kyiv Attacks",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-land-in-fl-russia-renews-kyiv-attacks",
+      "source": "Bloomberg",
+      "pubDate": "Sat, 26 Dec 2026 17:40:09 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
     {
       "id": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
       "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
@@ -181,17 +214,6 @@
       "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-russia-violated-airspace-crimea-bridge-reopened-more",
       "source": "Bloomberg",
       "pubDate": "Fri, 25 Dec 2026 21:58:13 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-25/finn-suspects-russia-air-violation-crimea-bridge-reopens-more",
-      "title": "Finn Suspects Russia Air Violation, Crimea Bridge Reopens, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finn-suspects-russia-air-violation-crimea-bridge-reopens-more",
-      "source": "Bloomberg",
-      "pubDate": "Fri, 25 Dec 2026 21:04:13 GMT",
       "description": "Source: Bloomberg, 0:00",
       "channelId": "gtech",
       "channelName": "科技产业",
@@ -396,17 +418,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
-      "title": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 18:35:32 GMT",
-      "description": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends Bloomberg.com",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
       "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
@@ -415,17 +426,6 @@
       "description": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades Bloomberg.com",
       "channelId": "gstocks",
       "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmRUZkJQX3hWTVM0MXFuVXpPbGtDZDNNVjJCQW1ZZnZtSmVLZHRVY2JGb0NISUIyVExTMW0tVGRPaXJMWVYzLVh4T2JPTnhjMy1haGw4RVFNSHdUbHhoOFM1Q3dDb3FmaFBEMHRiakhoWnFlUEt4dWxMZUg3NTJlRW5kZGtncUFZQTVVa3JpRG1uN3hOaG1LYjZucS1BNXVaYmZzXzd3cmVNMWlxZmJlS2xDSGRKZw?oc=5",
-      "title": "Here’s What’s Next for China’s US Ties, AI Ambitions and More in 2027 - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmRUZkJQX3hWTVM0MXFuVXpPbGtDZDNNVjJCQW1ZZnZtSmVLZHRVY2JGb0NISUIyVExTMW0tVGRPaXJMWVYzLVh4T2JPTnhjMy1haGw4RVFNSHdUbHhoOFM1Q3dDb3FmaFBEMHRiakhoWnFlUEt4dWxMZUg3NTJlRW5kZGtncUFZQTVVa3JpRG1uN3hOaG1LYjZucS1BNXVaYmZzXzd3cmVNMWlxZmJlS2xDSGRKZw?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 17:16:50 GMT",
-      "description": "Here’s What’s Next for China’s US Ties, AI Ambitions and More in 2027 Bloomberg.com",
-      "channelId": "gtech",
-      "channelName": "科技产业",
       "region": "global"
     },
     {
