@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:15:52.697783+00:00",
+  "updatedAt": "2026-12-27T15:53:11.247878+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,94 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml",
+      "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 21:46:02 +0800",
+      "description": "近日，美国开放人工智能研究中心Open AI发布一份调查报告，名字很文艺，叫《献给另一台机器的十四行诗》。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml",
+      "title": "（年终特稿）投资中国共享机遇 侨界与中国经济同行",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 21:38:13 +0800",
+      "description": "中新社北京12月27日电 (记者 门睿)回望2026年，从引资引智投资中国，到精准助力中企出海，再到在华创业共享机遇，侨界力量以多种方式参与中国经济发展，助力中外经贸往来。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755678.shtml",
+      "title": "污水漫流、村民“臭到不敢开窗”！总台曝光多家酒厂",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755678.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 20:38:00 +0800",
+      "description": "白酒企业一直是环保部门严格监测管理的重点。酿造废水有机物浓度高，是生活污水的几十倍；未经处理直排沟渠，会污染环境，影响居民正常生活。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755659.shtml",
+      "title": "雄安互联网卫星智造中心（超级工厂）卫星生产线正式贯通",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755659.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 20:12:20 +0800",
+      "description": "中新社河北雄安12月27日电 (王夏菲 韩冰)雄安互联网卫星智造中心(超级工厂)卫星生产线贯通测试评审会12月27日在河北雄安高新技术产业开发区召开，该工厂卫星生产线建设成效获得与会专家一致认可，顺利通过贯通评审。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755619.shtml",
+      "title": "专家称，安全应成为具身智能“与生俱来的属性”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755619.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 18:12:10 +0800",
+      "description": "中新网合肥12月27日电 (记者 张俊)2026人工智能安全治理大会27日在安徽省合肥市召开。与会专家认为，安全应成为具身智能“与生俱来的属性”，要健全具身智能全生命周期的安全治理方案。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755611.shtml",
+      "title": "2026第九届江苏人工智能大会在盐城开幕 推动人工智能产业高质量发展",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755611.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 18:06:22 +0800",
+      "description": "中新网盐城12月27日电(记者 谷华)27日上午，以“开放·融合·机遇”为主题的2026第九届江苏人工智能大会暨盐城人工智能场景发布会在盐城开幕。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755594.shtml",
+      "title": "今年前11个月 高技术产业引资同比增长26.5%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755594.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 16:34:12 +0800",
+      "description": "央视网消息(新闻联播)：商务部最新数据显示，今年1—11月，全国新设立外商投资企业近6万家，实际使用外资金额6616.3亿元人民币。其中，高技术产业实际使用外资2799.3亿元人民币，同比增长26.5%，占全国实际使用外资的42.3%，较去年同期提升10.4个百分点。其中，航空航天器及设备制造业、计算机及办公设备制造业、科技成果转化服务、电子及通信设备制造业实际使用外资增长较快。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755590.shtml",
+      "title": "从汽车钢到“关节钢” 高端钢材上新 产业结构持续优化",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755590.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 16:27:00 +0800",
+      "description": "记者从中国钢铁工业协会了解到，今年以来，我国钢铁行业持续调整生产结构，加快向高端化、智能化、绿色化转型，制造业用钢需求占比进一步提升。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755541.shtml",
       "title": "企业“出题”、青年科学家“答题” 物理智能走进现实世界",
@@ -550,94 +638,6 @@
       "source": "中新网·财经",
       "pubDate": "Fri, 25 Dec 2026 21:56:13 +0800",
       "description": "中新网北京12月25日电 (记者 孙自法)由中国科学院力学研究所主办的超低轨技术创新与产业发展专题研讨会12月25日在北京举行。会上，涵盖6个领域方向、34个主题方向的“超低轨空间认知与利用136个关键科技问题”正式发布。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10755041.shtml",
-      "title": "广西融安金桔装上“智慧大脑” 助力特色果业提质增效",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755041.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 21:53:55 +0800",
-      "description": "中新网广西柳州12月25日电 (陈梅)眼下正是金桔丰收时节，漫山金果缀枝，满园桔香四溢。12月25日，广西柳州市融安县举行第十七届金桔文化旅游嘉年华，推动“融安金桔+文旅”深度融合，持续提升“融安金桔”区域公用品牌影响力与市场竞争力，推动金桔产业由规模扩张加快转向高质量发展。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754873.shtml",
-      "title": "述评：创新是长跑，浙江以耐心赢长远",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754873.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 19:14:19 +0800",
-      "description": "中新网杭州12月25日电(奚金燕)浙江省委经济工作会议日前在杭州召开。会上，“创新浙江”被列为战略抓手，提出要在“政产学研、校企地金”有效融合协同上加快破题，更好促进人才、企业、高校、科研院所等多元主体相互赋能、良性互动、迸发活力。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754869.shtml",
-      "title": "浙江瞄准海洋电子信息产业 力争产值年增速超15%",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754869.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 18:51:02 +0800",
-      "description": "中新网杭州12月25日电(鲍梦妮)12月25日，浙江海洋电子信息产业与技术对接交流活动在杭州举办，现场发布《浙江省海洋电子信息产业发展指引》(下称《指引》)，提出到2030年，浙江全省海洋电子信息产业产值年增速达15%以上。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754864.shtml",
-      "title": "从果树更新到全链提质 湖南永兴冰糖橙重塑产业竞争力",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754864.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 18:33:08 +0800",
-      "description": "中新网郴州12月25日电 (鲁毅 李丹霞)12月，湖南郴州永兴县迎来冰糖橙采收季。走进当地最大的冰糖橙基地——黄泥镇涌水村，漫山橙树枝头缀满金黄色的果实，果农穿梭林间采摘、装筐。山下的分选车间里，智能设备对鲜果进行筛选分级，一批批冰糖橙经过包装后发往各地。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754863.shtml",
-      "title": "湖北十堰张湾区光储氢一体化项目进入冲刺阶段",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754863.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 18:30:52 +0800",
-      "description": "中新网十堰12月25日电(洪鑫 余哲)近日，由中交二航局长江国际公司承建的湖北十堰市张湾区光储氢一体化项目场平及试桩工程完工，项目进入冲刺阶段。该项目是十堰市首个“光伏+储能+绿氢+充换电”一体化综合能源港，也是张湾区布局新能源产业、打造零碳产业园区的重点项目。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754875.shtml",
-      "title": "支持三币种即时清算 广发银行升级澳门地区跨境支付服务",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754875.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 18:02:59 +0800",
-      "description": "12月14日，内地与澳门快速支付系统互联互通合作，“跨境支付通(内地-澳门)”正式上线。广发银行于12月14日正式同步上线“跨境支付通”北向服务及“过数易”三期人民币清算服务，两项业务均实现7×24小时全天候运行，标志着广发银行在跨境及支付服务领域迈出重要一步，进一步完善了大湾区跨境支付服务体系。上线首日系统运行平稳，业务办理顺畅。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754851.shtml",
-      "title": "甘肃民勤：沙地“捂”出软黄金",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754851.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 17:56:14 +0800",
-      "description": "中新网兰州12月25日电 (马爱彬)寒冬时节，甘肃省武威市民勤县蔡旗镇韭黄种植基地暖意融融。农户手持专用镰刀，俯身沿垄采收，一簇簇金黄韭黄从松软土垄间显露出来。",
-      "channelId": "metals",
-      "channelName": "贵金属与铜",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754850.shtml",
-      "title": "重庆端出年末“产业+年货”大餐",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754850.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 17:45:55 +0800",
-      "description": "中新网重庆12月25日电 (马佳欣 梁钦卿)25日，2026重庆市食品及农产品加工产业高质量发展大会(以下简称“产业大会”)与第二十三届中国西部(重庆)国际农产品交易会(以下简称“西部农交会”)在重庆国际会议展览中心(南坪)同期启幕。两场活动共同为重庆食品及农产品加工产业高质量发展搭建成果发布、产销对接、品牌推广平台。",
       "channelId": "macro",
       "channelName": "宏观市场",
       "region": "domestic"
