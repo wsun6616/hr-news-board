@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:26:02.455869+00:00",
+  "updatedAt": "2026-12-27T01:12:41.445465+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,39 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml",
+      "title": "暨南大学举办第二届全球变革与中国企业高质量出海论坛",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 09:08:12 +0800",
+      "description": "中新网广州12月27日电 (记者 郭军)第二届全球变革与中国企业高质量出海论坛26日在暨南大学举行。论坛聚焦华商经济发展与中国企业高质量出海，围绕全球变革下的产业结构演进、产业政策、企业竞争力、品牌全球化和国际化路径等议题展开研讨。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755442.shtml",
+      "title": "打造产业新生态 南昌智能穿戴研发制造服务平台发布",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755442.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 08:57:53 +0800",
+      "description": "中新网南昌12月27日电 (卢梦梦)2026中国(南昌)智能穿戴产业协同与高端智造专场对接活动26日在江西南昌举行，南昌智能穿戴研发制造服务平台在活动上发布。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml",
+      "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 06:09:59 +0800",
+      "description": "距离2027年春节还有1个多月，四川成都的陈涵已经开始为一家四口的新年自驾游做攻略。他打算避开热门景区，从成都出发走滇西一线，租一辆带外放电功能的混动SUV，提前订好沿途营地，把充电站和维修点逐一标进路书。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
       "title": "支持好地配好房 明年房地产市场有哪些新趋势？最新解读",
@@ -607,39 +640,6 @@
       "description": "中新网株洲12月25日电 (刘曼)湖南株洲一家有着近40年历史的重型装备制造企业完成重整后，重整计划书中列明的债务已逐一清偿，但征信系统仍标记为 “逾期”。受此影响，银行无法为其出具保函、办理贷款。海外客户约定的交付期限日渐临近，为订单备好的钢材已经进场，企业负责人面对新拿到的海外订单一筹莫展。",
       "channelId": "macro",
       "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754826.shtml",
-      "title": "（年终特稿）中国成为全球“超级买家”",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754826.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 16:32:39 +0800",
-      "description": "中新社北京12月25日电 (记者 尹倩芸)即将过去的2026年，中国外贸的一个显著变化来自进口端。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754790.shtml",
-      "title": "长沙市发布新型工业化“十五五”规划 重点培育四大新兴产业",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754790.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 16:10:06 +0800",
-      "description": "中新网长沙12月25日电 (冯军)《长沙市新型工业化十五五规划》(简称《规划》)25日对外发布。《规划》明确，“十五五”时期，长沙在新兴产业方面将重点培育智能机器人、新一代信息技术、音视频、航空航天及北斗(含低空经济)四大产业。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754670.shtml",
-      "title": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754670.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 11:53:51 +0800",
-      "description": "A股午评：冲高回落日，超4600只个股飘绿，三大指数集体收跌；通信设备、半导体下跌；稀土概念爆发，保险、券商、银行上涨",
-      "channelId": "usstock",
-      "channelName": "全球股市",
       "region": "domestic"
     }
   ]
