@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:53:59.833439+00:00",
+  "updatedAt": "2026-12-27T20:24:52.855744+00:00",
   "count": 50,
   "sources": [
     "ABC News",
@@ -11,14 +11,69 @@
   ],
   "items": [
     {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+      "title": "Israel central bank chief to step down nearly two years early",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Sun, 27 Dec 2026 19:31:52 GMT",
+      "description": "Israel central bank chief to step down nearly two years early Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+      "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Sun, 27 Dec 2026 19:30:24 GMT",
+      "description": "China's lab-grown diamond boom, fading demand squeeze global industry Reuters",
+      "channelId": "gmacro",
+      "channelName": "全球宏观",
+      "region": "global"
+    },
+    {
       "id": "https://abcnews.com/Business/wireStory/uks-biggest-cellphone-company-vodafone-digital-business-hit-139195316",
-      "title": "UK's biggest cellphone company Vodafone says digital business hit by a cyberattack",
+      "title": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
       "link": "https://abcnews.com/Business/wireStory/uks-biggest-cellphone-company-vodafone-digital-business-hit-139195316",
       "source": "ABC News",
-      "pubDate": "Sun, 27 Dec 2026 10:38:25 -0500",
-      "description": "Britain's biggest cellphone company Vodafone says some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected",
+      "pubDate": "Sun, 27 Dec 2026 13:02:35 -0500",
+      "description": "British telecommunications company Vodafone says some parts of its digital activities were hit by a cyberattack last week but that its communications services were not affected",
       "channelId": "gcompany",
       "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-27/bloomberg-this-weekend-markets-and-dining-in-2027-podcast",
+      "title": "Bloomberg This Weekend: Markets and Dining in 2027 (Podcast)",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-27/bloomberg-this-weekend-markets-and-dining-in-2027-podcast",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 27 Dec 2026 16:47:25 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+      "title": "Christmas Sunday Special",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+      "source": "Bloomberg",
+      "pubDate": "Sun, 27 Dec 2026 16:44:22 GMT",
+      "description": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & ",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
+      "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Sun, 27 Dec 2026 15:05:16 GMT",
+      "description": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says Reuters",
+      "channelId": "gtech",
+      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -71,7 +126,7 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
       "source": "Bloomberg",
       "pubDate": "Sun, 27 Dec 2026 13:18:09 GMT",
-      "description": "Bank of Israel Governor Amir Yaron said he’ll step down by March, concluding an eight-year tenure in which he helped the economy weather the Covid pandemic, elections and an ongoing multi-front war.",
+      "description": "Bank of Israel Governor Amir Yaron said he’ll step down by March, concluding an eight-year tenure in which he helped the economy weather the Covid pandemic, elections and a multifront war.",
       "channelId": "gstocks",
       "channelName": "海外股市",
       "region": "global"
@@ -176,6 +231,17 @@
       "region": "global"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
+      "title": "Chilean court orders extension of shutdown at Anglo American's copper mine",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Sun, 27 Dec 2026 00:39:37 GMT",
+      "description": "Chilean court orders extension of shutdown at Anglo American's copper mine Reuters",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
       "id": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
       "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
       "link": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
@@ -184,39 +250,6 @@
       "description": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.",
       "channelId": "gmacro",
       "channelName": "全球宏观",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-in-fl-russia-renews-ukraine-attacks",
-      "title": "Report: Air Force Tankers in FL, Russia Renews Ukraine Attacks",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-in-fl-russia-renews-ukraine-attacks",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 26 Dec 2026 20:05:50 GMT",
-      "description": "Source: Bloomberg, 4:48",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
-      "title": "Christmas Saturday Special",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 26 Dec 2026 17:51:31 GMT",
-      "description": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Aut",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-land-in-fl-russia-renews-kyiv-attacks",
-      "title": "Report: Air Force Tankers Land in FL, Russia Renews Kyiv Attacks",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-land-in-fl-russia-renews-kyiv-attacks",
-      "source": "Bloomberg",
-      "pubDate": "Sat, 26 Dec 2026 17:40:09 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -319,6 +352,17 @@
       "region": "global"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVkxUXhQZl9xSlFhRHRuZk14TVo4MHRhTTdKVktENGxHOHpWV3BzTWVUa2RYdm1JSU1laUoyZ2JzOXA5d1l3Y0ZrRUxpbGduZ0ZUUFBwdFA3OC1xRzA5VThLaG1rZ3h6cG1ic2YxbHZDMHhrUnhHcldST1hvWE15bVJxQi1hQkJkMENWZ0l3?oc=5",
+      "title": "South African sprinter Munyai dies aged 28",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVkxUXhQZl9xSlFhRHRuZk14TVo4MHRhTTdKVktENGxHOHpWV3BzTWVUa2RYdm1JSU1laUoyZ2JzOXA5d1l3Y0ZrRUxpbGduZ0ZUUFBwdFA3OC1xRzA5VThLaG1rZ3h6cG1ic2YxbHZDMHhrUnhHcldST1hvWE15bVJxQi1hQkJkMENWZ0l3?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 25 Dec 2026 13:13:25 GMT",
+      "description": "South African sprinter Munyai dies aged 28 Reuters",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
       "id": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
       "title": "How AI companies can avoid paying their fair share",
       "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
@@ -327,6 +371,17 @@
       "description": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
       "channelId": "gtech",
       "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+      "title": "China's central bank vows to maintain financial market stability",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 25 Dec 2026 11:06:20 GMT",
+      "description": "China's central bank vows to maintain financial market stability Reuters",
+      "channelId": "gbank",
+      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -341,14 +396,25 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
-      "title": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVZqdWktV094ZkZXM1Bfa3lpOFF6a25LQy05X1VHMHl2VEJDRGdOZ1NJUXB4U1hlb0NKZ2U2NjBSX1BDNlFKWXlRdkZ1eDJybk9maWFZMm9DdlRBZUNDSUpBVkZ6bTg0VjA4WTVmWTEyU3pOcm1Gdm9YUkVZV1F1cENUaDF3NzM0Q3lDOGdrWndwY0FmWnp6Vm5GTGl5QUJQT3ZRdlhRdDN1eGlGdGIzR0Q4RG1pX045eXg2R0RKMVFPaFk0N3B2Ml9R?oc=5",
+      "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVZqdWktV094ZkZXM1Bfa3lpOFF6a25LQy05X1VHMHl2VEJDRGdOZ1NJUXB4U1hlb0NKZ2U2NjBSX1BDNlFKWXlRdkZ1eDJybk9maWFZMm9DdlRBZUNDSUpBVkZ6bTg0VjA4WTVmWTEyU3pOcm1Gdm9YUkVZV1F1cENUaDF3NzM0Q3lDOGdrWndwY0FmWnp6Vm5GTGl5QUJQT3ZRdlhRdDN1eGlGdGIzR0Q4RG1pX045eXg2R0RKMVFPaFk0N3B2Ml9R?oc=5",
       "source": "Reuters · Google News",
-      "pubDate": "Fri, 25 Dec 2026 07:12:07 GMT",
-      "description": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit Reuters",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
+      "pubDate": "Fri, 25 Dec 2026 09:58:00 GMT",
+      "description": "Japan residents sue GLP to halt data centre project, first suit against developer Reuters",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVMUVZ1WTZTbEt2c2k4QlFiRFhfNG9yVENPdkJ5V09JNk9xNmNBM1ktN254a0ZrdV9iWDJ2TUtHQjFPS3ZWRDNyRmNDLW9iTHpXUVYzNks0cm5NNjlZTDZNY2VUMzRRemYyWmw3cmNsN2c0UEc5a2tLSGpuYjRyVVRiWWNLNmZJS3J3YXZHN3dHVXRRWkNVYVlzNU5zVV9YaWtic1JzWWZXQWNXSEpDXzVUVm4zUQ?oc=5",
+      "title": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis'",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVMUVZ1WTZTbEt2c2k4QlFiRFhfNG9yVENPdkJ5V09JNk9xNmNBM1ktN254a0ZrdV9iWDJ2TUtHQjFPS3ZWRDNyRmNDLW9iTHpXUVYzNks0cm5NNjlZTDZNY2VUMzRRemYyWmw3cmNsN2c0UEc5a2tLSGpuYjRyVVRiWWNLNmZJS3J3YXZHN3dHVXRRWkNVYVlzNU5zVV9YaWtic1JzWWZXQWNXSEpDXzVUVm4zUQ?oc=5",
+      "source": "Reuters · Google News",
+      "pubDate": "Fri, 25 Dec 2026 08:40:47 GMT",
+      "description": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' Reuters",
+      "channelId": "gmacro",
+      "channelName": "全球宏观",
       "region": "global"
     },
     {
@@ -371,6 +437,17 @@
       "description": "China plans to boost spending next year to prop up economy Reuters",
       "channelId": "gmacro",
       "channelName": "全球宏观",
+      "region": "global"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGJZUmxxZ29tcFIzd2tjczhrRDB5aTVVQzgxNjdOMFVWQjlLdVlsRmVqZUtTTXYwV194T1pKejJHQlNRd2VrSzNuSFBvcGtLdng5aHBZTk03Z1JEeDNNQ3AyMzRURWRkUzh6aHlmYjhwbDhrWW1paFh5QXZQdTZrMkZ3R3hjNnF5LXNYTExBazZ0d0F3Mjk4S1BVaC1mR3JvRmc4MVl1VFczckRzWmpzM0VB?oc=5",
+      "title": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGJZUmxxZ29tcFIzd2tjczhrRDB5aTVVQzgxNjdOMFVWQjlLdVlsRmVqZUtTTXYwV194T1pKejJHQlNRd2VrSzNuSFBvcGtLdng5aHBZTk03Z1JEeDNNQ3AyMzRURWRkUzh6aHlmYjhwbDhrWW1paFh5QXZQdTZrMkZ3R3hjNnF5LXNYTExBazZ0d0F3Mjk4S1BVaC1mR3JvRmc4MVl1VFczckRzWmpzM0VB?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Fri, 25 Dec 2026 04:14:00 GMT",
+      "description": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom Bloomberg.com",
+      "channelId": "gtech",
+      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -429,6 +506,17 @@
       "region": "global"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3dJdXdqQXZYNnkyQ2w0cmVhYkEtRHN5OXpIY2NRdnZiSDFLV2x0NnJIdkwxeDVNY055YTFwRGFIR2NqZTViWHhnVnJvWmNLTlFvMEoycDNFc1BWVDM1eUI5cnNLaVJFQzhvcmlmWVFDbGI4eDJlRE10d2Fscl9nRHFPLThoV3dyWF91dG5JckRNZFFBdTRnUlgzM2V4ZkxrWEZfSG1XYWhGZTZYczJFbm9WSQ?oc=5",
+      "title": "Trump Retreats on China Chip Bill Veto Threat - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3dJdXdqQXZYNnkyQ2w0cmVhYkEtRHN5OXpIY2NRdnZiSDFLV2x0NnJIdkwxeDVNY055YTFwRGFIR2NqZTViWHhnVnJvWmNLTlFvMEoycDNFc1BWVDM1eUI5cnNLaVJFQzhvcmlmWVFDbGI4eDJlRE10d2Fscl9nRHFPLThoV3dyWF91dG5JckRNZFFBdTRnUlgzM2V4ZkxrWEZfSG1XYWhGZTZYczJFbm9WSQ?oc=5",
+      "source": "Bloomberg · Google News",
+      "pubDate": "Thu, 24 Dec 2026 22:55:32 GMT",
+      "description": "Trump Retreats on China Chip Bill Veto Threat Bloomberg.com",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
       "id": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
       "title": "Business is booming in the year-round Christmas town",
       "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
@@ -470,94 +558,6 @@
       "description": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Reuters",
       "channelId": "gbank",
       "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Thu, 24 Dec 2026 20:15:02 GMT",
-      "description": "Wall Street higher, dollar dips as Trump to sign chip crackdown Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
-      "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 19:54:03 GMT",
-      "description": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus Bloomberg.com",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://abcnews.com/Business/wireStory/british-copper-mine-chile-major-toxic-spill-remain-139171994",
-      "title": "British copper mine in Chile behind toxic spill to remain closed for 3 more weeks",
-      "link": "https://abcnews.com/Business/wireStory/british-copper-mine-chile-major-toxic-spill-remain-139171994",
-      "source": "ABC News",
-      "pubDate": "Thu, 24 Dec 2026 14:40:59 -0500",
-      "description": "A copper mine in Chile, owned by the British company Anglo American, will remain closed for at least three more weeks after toxic spills contaminated the Mapocho River",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
-      "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 18:35:57 GMT",
-      "description": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap Bloomberg.com",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
-      "title": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 18:35:32 GMT",
-      "description": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends Bloomberg.com",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
-      "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 18:14:50 GMT",
-      "description": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades Bloomberg.com",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
-      "id": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
-      "title": "Average US 30-year mortgage rate inches up to 7.21% this week",
-      "link": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-inches-721-139170029",
-      "source": "ABC News",
-      "pubDate": "Thu, 24 Dec 2026 12:16:14 -0500",
-      "description": "The average long-term U.S. mortgage rate inched up this week, adding to the overall costs for home shoppers",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
-      "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Thu, 24 Dec 2026 17:10:03 GMT",
-      "description": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease Bloomberg.com",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
       "region": "global"
     }
   ]

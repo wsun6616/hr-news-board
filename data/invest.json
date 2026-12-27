@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:53:11.247878+00:00",
+  "updatedAt": "2026-12-27T20:24:03.524279+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,28 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
+      "title": "今冬中国北方首船智利进口车厘子抵达天津港",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 23:56:04 +0800",
+      "description": "12月27日夜间，天津港迎来了2026-2027产季中国北方首船智利进口车厘子。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml",
+      "title": "AI跑得快，影视业不必慌",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 23:53:00 +0800",
+      "description": "近日，美国人工智能公司OpenAI用一条AI自己“拍”的宣传片，发布了新一代旗舰模型GPT-6.3 Astra。随后几天，一批创作者用它制作的影像就出现在网上：《清明上河图》里的人物走街串巷，《流浪地球2》里的太空电梯被复刻，巴塞罗那圣家堂144年的建造过程被压缩成几十秒的视频。用代码也能“拍”片了，这对影视行业影响如何？",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml",
       "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
@@ -618,28 +640,6 @@
       "description": "中新网南宁12月25日电(黄令妍)12月25日，“冬韵春趣 ‘青’你来玩——大美青海遇见壮美广西”冬春文旅推广活动在南宁启幕。活动立足桂青两地资源禀赋差异，深化跨区域文旅交流合作，推动青海冬春文旅资源走出高原，助力文旅产业全季节均衡发展。两地50余家旅行社、文旅企业代表齐聚，共赴高原之约。",
       "channelId": "macro",
       "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754961.shtml",
-      "title": "今年前11个月中国新设外企近6万家",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754961.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 22:07:06 +0800",
-      "description": "中新社北京12月25日电 中国商务部25日公布的最新数据显示，今年1月-11月，全国新设立外商投资企业59851家，同比下降2.2%；实际使用外资金额6616.3亿元(人民币，下同)，同比下降4.6%。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10755035.shtml",
-      "title": "聚焦“超低轨空间认知与利用” 136个关键科技问题在北京发布",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755035.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 21:56:13 +0800",
-      "description": "中新网北京12月25日电 (记者 孙自法)由中国科学院力学研究所主办的超低轨技术创新与产业发展专题研讨会12月25日在北京举行。会上，涵盖6个领域方向、34个主题方向的“超低轨空间认知与利用136个关键科技问题”正式发布。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
       "region": "domestic"
     }
   ]
