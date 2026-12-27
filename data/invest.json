@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:12:41.445465+00:00",
+  "updatedAt": "2026-12-27T08:15:52.697783+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,94 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755541.shtml",
+      "title": "企业“出题”、青年科学家“答题” 物理智能走进现实世界",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755541.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 13:41:57 +0800",
+      "description": "中新网安徽芜湖12月27日电 (刘心羽)“中江论道：2026物理智能青年科学家大会”27日在安徽芜湖启幕。机器人及具身智能产业要素保障在会上签约。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755536.shtml",
+      "title": "新年临近 河北多地工艺品迎出口高峰",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755536.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 13:37:39 +0800",
+      "description": "中新社石家庄12月27日电 (王夏菲)2027年新年临近，河北多地工艺品迎来出口高峰，宫灯、绢花、毛绒玩具等畅销海外。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755535.shtml",
+      "title": "前11月中国规模以上工业企业利润同比增14.8%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755535.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 13:36:07 +0800",
+      "description": "中新社北京12月27日电 (记者 王恩博)中国国家统计局27日公布，1—11月份，全国规模以上工业企业利润同比增长14.8%，电子行业对利润增长带动作用明显。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755491.shtml",
+      "title": "国家推出30项举措促进民营经济高质量发展",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755491.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 10:51:03 +0800",
+      "description": "央视网消息(新闻联播)：国家发展改革委、最高人民法院等七部门近日联合实施“法治护航民营经济”行动，出台30项务实举措，深入落实民营经济促进法。这批举措聚焦保障公平竞争、规范涉企执法、依法保护合法权益、完善投融资支持等七个方面。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755483.shtml",
+      "title": "2026中国经济回眸丨巩固“稳”的基础",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755483.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 10:42:54 +0800",
+      "description": "“中国经济在复杂环境中保持了总体稳定的发展势头，这种‘稳’，本身就是全球的‘稀缺资源’和最宝贵的资产，特别是在当下动荡不安的世界经济当中显得尤为可贵。”",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml",
+      "title": "国家统计局：1—11月份规模以上工业企业利润继续较快增长",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 09:52:59 +0800",
+      "description": "中新网12月27日电 据国家统计局网站消息，国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据：",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml",
+      "title": "国家统计局：1—11月份全国规模以上工业企业利润增长14.8%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 09:33:34 +0800",
+      "description": "中新网12月27日电 据国家统计局网站消息，1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%(按可比口径计算)。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml",
+      "title": "武宜高铁开通一周年 宜昌北站客流超200万",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sun, 27 Dec 2026 09:15:19 +0800",
+      "description": "中新网武汉12月27电(苏文睿 余哲)2025年12月26日，武宜高铁开通运营，宜昌北站同步投用。一年来，这条高铁不仅改变宜昌出行版图，也为沿线城市承接产业、汇聚人才、拓展文旅市场打开新空间。对宜昌车务段而言，武宜高铁既是运输线，更是服务地方发展的责任线。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml",
       "title": "暨南大学举办第二届全球变革与中国企业高质量出海论坛",
@@ -552,94 +640,6 @@
       "description": "中新网重庆12月25日电 (马佳欣 梁钦卿)25日，2026重庆市食品及农产品加工产业高质量发展大会(以下简称“产业大会”)与第二十三届中国西部(重庆)国际农产品交易会(以下简称“西部农交会”)在重庆国际会议展览中心(南坪)同期启幕。两场活动共同为重庆食品及农产品加工产业高质量发展搭建成果发布、产销对接、品牌推广平台。",
       "channelId": "macro",
       "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754843.shtml",
-      "title": "报告：中国2025年制造强国发展指数位居全球第三",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754843.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 17:44:13 +0800",
-      "description": "中新社北京12月25日电 (记者 孙自法)中国工程院、国家制造强国建设战略咨询委员会25日在北京联合举办《2026中国制造强国发展指数报告》《中国产业基础发展报告》(2026年)发布会。根据2025年全球制造强国发展指数排名，中国位居全球第三，迈入全球制造强国行列。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754852.shtml",
-      "title": "商务部：2026年1-11月全国吸收外资6616.3亿元人民币",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754852.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 17:16:25 +0800",
-      "description": "中新网12月25日电 据商务部网站消息，2026年1-11月，全国新设立外商投资企业59851家，同比下降2.2%；实际使用外资金额6616.3亿元人民币，同比下降4.6%。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754840.shtml",
-      "title": "“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754840.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 17:12:53 +0800",
-      "description": "回望2026年，高科技相关行业利润增长显著，部分传统行业、中小微企业则暂时承压。表现在微观层面，不少人感慨“生意不好做”“赚钱更难了”。我们既要正视普通人微观感受背后的真问题，也要警惕所谓“经济寒冬论”流感病毒扩散，把暂时困难渲染成永远失去赚钱机会的假象，加剧焦虑和悲观情绪。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754806.shtml",
-      "title": "广东将推动200个传统本科专业智能化升级",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754806.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 17:10:27 +0800",
-      "description": "中新网广州12月25日电 (记者 程景伟)在广东省人民政府新闻办公室25日举行的新闻发布会上，广东省教育厅一级巡视员李璧亮表示，“十五五”期间，高校方面，广东将实施面向人工智能领域人才培养的“天玑计划”，建设20个以上“人工智能+”“冲补强”重点建设学科，推动200个传统本科专业智能化升级，加快培养“人工智能+X”复合型人才。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754812.shtml",
-      "title": "推动海洋产业融合发展 激发海洋经济新活力",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754812.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 17:05:45 +0800",
-      "description": "产业融合是培育海洋新质生产力、壮大海洋经济的关键路径。顺应海洋产业迭代升级趋势，通过推动产业纵向延伸、横向融合与陆海统筹，加强技术攻关、成果转化和人才培养，强化政策协同、金融支持和场景牵引，多措并举推动海洋产业融合发展落地见效，持续激发海洋经济新活力。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754797.shtml",
-      "title": "全国首份五金刀剪行业转型金融实施指南在穗发布",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754797.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 16:45:17 +0800",
-      "description": "中新网广州12月25日电 (记者 王坚)据广州南沙粤港澳大湾区气候投融资中心25日消息称，《五金制品(刀剪)行业转型金融实施指南》(简称《指南》)近日在广州正式发布。这是国内首个面向五金刀剪这一细分行业的转型金融实施指南，填补了该领域的标准空白。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754794.shtml",
-      "title": "给科研人员更大自由！广东将试点专家实名推荐非共识项目",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754794.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 16:42:35 +0800",
-      "description": "中新网广州12月25日电 (记者 程景伟)在广东省人民政府新闻办公室25日举行的新闻发布会上，广东省科学技术厅二级巡视员黄江康表示，面向“十五五”，广东将扩大省自然科学基金面上项目数量、预计到1.5万项，并试点专家实名推荐非共识项目，包容原创、鼓励探索，给科研人员更大自由探索空间。",
-      "channelId": "fund",
-      "channelName": "基金产品",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10754793.shtml",
-      "title": "创建后重整阶段企业信用修复机制 湖南株洲营商环境改革显实效",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754793.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 16:39:23 +0800",
-      "description": "中新网株洲12月25日电 (刘曼)湖南株洲一家有着近40年历史的重型装备制造企业完成重整后，重整计划书中列明的债务已逐一清偿，但征信系统仍标记为 “逾期”。受此影响，银行无法为其出具保函、办理贷款。海外客户约定的交付期限日渐临近，为订单备好的钢材已经进场，企业负责人面对新拿到的海外订单一筹莫展。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
       "region": "domestic"
     }
   ]
