@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:24:03.524279+00:00",
+  "updatedAt": "2026-12-28T00:37:42.504982+00:00",
   "count": 50,
   "quotes": [
     {
@@ -38,45 +38,45 @@
     {
       "code": "hf_GC",
       "name": "纽约黄金",
-      "price": 3653.85,
-      "change": 35.25,
-      "changePercent": 0.97,
-      "high": 3677.6,
-      "low": 3621.4,
-      "time": "2026-12-25 02:44:57",
+      "price": 3631.01,
+      "change": -15.69,
+      "changePercent": -0.43,
+      "high": 3659.9,
+      "low": 3629.5,
+      "time": "2026-12-28 08:37:03",
       "category": "贵金属"
     },
     {
       "code": "hf_SI",
       "name": "纽约白银",
-      "price": 42.83,
-      "change": 1.02,
-      "changePercent": 2.45,
-      "high": 43.06,
-      "low": 41.85,
-      "time": "2026-12-25 02:44:59",
+      "price": 42.7,
+      "change": -0.05,
+      "changePercent": -0.13,
+      "high": 43.24,
+      "low": 42.44,
+      "time": "2026-12-28 08:37:03",
       "category": "贵金属"
     },
     {
       "code": "hf_CL",
       "name": "纽约原油",
-      "price": 80.6,
-      "change": -0.69,
-      "changePercent": -0.85,
-      "high": 81.43,
-      "low": 80.24,
-      "time": "2026-12-25 02:44:59",
+      "price": 80.22,
+      "change": -0.71,
+      "changePercent": -0.88,
+      "high": 80.97,
+      "low": 80.11,
+      "time": "2026-12-28 08:37:00",
       "category": "能源"
     },
     {
       "code": "hf_HG",
       "name": "美铜",
-      "price": 551.53,
-      "change": 4.38,
-      "changePercent": 0.8,
-      "high": 554.8,
-      "low": 547.3,
-      "time": "2026-12-25 02:44:58",
+      "price": 552.62,
+      "change": 1.27,
+      "changePercent": 0.23,
+      "high": 559.25,
+      "low": 551.6,
+      "time": "2026-12-28 08:37:02",
       "category": "工业金属"
     },
     {
@@ -92,6 +92,17 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-28/10755734.shtml",
+      "title": "金价大幅回落，水贝柜台前人挤人！商户：忙到没空吃饭",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-28/10755734.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Mon, 28 Dec 2026 07:50:18 +0800",
+      "description": "广东深圳水贝市场是我国最大的黄金珠宝集散地。元旦、春节双节临近，婚庆、礼赠等需求集中释放，叠加金价从高位回落，金饰柜台前人气旺盛。有商户表示，忙起来时早餐和午餐都没时间吃。",
+      "channelId": "metals",
+      "channelName": "贵金属与铜",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
       "title": "今冬中国北方首船智利进口车厘子抵达天津港",
@@ -629,17 +640,6 @@
       "description": "中新网杭州12月25日电(蓝伊旎 王小乙)12月25日，杭徽高速迎来全线通车二十周年。这条黄金通道联通浙皖、辐射赣闽，终结了临安不通高速的历史，如今已成长为畅通物流、带动文旅、暖心惠民、数智升级的民生大道。",
       "channelId": "metals",
       "channelName": "贵金属与铜",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-25/10755015.shtml",
-      "title": "“大美青海遇见壮美广西”冬春文旅推广活动在南宁启幕",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755015.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Fri, 25 Dec 2026 22:08:24 +0800",
-      "description": "中新网南宁12月25日电(黄令妍)12月25日，“冬韵春趣 ‘青’你来玩——大美青海遇见壮美广西”冬春文旅推广活动在南宁启幕。活动立足桂青两地资源禀赋差异，深化跨区域文旅交流合作，推动青海冬春文旅资源走出高原，助力文旅产业全季节均衡发展。两地50余家旅行社、文旅企业代表齐聚，共赴高原之约。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
       "region": "domestic"
     }
   ]
