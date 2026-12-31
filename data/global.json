@@ -1,13 +1,232 @@
 {
-  "updatedAt": "2026-12-30T21:49:50.274805+00:00",
+  "updatedAt": "2026-12-31T02:12:47.197071+00:00",
   "count": 50,
   "sources": [
+    "ABC News",
     "Bloomberg",
-    "Bloomberg · Google News",
-    "CNBC",
-    "Reuters · Google News"
+    "CNBC"
   ],
   "items": [
+    {
+      "id": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "title": "China's factory activity contracts for a third straight month",
+      "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "source": "CNBC",
+      "pubDate": "Thu, 31 Dec 2026 02:05:34 GMT",
+      "description": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-31/fed-officials-see-more-hikes-pasadena-s-rose-parade-postponed",
+      "title": "Fed Officials See More Hikes, Pasadena’s Rose Parade Postponed",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-31/fed-officials-see-more-hikes-pasadena-s-rose-parade-postponed",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 31 Dec 2026 01:55:02 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline",
+      "title": "China’s Factory Activity Ends 2026 With Third Monthly Drop",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 31 Dec 2026 01:35:50 GMT",
+      "description": "China’s factory activity contracted for the third straight month, ending 2026 on a weak footing as an economic slowdown broadens in the absence of further stimulus.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-31/fed-officials-supported-rate-hike-rose-parade-postponed-more",
+      "title": "Fed Officials Supported Rate Hike, Rose Parade Postponed, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-31/fed-officials-supported-rate-hike-rose-parade-postponed-more",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 31 Dec 2026 01:10:10 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
+      "title": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 31 Dec 2026 00:58:55 GMT",
+      "description": "Copper is heading for its first annual decline since 2022, even as buyers scramble for supplies, capping a turbulent year in which trade barriers and wild swings in enthusiasm over artificial intelligence have upended th",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+      "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+      "source": "CNBC",
+      "pubDate": "Thu, 31 Dec 2026 00:24:13 GMT",
+      "description": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+      "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 31 Dec 2026 00:23:28 GMT",
+      "description": "The US Treasury market’s benchmark yield is set to end the year above 5% for the first time since 2001, capping a yearly increase driven by inflationary angst and higher interest rates.",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+      "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 31 Dec 2026 00:22:11 GMT",
+      "description": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy have fueled an",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
+      "title": "Singapore Fines CIMB $1.7 Million for Anti-Laundering Lapses",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 31 Dec 2026 00:01:17 GMT",
+      "description": "The Monetary Authority of Singapore has fined CIMB Bank Bhd’s Singapore branch S$2.2 million ($1.7 million) for breaching “anti-money laundering and countering the financing of terrorism” rules.",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+      "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+      "source": "Bloomberg",
+      "pubDate": "Thu, 31 Dec 2026 00:00:00 GMT",
+      "description": "Chinese stocks are ending the year on a dour note, as early optimism fueled by AI-driven gains gave way to pressure from a sluggish economy, geopolitical concerns, and stiff competition from other Asian markets.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-30/fed-officials-favored-hike-report-congress-notified-on-cuba",
+      "title": "Fed Officials Favored Hike, Report: Congress Notified on Cuba",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-30/fed-officials-favored-hike-report-congress-notified-on-cuba",
+      "source": "Bloomberg",
+      "pubDate": "Wed, 30 Dec 2026 23:53:56 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383",
+      "title": "How major US stock indexes fared Wednesday 12/30/2026",
+      "link": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383",
+      "source": "ABC News",
+      "pubDate": "Wed, 30 Dec 2026 18:24:45 -0500",
+      "description": "U.S. stocks fell for the third day in a row, deepening Wall Street’s losses in the final stretch of 2026",
+      "channelId": "gstocks",
+      "channelName": "海外股市",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "source": "CNBC",
+      "pubDate": "Wed, 30 Dec 2026 23:13:14 GMT",
+      "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-30/fed-officials-backed-rate-hike-cuba-envoy-on-us-strikes-more",
+      "title": "Fed Officials Backed Rate Hike, Cuba Envoy on US Strikes, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-30/fed-officials-backed-rate-hike-cuba-envoy-on-us-strikes-more",
+      "source": "Bloomberg",
+      "pubDate": "Wed, 30 Dec 2026 23:03:10 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+      "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+      "source": "Bloomberg",
+      "pubDate": "Wed, 30 Dec 2026 23:01:59 GMT",
+      "description": "As oil prices close out their biggest annual increase in five years, traders are bracing for a 2027 that threatens both oversupply and tumult in equal measure.",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/newsletters/2026-12-30/china-chip-retaliation-may-turn-on-trump-evening-briefing-americas",
+      "title": "China Chip Retaliation May Turn on Trump: Evening Briefing Americas",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/china-chip-retaliation-may-turn-on-trump-evening-briefing-americas",
+      "source": "Bloomberg",
+      "pubDate": "Wed, 30 Dec 2026 22:52:17 GMT",
+      "description": "Get caught up.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+      "title": "Asian Stocks Drop in Thin Trading, Oil Advances: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+      "source": "Bloomberg",
+      "pubDate": "Wed, 30 Dec 2026 22:16:28 GMT",
+      "description": "Asian stocks slipped in thin year-end trading as the prospect of higher interest rates and lingering concerns about the technology sector damped sentiment. Oil rallied on geopolitical tensions.",
+      "channelId": "gcommodities",
+      "channelName": "大宗商品",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-30/bloomberg-businessweek-daily-mitchy-mo-s-podcast",
+      "title": "Bloomberg Businessweek Daily: Mitchy Mo's (Podcast)",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-30/bloomberg-businessweek-daily-mitchy-mo-s-podcast",
+      "source": "Bloomberg",
+      "pubDate": "Wed, 30 Dec 2026 22:04:13 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
+      "title": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
+      "source": "Bloomberg",
+      "pubDate": "Wed, 30 Dec 2026 22:01:05 GMT",
+      "description": "Barry speaks with Sylvia Kwan, CEO of Ellevest. They discuss her early career as a quant, the downsides of a mathematically-optimized portfolio, the great wealth transfer, and how women approach investing differently tha",
+      "channelId": "gcompany",
+      "channelName": "公司商业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.bloomberg.com/news/audio/2026-12-30/fed-more-hikes-likely-trump-sent-war-powers-notice-to-congress",
+      "title": "Fed: More Hikes Likely, Trump Sent War Powers Notice to Congress",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-30/fed-more-hikes-likely-trump-sent-war-powers-notice-to-congress",
+      "source": "Bloomberg",
+      "pubDate": "Wed, 30 Dec 2026 22:00:22 GMT",
+      "description": "Source: Bloomberg, 0:00",
+      "channelId": "gbank",
+      "channelName": "央行利率",
+      "region": "global"
+    },
     {
       "id": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
       "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
@@ -31,17 +250,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZlhJdm5EMFh3eDZyOTAzTHRMclpzM2lzcEFwNTZDMmFwaDlvWDFlWEFuVFd5U0gwVVIzRF9ZTURGaTZMLUtaLWdEemIwX2lDOFhINUpQemh6alBabnlSUWtFSkNaQU9BQ3M5bGZtaUxfbWRibEw2VjBrRlFEbzE0U2hjOThsdVRqaEtlc3kzcGNSS092dTM3OVFMSFl5LXBLNlFkcDhB?oc=5",
-      "title": "All the Reasons the Dollar Kept Its Crown in 2026",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZlhJdm5EMFh3eDZyOTAzTHRMclpzM2lzcEFwNTZDMmFwaDlvWDFlWEFuVFd5U0gwVVIzRF9ZTURGaTZMLUtaLWdEemIwX2lDOFhINUpQemh6alBabnlSUWtFSkNaQU9BQ3M5bGZtaUxfbWRibEw2VjBrRlFEbzE0U2hjOThsdVRqaEtlc3kzcGNSS092dTM3OVFMSFl5LXBLNlFkcDhB?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Wed, 30 Dec 2026 21:12:02 GMT",
-      "description": "All the Reasons the Dollar Kept Its Crown in 2026 Bloomberg",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/audio/2026-12-30/stocks-close-lower-fed-minutes-show-future-rate-hikes-likely",
       "title": "Stocks Close Lower, Fed Minutes Show Future Rate Hikes Likely",
       "link": "https://www.bloomberg.com/news/audio/2026-12-30/stocks-close-lower-fed-minutes-show-future-rate-hikes-likely",
@@ -50,17 +258,6 @@
       "description": "Source: Bloomberg, 0:00",
       "channelId": "gbank",
       "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-      "title": "Stocks drop as AI uncertainty mounts",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Wed, 30 Dec 2026 21:01:41 GMT",
-      "description": "Stocks drop as AI uncertainty mounts Reuters",
-      "channelId": "gtech",
-      "channelName": "科技产业",
       "region": "global"
     },
     {
@@ -75,14 +272,14 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMENIbXRqMlpVMTZOSTFHbnMwX2JzNk9VY3IyRmRtRzNBYjRJdEhwTXRTTDFpcUtWZHdtRUZMNE01Z2V5T1RscFd2ei1HdEVKOVJFX0t5aklURUVXM3pPcG5FV1FpSWNlV1NqeGxCbXBSSURXWTE0UmlzeDJ0QnlOV2tETGFYdDR0Z1A3S1g4ci1JNl9oOUppVDJqZmxuQQ?oc=5",
-      "title": "Oil Steadies With Mideast Ship Attacks and Stockpiles in Focus",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMENIbXRqMlpVMTZOSTFHbnMwX2JzNk9VY3IyRmRtRzNBYjRJdEhwTXRTTDFpcUtWZHdtRUZMNE01Z2V5T1RscFd2ei1HdEVKOVJFX0t5aklURUVXM3pPcG5FV1FpSWNlV1NqeGxCbXBSSURXWTE0UmlzeDJ0QnlOV2tETGFYdDR0Z1A3S1g4ci1JNl9oOUppVDJqZmxuQQ?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Wed, 30 Dec 2026 20:15:31 GMT",
-      "description": "Oil Steadies With Mideast Ship Attacks and Stockpiles in Focus Bloomberg",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
+      "id": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+      "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+      "source": "Bloomberg",
+      "pubDate": "Wed, 30 Dec 2026 20:42:12 GMT",
+      "description": "All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks. “Almost all participants ju",
+      "channelId": "gbank",
+      "channelName": "央行利率",
       "region": "global"
     },
     {
@@ -119,17 +316,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-      "title": "Dollar holds gains after Fed meeting minutes",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Wed, 30 Dec 2026 20:02:24 GMT",
-      "description": "Dollar holds gains after Fed meeting minutes Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product",
       "title": "Protein Craze Pumps Up Demand for a Once-Humble Dairy Product",
       "link": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product",
@@ -152,17 +338,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
-      "title": "Fed Minutes Show All Officials Supported December Rate Hike",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Wed, 30 Dec 2026 19:53:10 GMT",
-      "description": "Fed Minutes Show All Officials Supported December Rate Hike Bloomberg",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/audio/2026-12-30/big-take-netflix-s-2026-challenges-and-2027-ambitions-podcast",
       "title": "Big Take: Netflix’s 2026 Challenges and 2027 Ambitions (Podcast)",
       "link": "https://www.bloomberg.com/news/audio/2026-12-30/big-take-netflix-s-2026-challenges-and-2027-ambitions-podcast",
@@ -171,17 +346,6 @@
       "description": "Source: Bloomberg, 0:00",
       "channelId": "gmacro",
       "channelName": "全球宏观",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5",
-      "title": "Oil down 3% as US inventories rise, prices still up sharply for year",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Wed, 30 Dec 2026 19:49:48 GMT",
-      "description": "Oil down 3% as US inventories rise, prices still up sharply for year Reuters",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
       "region": "global"
     },
     {
@@ -218,17 +382,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-      "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Wed, 30 Dec 2026 19:43:16 GMT",
-      "description": "World shares stay down after Fed minutes, oil drops as US inventories rise Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
       "title": "Minutes Show All Fed Officials Supported December Rate Hike",
       "link": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
@@ -251,34 +404,12 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYk8teVZtQk9uWk4xaDBCTGN3d1hndnIyc01LVlp2VXNEVHM2WnFtWERidTVieVotcE5iemphajE0VExvakdDb0pnbzQ3VGNrMUk1THdQVDBUMWdubExMUWVEa2NOWFR5ODRQOFlYUENmNGphd2toYktzamhOWHZ4Y0o2SkdKSDhMX0pBRXBTdThyWkdORVoyaUoydUt3ZmRkSWtnU2ptUi1TaEF1b3ozMnJ1NHE?oc=5",
-      "title": "Mexico Pushes to Revive Cuba Oil Shipments Despite Trump Threat",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYk8teVZtQk9uWk4xaDBCTGN3d1hndnIyc01LVlp2VXNEVHM2WnFtWERidTVieVotcE5iemphajE0VExvakdDb0pnbzQ3VGNrMUk1THdQVDBUMWdubExMUWVEa2NOWFR5ODRQOFlYUENmNGphd2toYktzamhOWHZ4Y0o2SkdKSDhMX0pBRXBTdThyWkdORVoyaUoydUt3ZmRkSWtnU2ptUi1TaEF1b3ozMnJ1NHE?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Wed, 30 Dec 2026 19:22:22 GMT",
-      "description": "Mexico Pushes to Revive Cuba Oil Shipments Despite Trump Threat Bloomberg",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
       "id": "https://www.bloomberg.com/news/audio/2026-12-30/fed-all-officials-supported-rate-hike-google-ai-hack-fallout",
       "title": "Fed: All Officials Supported Rate Hike, Google AI Hack Fallout",
       "link": "https://www.bloomberg.com/news/audio/2026-12-30/fed-all-officials-supported-rate-hike-google-ai-hack-fallout",
       "source": "Bloomberg",
       "pubDate": "Wed, 30 Dec 2026 19:15:08 GMT",
       "description": "Source: Bloomberg, 0:00",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
-      "title": "Markets in 2026: Bombs, bonds and bots",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Wed, 30 Dec 2026 18:55:46 GMT",
-      "description": "Markets in 2026: Bombs, bonds and bots Reuters",
       "channelId": "gbank",
       "channelName": "央行利率",
       "region": "global"
@@ -292,39 +423,6 @@
       "description": "The AI bubble has legs only if large-cap companies are willing to keep using frontier models despite margin pressures",
       "channelId": "gtech",
       "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5",
-      "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Wed, 30 Dec 2026 18:36:27 GMT",
-      "description": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters Bloomberg",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-30/rare-annual-loss-caps-volatile-year-for-typically-staid-munis",
-      "title": "Rare Annual Loss Caps Volatile Year for Typically Staid Munis",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/rare-annual-loss-caps-volatile-year-for-typically-staid-munis",
-      "source": "Bloomberg",
-      "pubDate": "Wed, 30 Dec 2026 18:32:47 GMT",
-      "description": "The $4.6 trillion municipal bond market is set to close the year with a rare loss, as record issuance clashes with wide swings in interest rates.",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
-      "title": "Aclara Delays Rare Earth Production in Chile, US Pending Funding",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
-      "source": "Bloomberg",
-      "pubDate": "Wed, 30 Dec 2026 18:24:16 GMT",
-      "description": "Aclara Resources Inc. is pushing back the targeted start of rare earth operations in Chile and the US as it works to secure financing and binding supply agreements as an alternative to Chinese production.",
-      "channelId": "gmacro",
-      "channelName": "全球宏观",
       "region": "global"
     },
     {
@@ -383,72 +481,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDFLUXF6eF9sSG5KblIzM0RBWm1Xc1hZd19BQ211bjRVb09fQldBZWRmSm10S3czc3I5c1luM19KMUhGSnVYTVFQSnhWY3VEeU9wd1JrR0w2aEFkMXJKZTJBcklaT3loTW9zcWZzS3ExdUMzQ3A4QzRRYTBhclhQdHhiQklRQjJFVVYyWl9LSV9jZXNUNzZwcW5VeXdjVmNTOHc?oc=5",
-      "title": "FTSE 100 muted as consumer gains offset broader market caution in thin trading",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDFLUXF6eF9sSG5KblIzM0RBWm1Xc1hZd19BQ211bjRVb09fQldBZWRmSm10S3czc3I5c1luM19KMUhGSnVYTVFQSnhWY3VEeU9wd1JrR0w2aEFkMXJKZTJBcklaT3loTW9zcWZzS3ExdUMzQ3A4QzRRYTBhclhQdHhiQklRQjJFVVYyWl9LSV9jZXNUNzZwcW5VeXdjVmNTOHc?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Wed, 30 Dec 2026 17:32:25 GMT",
-      "description": "FTSE 100 muted as consumer gains offset broader market caution in thin trading Reuters",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-30/cuba-s-un-ambassador-says-no-talks-with-us-took-place-video",
-      "title": "Cuba’s UN Ambassador Says No Talks With US Took Place",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-30/cuba-s-un-ambassador-says-no-talks-with-us-took-place-video",
-      "source": "Bloomberg",
-      "pubDate": "Wed, 30 Dec 2026 17:30:51 GMT",
-      "description": "Ernesto Soberón Guzmán, Cuba’s ambassador to the United Nations, says that Cuban and US officials have not spoken before, during or after what he called the United States’ illegal attack on Cuba. Asked about his earlier ",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/audio/2026-12-30/google-ai-hack-fallout-trump-rubio-talking-with-cuba-more",
-      "title": "Google AI Hack Fallout, Trump: Rubio Talking with Cuba, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-30/google-ai-hack-fallout-trump-rubio-talking-with-cuba-more",
-      "source": "Bloomberg",
-      "pubDate": "Wed, 30 Dec 2026 17:26:25 GMT",
-      "description": "Source: Bloomberg, 0:00",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdThoNmVhcE43Mk5BV3Q5elhoTnFfQzFvQXNpVGpxX1VwQkFsekdpNFJidDd2YmFXWG5OSC1rVFhHdDM3Z3JXNTBtUHZTT2dHaTV3d21sTU5ZcjQ1bjRtX3VTRm5MMzRST2NIZTduMVZRa0dzX0l1VkZ3U1lZaGwwTldYUjlzeHVyelBOaUFGajhFQ0E0cGRTbmJFZGdkd3lTTV9sZTN3MHBKdHFnR1FMVA?oc=5",
-      "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdThoNmVhcE43Mk5BV3Q5elhoTnFfQzFvQXNpVGpxX1VwQkFsekdpNFJidDd2YmFXWG5OSC1rVFhHdDM3Z3JXNTBtUHZTT2dHaTV3d21sTU5ZcjQ1bjRtX3VTRm5MMzRST2NIZTduMVZRa0dzX0l1VkZ3U1lZaGwwTldYUjlzeHVyelBOaUFGajhFQ0E0cGRTbmJFZGdkd3lTTV9sZTN3MHBKdHFnR1FMVA?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Wed, 30 Dec 2026 17:18:57 GMT",
-      "description": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months Bloomberg",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJhdGY1NlZXMFpDb2Y1M2R4aG04TmxmRExPeENMUGVGcGZaSWVrZ1U1aU1CblRNWktfUzBYSEJVS2pMdUphazhybjdNUHg1anZ3NURzUXNxbnh5SjhBMXdMRHdVWXRzQmxVS1dpU2NkTWlxeWRrWVJZR0lqU1RHQ0lnRGN4ZUJJMWY0Z0xqNDZsb1NFaDBQTDVEd3V2SlRsUUlVSGg1ODM3bUpnb3pxQ3hzSVVqTEJUUkRRZnRWMHEzenhzcFFr?oc=5",
-      "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJhdGY1NlZXMFpDb2Y1M2R4aG04TmxmRExPeENMUGVGcGZaSWVrZ1U1aU1CblRNWktfUzBYSEJVS2pMdUphazhybjdNUHg1anZ3NURzUXNxbnh5SjhBMXdMRHdVWXRzQmxVS1dpU2NkTWlxeWRrWVJZR0lqU1RHQ0lnRGN4ZUJJMWY0Z0xqNDZsb1NFaDBQTDVEd3V2SlRsUUlVSGg1ODM3bUpnb3pxQ3hzSVVqTEJUUkRRZnRWMHEzenhzcFFr?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Wed, 30 Dec 2026 16:45:46 GMT",
-      "description": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-30/cftc-clarity-to-fuel-prediction-market-growth-video",
-      "title": "CFTC Clarity to Fuel Prediction-Market Growth",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-30/cftc-clarity-to-fuel-prediction-market-growth-video",
-      "source": "Bloomberg",
-      "pubDate": "Wed, 30 Dec 2026 16:41:19 GMT",
-      "description": "Greater regulatory clarity should expand product listings and trading volume for Kalshi, Robinhood and other prediction-market platforms in 2027 after the CFTC's Dec. 4 final rule established which contracts are contrary",
-      "channelId": "gstocks",
-      "channelName": "海外股市",
-      "region": "global"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
       "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
       "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
@@ -471,17 +503,6 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc0psQWF1Q3ZEZThqeVJ6enZmOC11a1NSUi1LV2V6Q0hybV93OUVwVWFjNU1PZGNyNWR3dXhBSzhGLTg5ZDNzUEdTTzFIMm51QVdvZHAzSXFHQlVLX09OUXNnZEt6LWFOcGxTbk5UOVdHQk9lZXl2ckdMMTBTYy1Ca1BLN29oQk00Q3lUMVdkdWFtRV96RFF6Qm5od3BUT0dkTHMxRDY4WVhwaDd4Qkp1OWZUMlA?oc=5",
-      "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc0psQWF1Q3ZEZThqeVJ6enZmOC11a1NSUi1LV2V6Q0hybV93OUVwVWFjNU1PZGNyNWR3dXhBSzhGLTg5ZDNzUEdTTzFIMm51QVdvZHAzSXFHQlVLX09OUXNnZEt6LWFOcGxTbk5UOVdHQk9lZXl2ckdMMTBTYy1Ca1BLN29oQk00Q3lUMVdkdWFtRV96RFF6Qm5od3BUT0dkTHMxRDY4WVhwaDd4Qkp1OWZUMlA?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Wed, 30 Dec 2026 16:36:22 GMT",
-      "description": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains Bloomberg",
-      "channelId": "gbank",
-      "channelName": "央行利率",
-      "region": "global"
-    },
-    {
       "id": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
       "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
       "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
@@ -493,69 +514,47 @@
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlhSaGJna1NodmJWUGlEN0hGY1FTMEZheURLOVRuT1hKNE82ejMtVTZiZk5jTG9rZnl2ZDlPVzlsMl9OY01JcXZuakJtc1BqQkR4dnhrMEwtWjM5blE0SF9iUXBjb19aNUZPc2RGc0ZKZkFaZUdsQlZ6SmdaZGNLbndzcjV2T1R3aTU4ZGdoUXZwVWUwLTEwcDRyb2VreUlSYTBqRkZ3TzlBQVJHQmQ0dw?oc=5",
-      "title": "European Stocks Climb as Fourth Straight Yearly Gain Beckons",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZlhSaGJna1NodmJWUGlEN0hGY1FTMEZheURLOVRuT1hKNE82ejMtVTZiZk5jTG9rZnl2ZDlPVzlsMl9OY01JcXZuakJtc1BqQkR4dnhrMEwtWjM5blE0SF9iUXBjb19aNUZPc2RGc0ZKZkFaZUdsQlZ6SmdaZGNLbndzcjV2T1R3aTU4ZGdoUXZwVWUwLTEwcDRyb2VreUlSYTBqRkZ3TzlBQVJHQmQ0dw?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Wed, 30 Dec 2026 16:35:29 GMT",
-      "description": "European Stocks Climb as Fourth Straight Yearly Gain Beckons Bloomberg",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video",
-      "title": "Cybersecurity Stocks Lift Tech After Google Gemini Hack",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video",
+      "id": "https://www.bloomberg.com/news/articles/2026-12-30/nigeria-central-bank-sees-lower-yields-firmer-naira-in-2027",
+      "title": "Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-30/nigeria-central-bank-sees-lower-yields-firmer-naira-in-2027",
       "source": "Bloomberg",
-      "pubDate": "Wed, 30 Dec 2026 16:18:29 GMT",
-      "description": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day ",
-      "channelId": "gtech",
-      "channelName": "科技产业",
+      "pubDate": "Wed, 30 Dec 2026 14:17:14 GMT",
+      "description": "Nigeria’s central bank expects yields on government bonds to fall and the naira to strengthen in 2027, as slowing inflation and rising foreign-exchange reserves create room for monetary policy to ease further.",
+      "channelId": "gbank",
+      "channelName": "央行利率",
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTc3Y1BkeWplSXB2enk1MUtMVzBELUx3ZWE3VEtodXhxQ0tmdkFfZ1hneldkZzliNExEZ2xaZUN1clNaSXI1cUtzUE5Ddk96anNIaUw5U0xMY3JTUVNPc0tkWlhjUFFMQTZMa3FKOXZzZ2cwcUktRXhNV3ZJelRzX0hvbE9ZaDBWVmN1bW56M0xqSzU4YW02cDBNQlZyM3FpbFhqRWh6ZS1SMkROV0FybUNFU0Y?oc=5",
-      "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTc3Y1BkeWplSXB2enk1MUtMVzBELUx3ZWE3VEtodXhxQ0tmdkFfZ1hneldkZzliNExEZ2xaZUN1clNaSXI1cUtzUE5Ddk96anNIaUw5U0xMY3JTUVNPc0tkWlhjUFFMQTZMa3FKOXZzZ2cwcUktRXhNV3ZJelRzX0hvbE9ZaDBWVmN1bW56M0xqSzU4YW02cDBNQlZyM3FpbFhqRWh6ZS1SMkROV0FybUNFU0Y?oc=5",
-      "source": "Bloomberg · Google News",
-      "pubDate": "Wed, 30 Dec 2026 16:05:06 GMT",
-      "description": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks Bloomberg",
-      "channelId": "gcommodities",
-      "channelName": "大宗商品",
-      "region": "global"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQm03S2VzT3VvTVRPN3lYN0lfNTgzVnhDVFhMMEZuY1FWRmJPakplMWE4ejdUNkdaYU9yZ0Z6VHBZZEU2eFZxQWp0Qng3UlJDakcxWm1lZ2lxX2NLQUVYZGFUZUJRZWxjb1VFZ0dxQ3FlM3ltVVdXRTgwUDZwd0p5VFFEZVdDWkNVR2VGMnROZzJqNWMwbFZ1UXhzMm1nZnV2X1E?oc=5",
-      "title": "Russian drivers face the price of Ukraine drone strikes",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQm03S2VzT3VvTVRPN3lYN0lfNTgzVnhDVFhMMEZuY1FWRmJPakplMWE4ejdUNkdaYU9yZ0Z6VHBZZEU2eFZxQWp0Qng3UlJDakcxWm1lZ2lxX2NLQUVYZGFUZUJRZWxjb1VFZ0dxQ3FlM3ltVVdXRTgwUDZwd0p5VFFEZVdDWkNVR2VGMnROZzJqNWMwbFZ1UXhzMm1nZnV2X1E?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Wed, 30 Dec 2026 15:57:18 GMT",
-      "description": "Russian drivers face the price of Ukraine drone strikes Reuters",
-      "channelId": "gtech",
-      "channelName": "科技产业",
-      "region": "global"
-    },
-    {
-      "id": "https://www.bloomberg.com/news/newsletters/2026-12-30/how-mass-deportations-affected-rental-prices-in-this-boston-suburb",
-      "title": "How Mass Deportations Affected Rental Prices in this Boston Suburb",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/how-mass-deportations-affected-rental-prices-in-this-boston-suburb",
+      "id": "https://www.bloomberg.com/news/articles/2026-12-30/brazil-s-economy-unexpectedly-sheds-jobs-in-challenge-for-lula",
+      "title": "Brazil’s Economy Unexpectedly Sheds Jobs in Challenge for Lula",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-30/brazil-s-economy-unexpectedly-sheds-jobs-in-challenge-for-lula",
       "source": "Bloomberg",
-      "pubDate": "Wed, 30 Dec 2026 15:56:15 GMT",
-      "description": "Housing vacancies have boosted affordability in Framingham, Mass., but the local economy has suffered in the wake of hundreds of arrests",
+      "pubDate": "Wed, 30 Dec 2026 14:11:13 GMT",
+      "description": "Brazil’s economy unexpectedly lost thousands of formal jobs last month, underscoring a top challenge facing President Luiz Inácio Lula da Silva as he prepares to begin his final term next week.",
       "channelId": "gmacro",
       "channelName": "全球宏观",
       "region": "global"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-      "title": "Gold nears one-month low as dollar firms ahead of Fed minutes",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-      "source": "Reuters · Google News",
-      "pubDate": "Wed, 30 Dec 2026 15:28:04 GMT",
-      "description": "Gold nears one-month low as dollar firms ahead of Fed minutes Reuters",
-      "channelId": "gbank",
-      "channelName": "央行利率",
+      "id": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+      "title": "After years of waiting, some rare disease patients got first treatments this year",
+      "link": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+      "source": "CNBC",
+      "pubDate": "Wed, 30 Dec 2026 14:07:31 GMT",
+      "description": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
+      "region": "global"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "source": "CNBC",
+      "pubDate": "Wed, 30 Dec 2026 13:48:53 GMT",
+      "description": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "channelId": "gtech",
+      "channelName": "科技产业",
       "region": "global"
     }
   ]

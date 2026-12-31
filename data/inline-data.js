@@ -1,7 +1,29 @@
 window.INLINE_HR_DATA = {
-  "updatedAt": "2026-12-30T21:49:50.277023+00:00",
+  "updatedAt": "2026-12-31T02:12:47.198647+00:00",
   "count": 100,
   "items": [
+    {
+      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261231_6157531.shtml",
+      "title": "宜都：个人养老金政策宣讲进机关进企业",
+      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261231_6157531.shtml",
+      "source": "湖北省人社厅·工作动态",
+      "pubDate": "2026-12-31 00:00",
+      "description": "为健全多层次、多支柱养老保险体系，发挥个人养老金补充养老保险作用，近日，宜都市人社局联合邮储银行宜都支行等金融机构，紧扣年末税收优惠关键节点，在依托社保经办大厅、金融服务网点开展个人养老金宣传的基础上，进一步走进机关事业单位和企业开展面对面宣讲。 宣讲中，工作人员围绕...",
+      "channelId": "practical",
+      "channelName": "社保医保实务",
+      "region": "domestic"
+    },
+    {
+      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261231_6157540.shtml",
+      "title": "团风：以“乐业团风”品牌织密家门口就业服务网",
+      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261231_6157540.shtml",
+      "source": "湖北省人社厅·工作动态",
+      "pubDate": "2026-12-31 00:00",
+      "description": "冬日寒意渐浓，团风县花园铺“家门口”就业服务站里却暖意融融。电子屏上滚动着最新岗位信息，人社服务专员正对照台账，逐一回访求职登记人员。12月15日，一名求职者来站咨询保安岗位，工作人员引导他加入居民就业服务群。三天后他通过群里的岗位信息顺利入职。 从“四处找岗位”到“岗位...",
+      "channelId": "market",
+      "channelName": "招聘市场",
+      "region": "domestic"
+    },
     {
       "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202612/t20261230_6157107.shtml",
       "title": "黄石：就业长在产业上 幸福送到家门口",
@@ -1078,28 +1100,6 @@ window.INLINE_HR_DATA = {
       "description": "社会保险补贴扩围政策旨在通过经济杠杆调节劳动力市场、兜牢民生底线。根据房县人社局发布的最新政策细则，此次补贴扩围坚持“精准”与“普惠”并重，明确界定三大类重点受益群体：毕业年度高校毕业生及离校两年内未就业高校毕业生、登记失业半年以上人员、防止返贫致贫监测对象。上述群体在制...",
       "channelId": "practical",
       "channelName": "社保医保实务",
-      "region": "domestic"
-    },
-    {
-      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260921_6019683.shtml",
-      "title": "襄阳：社保服务进校园 新生入学即办卡",
-      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260921_6019683.shtml",
-      "source": "湖北省人社厅·工作动态",
-      "pubDate": "2026-09-21 00:00",
-      "description": "近日，湖北省襄阳市人社部门抢抓秋季入学窗口期，组织开展社保卡进校园集中便民服务，将社保卡服务窗口前移至大中专院校，推动新生 “入学即办卡、用卡不出校”。 活动期间，工作人员入校设点，为新生提供社保卡申领、信息登记、政策咨询等一站式服务，科学划分咨询引导、信息采集、即时制...",
-      "channelId": "practical",
-      "channelName": "社保医保实务",
-      "region": "domestic"
-    },
-    {
-      "id": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260917_6016230.shtml",
-      "title": "钟祥：“三四二”联合监督推动政府国企项目欠薪治理",
-      "link": "https://rst.hubei.gov.cn/bmdt/dtyw/gzdt/202609/t20260917_6016230.shtml",
-      "source": "湖北省人社厅·工作动态",
-      "pubDate": "2026-09-17 00:00",
-      "description": "“以前到了年中就心慌，老板总说工程款没到、再等等。现在月月准时，不用记挂。”钢筋工老李在钟祥市某政府投资项目建设现场刷脸进场时，手机弹出一条短信——“当月工资已到账”。从“年关讨薪”到“月月到账”，这一变化背后，是钟祥市以“三四二”联合监督机制破题政府国企项目欠薪治理的生...",
-      "channelId": "cases",
-      "channelName": "劳动争议案例",
       "region": "domestic"
     }
   ]
