@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:59:55.438881+00:00",
+  "updatedAt": "2027-01-01T06:32:37.398275+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,50 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758432.shtml",
+      "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758432.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 13:35:06 +0800",
+      "description": "新华社北京1月1日电(记者唐诗凝)中国汽车工业协会1日发布声明表示，坚决反对美国《2026年网联汽车安全法案》签署成法，坚决支持中国政府采取必要措施，维护中国汽车产业合法权益，呼吁国际同仁深化沟通协作，共同维护全球汽车产业链供应链安全稳定。",
+      "channelId": "industry",
+      "channelName": "产业科技",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
+      "title": "外籍创业者逐梦海南自贸港",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 10:39:27 +0800",
+      "description": "随着海南自由贸易港建设不断推进，制度型开放红利持续释放，国际化营商环境不断优化，这片热带岛屿成为吸引全球创业者的热土。来自不同国家的人扎根于此，书写属于自己的逐梦故事。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml",
+      "title": "《厦门经济特区民营经济促进条例》施行 鼓励深化对台合作",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 10:37:33 +0800",
+      "description": "中新社厦门1月1日电 (吴冠标)厦门2027年1月1日起施行《厦门经济特区民营经济促进条例》(以下简称“条例”)。条例鼓励民营经济组织与台湾地区高等院校、科研机构、企业在先进制造、精致农业、跨境电商、闽南文创等领域深化合作，并支持台湾地区科技人才在厦就业创业。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758324.shtml",
+      "title": "一片茶叶背后的零关税机遇",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758324.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 09:43:04 +0800",
+      "description": "总台记者观察丨一片茶叶背后的零关税机遇",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
       "title": "从秀场到工厂 山东机器人加速“打卡上班”",
@@ -596,50 +640,6 @@
       "description": "中新网广州12月30日电 (记者 程景伟)在位于广东清远的先导科技集团硅酸钇镥晶体车间，晶体生长炉持续运行。该车间研发工程师朱嘉伟边盯着屏幕上的各类数据，边向记者解释，该晶体是高端PET/CT医疗设备闪烁晶体的核心材料，可将射线转化为光信号，直接决定设备成像的分辨率与灵敏度。",
       "channelId": "industry",
       "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757257.shtml",
-      "title": "烟台港2026年货物吞吐量突破5亿吨",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757257.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 15:07:27 +0800",
-      "description": "中新网烟台12月30日电 (记者 王娇妮)记者30日从山东港口烟台港获悉，随着满载17.7万吨进口铝土矿的“荣耀丰收”轮近日在该港卸货，烟台港2026年货物吞吐量突破5亿吨。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757116.shtml",
-      "title": "视频丨国之大者！为世界能源格局注入稳定力量",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757116.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 13:44:14 +0800",
-      "description": "2026年，全球能源格局剧烈震荡。俄乌冲突、美以伊局势叠加超级厄尔尼诺，油价剧烈波动贯穿全年，世界经济面临“能源咽喉”被卡脖子的严峻考验。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757156.shtml",
-      "title": "山东民企踏浪“闯三关” 潮起处见儒商底色",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757156.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 12:04:56 +0800",
-      "description": "中新网济南12月30日电 (吕妍)回望2026年，齐鲁大地民营经济的活力，藏在坚守与求变之中。作为稳增长、促创新、拓开放的重要力量，山东民营企业承儒商之道，闯“创新关”“出海关”“传承关”，三条赛道同步发力，以守正出新的儒商底色，书写变局之下的破局答卷。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757063.shtml",
-      "title": "30项举措为民营企业破壁垒强预期",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757063.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 11:41:20 +0800",
-      "description": "近日，国家发展改革委等7部门联合印发《关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知》(以下简称《通知》)，围绕保障公平竞争、规范涉企执法、依法保护合法权益、完善投资融资支持机制、优化涉企服务、引导提升治理水平、营造浓厚氛围7个方面提出30项针对性务实举措，进一步稳定预期、提振信心。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
       "region": "domestic"
     }
   ]
