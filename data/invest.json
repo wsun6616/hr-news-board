@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:32:37.398275+00:00",
+  "updatedAt": "2027-01-01T15:37:22.315103+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,116 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
+      "title": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 21:31:38 +0800",
+      "description": "中新社平潭1月1日电 (记者 闫旭)2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
+      "title": "云南算力聚合平台上线 助力AI产业发展",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 21:28:02 +0800",
+      "description": "中新网昆明1月1日电 (李茜茜 姚鸿杰)云南省昆明市五华区委宣传部1日消息，“算聚五华·词联万千”云枢算力聚合平台暨词元超市上线仪式于2026年12月31日在云南五华跨境数字产业园举行。该平台的正式投用，标志着五华区集约算力供给体系建设取得阶段性成果，也意味着云南省面向南亚东南亚的算力服务、词元交易与创新应用示范建设迈入落地实施阶段。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758732.shtml",
+      "title": "美《2026年网联汽车安全法案》成法 中国机电商会：严重关切、坚决反对",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758732.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 20:43:31 +0800",
+      "description": "12月30日，美方将《2026年网联汽车安全法案》签署成法。该法以“国家安全”为名，行产业保护之实，对中国网联汽车及相关软硬件企业设置系统性市场准入壁垒。中国机电产品进出口商会对此表示严重关切和坚决反对。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758679.shtml",
+      "title": "（经济观察）跨国企业加码本土研发 上海加速融入全球创新链",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758679.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 19:41:52 +0800",
+      "description": "中新社上海1月1日电 (记者 李姝徵)从为全球数据中心寻找散热方案，到参与创新药物的早期研发，上海正加速融入全球创新链。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758649.shtml",
+      "title": "粤见先进制造：一道微米级胶线 照见民企自主突围",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758649.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 19:20:00 +0800",
+      "description": "中新网广州1月1日电(记者 许青青)近日，在易视智瞳科技(深圳)有限公司位于深圳龙岗坂田的装配车间里，一台3D窄边框点胶机正在调试。它的任务是在手机屏幕边框内精准涂布胶水，定位精度±0.01mm，误差以微米计。这个曾经被国外厂商垄断的精密点胶环节，是一道典型的“关键工序”，如今已被像易视智瞳这样的广东中小民营企业打破。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758646.shtml",
+      "title": "新中式童装走俏 “中国童装之都”织出产业新风尚",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758646.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 19:18:34 +0800",
+      "description": "中新网湖州1月1日电(黄彦君 吴明宪)新年伊始，有“中国童装之都”之称的浙江省湖州市吴兴区织里镇迎来童装销售旺季。当地企业抢抓机遇，在设计上挖掘传统审美内涵，把传统韵味融入新衣，一件件做工考究的新中式童装，从织里走向全国，也走向更广阔的海外市场。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758644.shtml",
+      "title": "县域机器人产业喜迎“开门红” 浙江玉环新年向“新”发力",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758644.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 19:16:16 +0800",
+      "description": "中新网台州1月1日电(周健 吕琼雅 仇霖振)地处东海之滨，浙江台州玉环市近年来抢抓新质生产力发展机遇，机器人产业热潮涌动。元旦期间，当地不少机器人企业迎来新年“开门红”，彰显出县域经济的澎湃活力。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758633.shtml",
+      "title": "中国首个藏语大模型DeepZang完成升级",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758633.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 19:09:45 +0800",
+      "description": "中新社拉萨1月1日电 (卢鑫)记者1月1日从西藏觉罗数字产业管理有限公司(以下简称“西藏觉罗数字”)获悉，DeepZang研发团队已于近日完成新一代2.0版本全面升级，计划1月底正式发布，将首次推出三大藏语方言离线语音识别功能。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758631.shtml",
+      "title": "浙江义乌市场新年首日忙开单",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758631.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 19:09:01 +0800",
+      "description": "中新社浙江义乌1月1日电 (董易鑫)“有老客户卡着零点给我转了1888元(人民币，下同)，说今年的第一单一定要由他来下。”2027年1月1日，在位于浙江的义乌国际商贸城，商户马雷说。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758621.shtml",
+      "title": "海南跨境金融新规1月1日施行：EF账户、跨境资管等获法定支撑",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758621.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 19:02:23 +0800",
+      "description": "中新社海口1月1日电 (记者 王晓斌)2027年1月1日，《海南自由贸易港促进跨境金融发展若干规定》正式施行。这部共二十八条的地方性法规，将封关运作的核心金融基础设施多功能自由贸易账户(EF账户)纳入法定制度框架，明确支持银行分支机构在获得总行授权后，通过EF账户直接与境外离岸市场开展对外拆借和平盘。",
+      "channelId": "macro",
+      "channelName": "宏观利率",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758432.shtml",
       "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
@@ -530,116 +640,6 @@
       "description": "中新网重庆12月30日电(记者 肖江川)30日下午，2026“十大重庆经济年度人物”评选颁奖典礼在重庆市两江新区举行。一批扎根实业、勇于创新的企业家登台领奖，展现重庆企业向新、向优、向好的奋进力量。",
       "channelId": "macro",
       "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757527.shtml",
-      "title": "小鹏集团海外年销量首次突破10万台，开启全球化3.0新篇章",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757527.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 21:23:09 +0800",
-      "description": "近日，小鹏集团公布2026年海外业绩：海外年销量首次突破10万辆，同比增长122%，创历史新高。出海六年来，小鹏海外业务已进入85个国家和地区，全球销售网点超1300家，其中海外门店超600家。2027年，小鹏计划在海外推出五款全球车，并力争海外销量实现翻倍以上增长。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757545.shtml",
-      "title": "中国经济圆桌会｜专家：形成各方合力落实就业优先战略",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757545.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 21:22:01 +0800",
-      "description": "新华社北京12月30日电(记者张晓洁)中国人事科学研究院院长柳学智在新华社12月30日推出的“中国经济圆桌会”大型全媒体访谈节目中说，切实落实就业优先战略，就要加快构建“大就业”工作格局，在重大政策出台前加强就业影响评估，强化财政、货币、产业等政策的就业优先导向，形成各方合力。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757544.shtml",
-      "title": "中国经济圆桌会丨专家：抓住重点领域努力塑造对外开放新格局",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757544.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 21:20:49 +0800",
-      "description": "新华社北京12月30日电(记者王雨萧)国务院发展研究中心产业经济研究部副部长许召元在新华社12月30日推出的“中国经济圆桌会”大型全媒体访谈节目中表示，当前经济全球化面临新机遇和新挑战，应抓住重点领域进一步推进高水平对外开放，努力塑造对外开放新格局。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757514.shtml",
-      "title": "（年终特稿）年内金价大起大落 短期承压与长期配置价值并存",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757514.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 20:54:47 +0800",
-      "description": "中新社北京12月30日电 (陶思阅)今年黄金价格走势可谓跌宕起伏。回顾年初，国际现货黄金价格一路上行，一度突破每盎司5500美元，刷新历史高点；随后金价开始震荡走低，11月曾跌破每盎司3500美元。",
-      "channelId": "metals",
-      "channelName": "贵金属与铜",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757482.shtml",
-      "title": "内陆开放，浙江金华向世界“要空间”",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757482.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 19:58:10 +0800",
-      "description": "中新网金华12月30日电(董易鑫)一列列中欧班列从浙江金华出发，连通亚欧大陆；一批批金华籍侨商扎根非洲，将生意延伸至产业园区建设；越来越多海外客商走进义乌、兰溪、武义等地，在采购的同时，也把全球资源带进中国……",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757283.shtml",
-      "title": "河南全面启用新版营业执照 经营主体信息“一码可查”",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757283.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 15:35:37 +0800",
-      "description": "中新网郑州12月30日电 (记者 王宇)记者30日从河南省市场监督管理局获悉，该省近日全面启用加载“企业码”的新版营业执照，旨在落实电子证照扩大应用领域和全国互通互认相关要求，进一步规范营业执照二维码样式与内容。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757282.shtml",
-      "title": "湖南江华培育新质生产力 湘南瑶山崛起“新兴工业县”",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757282.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 15:32:23 +0800",
-      "description": "中新网永州12月30日电 (唐小晴 杨丁香)2026年，湖南江华瑶族自治县以“打造民族地区县域经济高质量发展标杆”为牵引，在产业升级、环境优化、乡村振兴、城市建设、民生保障、安全稳定六条战线上同步发力，用系列“江华做法”回答一个带有普遍性的县域命题：资源禀赋并不突出的民族地区，靠什么培育新质生产力，又靠什么让发展成果真正落到百姓身上。",
-      "channelId": "industry",
-      "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757278.shtml",
-      "title": "海南文昌清澜新港内外贸集装箱航线开通",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757278.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 15:28:59 +0800",
-      "description": "中新网海南文昌12月30日电 (符钰超 姚黛腾)据海南省文昌市融媒体中心消息，12月29日，“南鸿939”号集装箱货船顺利靠泊海南文昌清澜新港，首批进口毛椰完成卸船及通关手续，标志着清澜新港内外贸集装箱航线正式开通，为琼东地区外贸物流打通新通道。",
-      "channelId": "trade",
-      "channelName": "国际贸易",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757266.shtml",
-      "title": "市场监管总局开展信用监管数据回流试点 助力优化营商环境",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757266.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 15:26:31 +0800",
-      "description": "中新网12月30日电 据市场监管总局网站消息，为持续加强信用监管大数据应用，近日，市场监管总局启动信用监管大数据创新试点工作，试点向江苏省、浙江省、深圳市、成都市回流全国经营主体经营异常名录、市场监督管理严重违法失信名单、信用修复等信用监管数据，通过信用监管大数据的广泛应用，防范、化解市场运行风险，助力优化营商环境。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757269.shtml",
-      "title": "粤见先进制造：从“跟跑”走向“定义”，一块晶体里的产业跃升",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757269.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 15:23:58 +0800",
-      "description": "中新网广州12月30日电 (记者 程景伟)在位于广东清远的先导科技集团硅酸钇镥晶体车间，晶体生长炉持续运行。该车间研发工程师朱嘉伟边盯着屏幕上的各类数据，边向记者解释，该晶体是高端PET/CT医疗设备闪烁晶体的核心材料，可将射线转化为光信号，直接决定设备成像的分辨率与灵敏度。",
-      "channelId": "industry",
-      "channelName": "产业科技",
       "region": "domestic"
     }
   ]
