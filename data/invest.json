@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:37:22.315103+00:00",
+  "updatedAt": "2027-01-01T21:58:17.107044+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,17 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
+      "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Fri, 1 Jan 2027 23:48:13 +0800",
+      "description": "2026年12月31日收盘，纽商所2027年2月交割的黄金期货价格报每盎司3596.70美元，上涨1.79%。但从全年看，2026年国际金价累计下跌约17%，创2013年以来最大年度跌幅，并终结了自2023年以来连续三年上涨的势头。",
+      "channelId": "metals",
+      "channelName": "贵金属与铜",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
       "title": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关",
@@ -627,17 +638,6 @@
       "source": "中新网·财经",
       "pubDate": "Wed, 30 Dec 2026 22:32:41 +0800",
       "description": "中新网西安12月30日电 (记者 党田野)陕西省人民政府新闻办公室30日举办“开局起步‘十五五’、奋力谱写中国式现代化建设的陕西新篇章”系列主题新闻发布会，围绕擘画国企发展新蓝图、明晰“十五五”国资发展新布局，解读省属国企“十五五”规划纲要。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757582.shtml",
-      "title": "以榜样力量汇聚发展动能 2026“十大重庆经济年度人物”揭晓",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757582.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 22:24:35 +0800",
-      "description": "中新网重庆12月30日电(记者 肖江川)30日下午，2026“十大重庆经济年度人物”评选颁奖典礼在重庆市两江新区举行。一批扎根实业、勇于创新的企业家登台领奖，展现重庆企业向新、向优、向好的奋进力量。",
       "channelId": "macro",
       "channelName": "宏观利率",
       "region": "domestic"
