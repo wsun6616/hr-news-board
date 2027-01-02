@@ -1,5 +1,5 @@
 window.INLINE_HR_DATA = {
-  "updatedAt": "2027-01-01T21:59:06.165136+00:00",
+  "updatedAt": "2027-01-02T02:34:58.125087+00:00",
   "count": 100,
   "items": [
     {

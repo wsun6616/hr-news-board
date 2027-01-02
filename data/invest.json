@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:58:17.107044+00:00",
+  "updatedAt": "2027-01-02T02:34:09.189349+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,17 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-02/10758857.shtml",
+      "title": "海口空港综合保税区扩区开工 拓展“修全球飞机”产业空间",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758857.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 2 Jan 2027 10:06:14 +0800",
+      "description": "中新网海口1月2日电 (曹柳)海口空港综合保税区扩区建设项目1日开工，为保税维修、航材贸易等重点业态集聚发展与深度融合提供载体支撑，为“修全球飞机”提供更大空间。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
       "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
@@ -629,17 +640,6 @@
       "description": "中新网吕梁12月30日电 (记者 范丽芳)12月30日，山西省吕梁市“开局起步‘十五五’”系列主题新闻发布会上，兴县亮出转型家底：全省唯一“铝土矿—氧化铝—电解铝—铝基新材料”全产业链落地成型，99.85%高纯铝液就地消纳；6N级超纯氦气打破国外数十年技术垄断。",
       "channelId": "industry",
       "channelName": "产业科技",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757591.shtml",
-      "title": "“十五五”陕西力争省属企业资产总额达4万亿元",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757591.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 22:32:41 +0800",
-      "description": "中新网西安12月30日电 (记者 党田野)陕西省人民政府新闻办公室30日举办“开局起步‘十五五’、奋力谱写中国式现代化建设的陕西新篇章”系列主题新闻发布会，围绕擘画国企发展新蓝图、明晰“十五五”国资发展新布局，解读省属国企“十五五”规划纲要。",
-      "channelId": "macro",
-      "channelName": "宏观利率",
       "region": "domestic"
     }
   ]
