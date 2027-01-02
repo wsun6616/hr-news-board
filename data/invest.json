@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:34:09.189349+00:00",
+  "updatedAt": "2027-01-02T09:56:22.611215+00:00",
   "count": 50,
   "quotes": [
     {
@@ -92,6 +92,28 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-02/10758926.shtml",
+      "title": "（经济观察）福建古雷加快建设世界一流石化基地",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758926.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 2 Jan 2027 13:33:23 +0800",
+      "description": "中新社福建漳州1月2日电 (记者 张金川)作为中国七大石化基地之一的福建漳州古雷开发区，正锚定建设世界一流高端智慧绿色石化基地的目标推进。古雷开发区相关负责人近日接受中新社记者采访时表示，当前，古雷围绕精细化工开展链式招商，不断延伸“油头化尾”链条，实现产业“聚变”。",
+      "channelId": "macro",
+      "channelName": "宏观市场",
+      "region": "domestic"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
+      "title": "（经济观察）国际美妆品牌入华 海南试点辟新路",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
+      "source": "中新网·财经",
+      "pubDate": "Sat, 2 Jan 2027 10:52:21 +0800",
+      "description": "中新社海口1月2日电 (记者 王子谦)自2027年1月1日起，海南自贸港开展为期两年的优化离岛免税进口化妆品注册备案试点。业内人士认为，此举为国际美妆品牌进入中国市场开辟新路径，也释放出海南加速培育首发经济的强烈信号。",
+      "channelId": "trade",
+      "channelName": "国际贸易",
+      "region": "domestic"
+    },
     {
       "id": "https://www.chinanews.com.cn/cj/2027/01-02/10758857.shtml",
       "title": "海口空港综合保税区扩区开工 拓展“修全球飞机”产业空间",
@@ -618,28 +640,6 @@
       "description": "中新网呼和浩特12月30日电 题：电往东送，厂往西来：内蒙古想把绿电变成产业",
       "channelId": "macro",
       "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757604.shtml",
-      "title": "舟岱大桥通车五年：飞虹贯浙东 山海共富启新程",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757604.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 23:05:25 +0800",
-      "description": "中新网舟山12月30日电(蓝伊旎 姚弘 张玲玥)12月29日，浙江舟山岱山岛连接大陆的唯一陆路通道——舟岱大桥迎来通车5周年。2021年，舟岱大桥建成通车，结束了岱山岛不通高速的历史。五年来，这条跨海通道串联山海、服务民生、赋能产业，成为浙东沿海交通格局重塑与海岛共同富裕纵深推进的重要支撑。",
-      "channelId": "macro",
-      "channelName": "宏观市场",
-      "region": "domestic"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757594.shtml",
-      "title": "6N氦气破垄断 山西兴县加快资源型经济转型",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757594.shtml",
-      "source": "中新网·财经",
-      "pubDate": "Wed, 30 Dec 2026 22:34:27 +0800",
-      "description": "中新网吕梁12月30日电 (记者 范丽芳)12月30日，山西省吕梁市“开局起步‘十五五’”系列主题新闻发布会上，兴县亮出转型家底：全省唯一“铝土矿—氧化铝—电解铝—铝基新材料”全产业链落地成型，99.85%高纯铝液就地消纳；6N级超纯氦气打破国外数十年技术垄断。",
-      "channelId": "industry",
-      "channelName": "产业科技",
       "region": "domestic"
     }
   ]
